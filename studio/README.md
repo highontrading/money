@@ -1,5 +1,7 @@
 # Money Theory studio
 
+> **New work uses style v2 ("Desk Files"): see [STYLE_V2.md](STYLE_V2.md).** The sections below describe the v1 paper-collage pipeline, which v2 builds on.
+
 Code-built explainer Reels (1080×1920, 30 fps). The look is a Vox-style paper collage: off-white desk paper, torn and cut cards with real drop shadows, halftone B&W photos, yellow highlighter, red marker, rubber stamps, tape. Paper moves "on twos" (12 fps steps) with a slight per-frame wobble, so it reads as hand-animated, not AI-smooth.
 
 ## Pipeline for one episode
