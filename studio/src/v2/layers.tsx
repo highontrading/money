@@ -127,7 +127,7 @@ export const Paper: React.FC<Place & {children?: React.ReactNode; tint?: string;
 export const Newspaper: React.FC<Place & {date?: string; children?: React.ReactNode}> = ({date = '', children, ...p}) => (
   <Paper {...p} tint="#E9E5DA">
     <div style={{padding: '22px 30px 0'}}>
-      <div style={{fontFamily: "'Playfair Display', 'Abril Fatface', serif", fontWeight: 900, fontSize: p.w * 0.11, lineHeight: 1, textAlign: 'center', color: V.ink, letterSpacing: -1, fontStyle: 'normal'}}>THE DAILY ARTHA</div>
+      <div style={{fontFamily: VF.display, fontSize: p.w * 0.105, lineHeight: 1, textAlign: 'center', color: V.ink, letterSpacing: 2, whiteSpace: 'nowrap'}}>THE DAILY ARTHA</div>
       <div style={{display: 'flex', justifyContent: 'space-between', borderTop: `3px solid ${V.ink}`, borderBottom: `1.5px solid ${V.ink}`, marginTop: 10, padding: '4px 2px', fontFamily: VF.mono, fontSize: 15, letterSpacing: 2, color: V.inkSoft}}>
         <span>NATION · BUSINESS · MONEY</span><span>{date}</span>
       </div>

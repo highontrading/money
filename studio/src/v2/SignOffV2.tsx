@@ -16,15 +16,18 @@ export const SignOffV2: React.FC<{share: string; sign: string; who: string; note
   return (
     <AbsoluteFill>
       <Desk surface={surface} seed="signoff" props={[{kind: 'pen', x: 640, y: 1500, rot: -20, w: 260}, {kind: 'coins', x: -40, y: 300, w: 230, rot: 12}, {kind: 'glasses', x: 700, y: 330, w: 300, rot: 15}]} />
-      <Device kind="phone" x={330} y={430} w={420} rot={-4} at={0} out={s}>
+      <Device kind="phone" x={370} y={380} w={340} rot={-4} at={0} out={s}>
         <div style={{position: 'absolute', inset: 0, background: '#ECE5DD'}}>
-          <div style={{background: '#1F2C34', color: '#fff', fontFamily: VF.sans, fontWeight: 700, fontSize: 24, padding: '58px 20px 14px'}}>Dost 📲</div>
-          <div style={{position: 'absolute', right: 18, top: 150, maxWidth: 300, background: '#DCF8C6', borderRadius: 14, padding: '14px 16px', fontFamily: VF.sans, fontWeight: 700, fontSize: 26, color: '#111', boxShadow: '0 1px 1px rgba(0,0,0,0.2)', opacity: ease(f, word(share, 'bhejo', -10), word(share, 'bhejo', -4))}}>
-            Yeh dekh 👀<br /><span style={{fontWeight: 900}}>MONEY THEORY</span>
+          <div style={{background: '#1F2C34', color: '#fff', fontFamily: VF.sans, fontWeight: 700, fontSize: 22, padding: '50px 18px 12px'}}>Dost</div>
+          <div style={{position: 'absolute', left: 14, top: 110, maxWidth: 230, background: '#fff', borderRadius: 12, padding: '10px 12px', fontFamily: VF.sans, fontWeight: 600, fontSize: 20, color: '#111', boxShadow: '0 1px 1px rgba(0,0,0,0.2)', opacity: ease(f, 4, 10)}}>Yaar, ek baat samjha…</div>
+          <div style={{position: 'absolute', right: 14, top: 190, width: 230, background: '#DCF8C6', borderRadius: 12, padding: 8, boxShadow: '0 1px 1px rgba(0,0,0,0.2)', opacity: ease(f, 10, 16)}}>
+            <div style={{height: 150, borderRadius: 8, background: '#222', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: VF.heavy, fontWeight: 900, fontSize: 28, lineHeight: 0.95, color: V.white, textAlign: 'center', letterSpacing: -1}}>MONEY<br /><span style={{color: V.yellow}}>THEORY</span></div>
+            <div style={{fontFamily: VF.sans, fontWeight: 700, fontSize: 20, color: '#111', marginTop: 6}}>Yeh dekh 👀</div>
           </div>
+          <div style={{position: 'absolute', right: 14, top: 440, background: V.yellow, borderRadius: 99, padding: '8px 16px', fontFamily: VF.heavy, fontWeight: 900, fontSize: 24, color: V.ink, transform: `scale(${interpolate(f - word(share, 'bhejo', -6), [0, 3, 6], [0, 1.2, 1], clamp)})`}}>SEND ↗</div>
         </div>
       </Device>
-      {f < s ? <div style={{position: 'absolute', left: 90, right: 90, top: 1350 - 280, textAlign: 'center', fontFamily: VF.hand, fontWeight: 700, fontSize: 58, color: V.white, textShadow: '2px 3px 8px rgba(0,0,0,0.8)', opacity: ease(f, 6, 14)}}>{who}</div> : null}
+      {f < s ? <div style={{position: 'absolute', left: 90, right: 90, top: 1110, textAlign: 'center', fontFamily: VF.hand, fontWeight: 700, fontSize: 58, color: V.white, textShadow: '2px 3px 8px rgba(0,0,0,0.8)', opacity: ease(f, 6, 14)}}>{who}</div> : null}
       {f >= logo ? (
         <AbsoluteFill style={{background: 'rgba(0,0,0,0.35)'}}>
           <Heavy words={['MONEY']} at={logo} size={210} color={V.white} y={560} />

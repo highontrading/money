@@ -41,6 +41,34 @@
    "license": "by 2.0",
    "author": "shankar s.",
    "file": "railway-ticket/station_hall.jpg"
+  },
+  "cement": {
+   "title": "Close up of stacked cement bags",
+   "page": "https://www.flickr.com/photos/26344495@N05/50550618521",
+   "license": "by 2.0",
+   "author": "Ivan Radic",
+   "file": "railway-ticket/cement.jpg"
+  },
+  "coal": {
+   "title": "Coal Heap",
+   "page": "http://www.geograph.org.uk/photo/68936",
+   "license": "by-sa 2.0",
+   "author": "Andy Beecroft",
+   "file": "railway-ticket/coal.jpg"
+  },
+  "grain": {
+   "title": "SACKS OF BASMATI RICE",
+   "page": "https://www.flickr.com/photos/61997808@N00/15467602642",
+   "license": "by 2.0",
+   "author": "RubyGoes",
+   "file": "railway-ticket/grain.jpg"
+  },
+  "train_vertical": {
+   "title": "File:A WDG-4 spotted heading south at Dum Dum Junction.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:A_WDG-4_spotted_heading_south_at_Dum_Dum_Junction.webm",
+   "license": "CC0",
+   "author": "Projjalm",
+   "file": "railway-ticket/train_vertical.webm"
   }
  },
  "farmer-share": {
@@ -114,26 +142,19 @@
    "author": "Sistak",
    "file": "farmer-share/milk_coop.jpg"
   },
-  "onion_one": {
-   "title": "Onions",
-   "page": "https://www.flickr.com/photos/39160147@N03/16078329022",
-   "license": "by 2.0",
-   "author": "JeepersMedia",
-   "file": "farmer-share/onion_one.jpg"
-  },
-  "tomato_one": {
-   "title": "Tomato",
-   "page": "https://www.flickr.com/photos/133904091@N04/24453432035",
-   "license": "by 2.0",
-   "author": "VV Nincic",
-   "file": "farmer-share/tomato_one.jpg"
-  },
   "potato_one": {
    "title": "Potato On White Background",
    "page": "https://www.rawpixel.com/image/5966199/potato-white-background",
    "license": "cc0 1.0",
    "author": "",
    "file": "farmer-share/potato_one.jpg"
+  },
+  "tomato_b": {
+   "title": "Tomato",
+   "page": "https://www.flickr.com/photos/29005306@N08/2700323949",
+   "license": "by 2.0",
+   "author": "photon_de",
+   "file": "farmer-share/tomato_b.jpg"
   }
  },
  "ipl-money": {
@@ -259,6 +280,13 @@
    "license": "CC BY-SA 4.0",
    "author": "ChiK",
    "file": "coin-cost/coins_set.png"
+  },
+  "coins_hand": {
+   "title": "I'm Rich!",
+   "page": "https://www.flickr.com/photos/27526538@N07/4901161447",
+   "license": "by-sa 2.0",
+   "author": "mynameisharsha",
+   "file": "coin-cost/coins_hand.jpg"
   }
  },
  "_desk": {
