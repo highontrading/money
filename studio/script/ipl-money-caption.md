@@ -14,4 +14,5 @@ Educational only · not financial advice. Media-rights figure from the 2022 auct
 
 #moneytheory #ipl #cricket #businessofsport #mediarights #bcci #paisa
 
-Photos & footage: "IPL Match -- Dr. D Y Patil Stadium" by Ashok666 (by-sa 2.0); desk wood textures (Openverse, CC BY 2.0: Tech109, pixelbuffer, jerrysEYES). Via Openverse / Wikimedia Commons. Narration voice: ElevenLabs (eleven_v4).
+
+Photos & footage: "IPL Match -- Dr. D Y Patil Stadium" by Ashok666 (by-sa 2.0); "Indian Cricket Fan" by Matt Dawson Photography (by 2.0); desk wood textures (Openverse, CC BY 2.0: Tech109, pixelbuffer, jerrysEYES). Via Openverse / Wikimedia Commons. Narration voice: ElevenLabs (eleven_v4).

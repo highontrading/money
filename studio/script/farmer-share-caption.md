@@ -14,4 +14,5 @@ Educational only · not financial advice. Source: RBI Working Paper 08/2024, 'Ve
 
 #moneytheory #farmers #onion #tomato #rbi #inflation #agriculture #india #paisa
 
-Photos & footage: "At the fringe vendors sell goods straight out of their cars-" by shankar s. (by 2.0); desk wood textures (Openverse, CC BY 2.0: Tech109, pixelbuffer, jerrysEYES). Via Openverse / Wikimedia Commons. Narration voice: ElevenLabs (eleven_v4).
+
+Photos & footage: "Onion Farmers, M.P. India" by vaibhav guptaa (by 2.0); "A closer look at the load of fresh onions" by shankar s. (by 2.0); "At the fringe vendors sell goods straight out of their cars-" by shankar s. (by 2.0); "India - Koyambedu Market - Faces 01" by mckaysavage (by 2.0); "Happy in Their Work" by string_bass_dave (by-sa 2.0); "Vegetable market India" by KimMaxPhoto (by 2.0); "Milk Cooperative - Rural Village" by Sistak (by-sa 2.0); desk wood textures (Openverse, CC BY 2.0: Tech109, pixelbuffer, jerrysEYES). Via Openverse / Wikimedia Commons. Narration voice: ElevenLabs (eleven_v4).

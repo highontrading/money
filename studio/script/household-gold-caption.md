@@ -14,4 +14,5 @@ Educational only · not financial advice. Estimates: ~25,000 t (World Gold Counc
 
 #moneytheory #gold #india #rbi #goldetf #savings #paisa
 
+
 Photos & footage: "loads of gold bangles" by jasleen_kaur (by-sa 2.0); "Gold Bangles" by spurekar (by 2.0); "Blue Goddess" by alex.janu (by 2.0); "Juroon" by priyam.n (by 2.0); "Knowing The Traditional Maharashtrian Jewellery Names" by nparekhcards (by-sa 2.0); "RBI-Tower.jpg" by unknown (CC BY-SA 3.0); desk wood textures (Openverse, CC BY 2.0: Tech109, pixelbuffer, jerrysEYES). Via Openverse / Wikimedia Commons. Narration voice: ElevenLabs (eleven_v4).

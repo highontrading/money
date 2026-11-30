@@ -91,7 +91,7 @@ const B03: React.FC = () => {
         <div style={{textAlign: 'center', fontFamily: VF.heavy, fontWeight: 900, fontSize: 74, lineHeight: 1, color: V.ink, letterSpacing: -1, opacity: useCurrentFrame() >= word('L03', 'crore', -2) ? 1 : 0.15}}>CRORE SUBSIDY</div>
         <div style={{display: 'flex', gap: 22, marginTop: 22}}>
           <div style={{width: 360, height: 230, overflow: 'hidden', border: '2px solid #222', flexShrink: 0}}>
-            <Img src={staticFile(R + 'station_hall.jpg')} style={{width: '100%', height: '100%', objectFit: 'cover', filter: 'grayscale(1) contrast(1.15)'}} />
+            <Img src={staticFile(R + 'chennai_central.jpg')} style={{width: '100%', height: '100%', objectFit: 'cover', filter: 'grayscale(1) contrast(1.15)'}} />
           </div>
           <div style={{flex: 1}}><Lines n={11} cols={2} gap={21} color="rgba(30,30,30,0.26)" /></div>
         </div>
