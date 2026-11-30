@@ -1,0 +1,15 @@
+# IPL economics · Instagram caption
+
+IPL team trophy na bhi jeete, phir bhi croron kamaati hai. Kaise? 🏏
+
+Is reel mein:
+• Media rights 2023-27: ₹48,390 crore
+• BCCI ka central pool, teams mein baanta jaata hai
+• Andaza: har team ~₹400 crore/saal sirf isse
+• Sponsors, tickets aur players ka purse
+
+Jo dost IPL ke liye raat bhar jaagta hai, use bhejo 📲
+
+Educational only · not financial advice. Media-rights figure from the 2022 auction (2023-27 cycle); team-level figures are reported estimates.
+
+#moneytheory #ipl #cricket #businessofsport #mediarights #bcci #paisa

@@ -73,6 +73,20 @@ sh tools/render_reel.sh <id>                                              # fina
 
 The voice is the Hindi narrator "Amrut Deshmukh". **Use the `eleven_v4` model for all narration** (the default in `tts_elevenlabs.py`; the first ten reels were made with `eleven_multilingual_v2`). Captions are timed from ElevenLabs' character alignment: each caption phrase (split at punctuation) is matched to the same phrase of the Devanagari text, so keep the punctuation of `cap` and `tts` in step. Re-take a line by passing its id to `tts_elevenlabs.py`; the other takes are kept. Each script's `moods` map sets the music intensity per scene, and `data_note` records the assumptions behind the numbers.
 
+## Style v2 pipeline
+
+v2 reels set `style: 'v2'` in their `index.tsx` and render through `src/v2/ReelV2.tsx` (hard cuts, push-in camera per beat, caption box, grade, steady music bed). Scenes are built from `src/v2/layers.tsx`.
+
+```
+python tools/desk_textures.py                     # portrait wood desk plates -> public/img/proc/desk_*.jpg
+python tools/stock.py search openverse "query"    # also: commons, commons-video, archive
+python tools/stock.py fetch <reel> <key> openverse <id>   # -> public/stock/<reel>/, credits in public/stock/credits.json
+python tools/cutout.py in.jpg out.png --crop      # background removal for cut-outs
+sh tools/prep_video.sh in.webm out.mp4            # stock clip -> H.264 with fast seeking
+python tools/stock_manifest.py                    # lets scenes prefer a clip when it exists (clipOr)
+TEMPO=1.08 SCENE_GAP=0.28 python tools/build_timeline.py script/<id>.json build/<id>/vo public src/data/<id>.json <id>
+```
+
 ## Layout rules
 
 - Instagram covers the top ~220 px, bottom ~380 px and the right rail; visuals live in y 400–1240, captions at y ~1270.
