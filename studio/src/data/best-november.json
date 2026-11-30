@@ -1,0 +1,1056 @@
+{
+ "fps": 30,
+ "duration": 2110,
+ "lines": [
+  {
+   "id": "L01",
+   "scene": "a",
+   "start": 14,
+   "end": 145,
+   "words": [
+    {
+     "text": "Sirf",
+     "hi": false,
+     "start": 14,
+     "end": 30
+    },
+    {
+     "text": "ek",
+     "hi": false,
+     "start": 30,
+     "end": 40
+    },
+    {
+     "text": "mahina.",
+     "hi": false,
+     "start": 40,
+     "end": 63
+    },
+    {
+     "text": "Aur",
+     "hi": false,
+     "start": 63,
+     "end": 73
+    },
+    {
+     "text": "bazaar",
+     "hi": false,
+     "start": 73,
+     "end": 90
+    },
+    {
+     "text": "lagbhag",
+     "hi": false,
+     "start": 90,
+     "end": 110
+    },
+    {
+     "text": "12%",
+     "hi": true,
+     "start": 110,
+     "end": 133
+    },
+    {
+     "text": "upar.",
+     "hi": false,
+     "start": 133,
+     "end": 145
+    }
+   ]
+  },
+  {
+   "id": "L02",
+   "scene": "a",
+   "start": 150,
+   "end": 296,
+   "words": [
+    {
+     "text": "Sensex",
+     "hi": false,
+     "start": 150,
+     "end": 167
+    },
+    {
+     "text": "aur",
+     "hi": false,
+     "start": 167,
+     "end": 178
+    },
+    {
+     "text": "Nifty",
+     "hi": false,
+     "start": 178,
+     "end": 193
+    },
+    {
+     "text": "ka",
+     "hi": false,
+     "start": 193,
+     "end": 201
+    },
+    {
+     "text": "21",
+     "hi": true,
+     "start": 201,
+     "end": 224
+    },
+    {
+     "text": "saal",
+     "hi": true,
+     "start": 224,
+     "end": 236
+    },
+    {
+     "text": "ka",
+     "hi": false,
+     "start": 236,
+     "end": 244
+    },
+    {
+     "text": "sabse",
+     "hi": false,
+     "start": 244,
+     "end": 259
+    },
+    {
+     "text": "achha",
+     "hi": false,
+     "start": 259,
+     "end": 274
+    },
+    {
+     "text": "November.",
+     "hi": false,
+     "start": 274,
+     "end": 296
+    }
+   ]
+  },
+  {
+   "id": "L03",
+   "scene": "a",
+   "start": 301,
+   "end": 539,
+   "words": [
+    {
+     "text": "28",
+     "hi": false,
+     "start": 301,
+     "end": 324
+    },
+    {
+     "text": "October",
+     "hi": false,
+     "start": 324,
+     "end": 343
+    },
+    {
+     "text": "ko",
+     "hi": false,
+     "start": 343,
+     "end": 351
+    },
+    {
+     "text": "Nifty",
+     "hi": false,
+     "start": 351,
+     "end": 366
+    },
+    {
+     "text": "tha",
+     "hi": false,
+     "start": 366,
+     "end": 376
+    },
+    {
+     "text": "lagbhag",
+     "hi": false,
+     "start": 376,
+     "end": 395
+    },
+    {
+     "text": "22,700.",
+     "hi": true,
+     "start": 395,
+     "end": 442
+    },
+    {
+     "text": "30",
+     "hi": false,
+     "start": 442,
+     "end": 464
+    },
+    {
+     "text": "November",
+     "hi": false,
+     "start": 464,
+     "end": 485
+    },
+    {
+     "text": "ko",
+     "hi": false,
+     "start": 485,
+     "end": 493
+    },
+    {
+     "text": "26,150.",
+     "hi": true,
+     "start": 493,
+     "end": 539
+    }
+   ]
+  },
+  {
+   "id": "L04",
+   "scene": "b",
+   "start": 557,
+   "end": 643,
+   "words": [
+    {
+     "text": "Kya",
+     "hi": false,
+     "start": 557,
+     "end": 572
+    },
+    {
+     "text": "badla?",
+     "hi": false,
+     "start": 572,
+     "end": 595
+    },
+    {
+     "text": "Videshi",
+     "hi": false,
+     "start": 595,
+     "end": 608
+    },
+    {
+     "text": "investor",
+     "hi": false,
+     "start": 608,
+     "end": 624
+    },
+    {
+     "text": "wapas",
+     "hi": true,
+     "start": 624,
+     "end": 634
+    },
+    {
+     "text": "aaye.",
+     "hi": false,
+     "start": 634,
+     "end": 643
+    }
+   ]
+  },
+  {
+   "id": "L05",
+   "scene": "b",
+   "start": 648,
+   "end": 869,
+   "words": [
+    {
+     "text": "Jo",
+     "hi": false,
+     "start": 648,
+     "end": 655
+    },
+    {
+     "text": "saal",
+     "hi": false,
+     "start": 655,
+     "end": 667
+    },
+    {
+     "text": "bhar",
+     "hi": false,
+     "start": 667,
+     "end": 678
+    },
+    {
+     "text": "bech",
+     "hi": false,
+     "start": 678,
+     "end": 690
+    },
+    {
+     "text": "rahe",
+     "hi": false,
+     "start": 690,
+     "end": 701
+    },
+    {
+     "text": "the,",
+     "hi": false,
+     "start": 701,
+     "end": 711
+    },
+    {
+     "text": "unhone",
+     "hi": false,
+     "start": 711,
+     "end": 726
+    },
+    {
+     "text": "November",
+     "hi": false,
+     "start": 726,
+     "end": 746
+    },
+    {
+     "text": "mein",
+     "hi": false,
+     "start": 746,
+     "end": 758
+    },
+    {
+     "text": "₹1.2",
+     "hi": true,
+     "start": 758,
+     "end": 779
+    },
+    {
+     "text": "lakh",
+     "hi": true,
+     "start": 779,
+     "end": 791
+    },
+    {
+     "text": "crore",
+     "hi": true,
+     "start": 791,
+     "end": 804
+    },
+    {
+     "text": "se",
+     "hi": false,
+     "start": 804,
+     "end": 812
+    },
+    {
+     "text": "zyada",
+     "hi": false,
+     "start": 812,
+     "end": 825
+    },
+    {
+     "text": "ke",
+     "hi": false,
+     "start": 825,
+     "end": 833
+    },
+    {
+     "text": "shares",
+     "hi": false,
+     "start": 833,
+     "end": 849
+    },
+    {
+     "text": "khareede.",
+     "hi": false,
+     "start": 849,
+     "end": 869
+    }
+   ]
+  },
+  {
+   "id": "L06",
+   "scene": "b",
+   "start": 873,
+   "end": 985,
+   "words": [
+    {
+     "text": "Rupee",
+     "hi": false,
+     "start": 873,
+     "end": 888
+    },
+    {
+     "text": "bhi",
+     "hi": false,
+     "start": 888,
+     "end": 899
+    },
+    {
+     "text": "sambhla.",
+     "hi": false,
+     "start": 899,
+     "end": 918
+    },
+    {
+     "text": "95",
+     "hi": true,
+     "start": 918,
+     "end": 937
+    },
+    {
+     "text": "se",
+     "hi": false,
+     "start": 937,
+     "end": 944
+    },
+    {
+     "text": "lagbhag",
+     "hi": false,
+     "start": 944,
+     "end": 960
+    },
+    {
+     "text": "92",
+     "hi": true,
+     "start": 960,
+     "end": 979
+    },
+    {
+     "text": "pe.",
+     "hi": false,
+     "start": 979,
+     "end": 985
+    }
+   ]
+  },
+  {
+   "id": "L07",
+   "scene": "b",
+   "start": 990,
+   "end": 1097,
+   "words": [
+    {
+     "text": "Aur",
+     "hi": false,
+     "start": 990,
+     "end": 999
+    },
+    {
+     "text": "US-India",
+     "hi": false,
+     "start": 999,
+     "end": 1015
+    },
+    {
+     "text": "trade",
+     "hi": true,
+     "start": 1015,
+     "end": 1027
+    },
+    {
+     "text": "deal",
+     "hi": true,
+     "start": 1027,
+     "end": 1037
+    },
+    {
+     "text": "ki",
+     "hi": false,
+     "start": 1037,
+     "end": 1044
+    },
+    {
+     "text": "ummeed",
+     "hi": false,
+     "start": 1044,
+     "end": 1058
+    },
+    {
+     "text": "ne",
+     "hi": false,
+     "start": 1058,
+     "end": 1065
+    },
+    {
+     "text": "mood",
+     "hi": false,
+     "start": 1065,
+     "end": 1075
+    },
+    {
+     "text": "badal",
+     "hi": false,
+     "start": 1075,
+     "end": 1087
+    },
+    {
+     "text": "diya.",
+     "hi": false,
+     "start": 1087,
+     "end": 1097
+    }
+   ]
+  },
+  {
+   "id": "L08",
+   "scene": "c",
+   "start": 1115,
+   "end": 1232,
+   "words": [
+    {
+     "text": "Ab",
+     "hi": false,
+     "start": 1115,
+     "end": 1128
+    },
+    {
+     "text": "socho.",
+     "hi": false,
+     "start": 1128,
+     "end": 1151
+    },
+    {
+     "text": "October",
+     "hi": false,
+     "start": 1151,
+     "end": 1165
+    },
+    {
+     "text": "mein",
+     "hi": false,
+     "start": 1165,
+     "end": 1174
+    },
+    {
+     "text": "darr",
+     "hi": false,
+     "start": 1174,
+     "end": 1183
+    },
+    {
+     "text": "ke",
+     "hi": false,
+     "start": 1183,
+     "end": 1189
+    },
+    {
+     "text": "sab",
+     "hi": true,
+     "start": 1189,
+     "end": 1197
+    },
+    {
+     "text": "bech",
+     "hi": true,
+     "start": 1197,
+     "end": 1206
+    },
+    {
+     "text": "diya",
+     "hi": false,
+     "start": 1206,
+     "end": 1215
+    },
+    {
+     "text": "hota",
+     "hi": false,
+     "start": 1215,
+     "end": 1224
+    },
+    {
+     "text": "toh?",
+     "hi": false,
+     "start": 1224,
+     "end": 1232
+    }
+   ]
+  },
+  {
+   "id": "L09",
+   "scene": "c",
+   "start": 1237,
+   "end": 1304,
+   "words": [
+    {
+     "text": "Aap",
+     "hi": false,
+     "start": 1237,
+     "end": 1245
+    },
+    {
+     "text": "yeh",
+     "hi": false,
+     "start": 1245,
+     "end": 1253
+    },
+    {
+     "text": "poori",
+     "hi": false,
+     "start": 1253,
+     "end": 1265
+    },
+    {
+     "text": "rally",
+     "hi": false,
+     "start": 1265,
+     "end": 1276
+    },
+    {
+     "text": "miss",
+     "hi": true,
+     "start": 1276,
+     "end": 1286
+    },
+    {
+     "text": "kar",
+     "hi": false,
+     "start": 1286,
+     "end": 1294
+    },
+    {
+     "text": "dete.",
+     "hi": false,
+     "start": 1294,
+     "end": 1304
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "scene": "c",
+   "start": 1309,
+   "end": 1428,
+   "words": [
+    {
+     "text": "Bazaar",
+     "hi": false,
+     "start": 1309,
+     "end": 1323
+    },
+    {
+     "text": "ke",
+     "hi": false,
+     "start": 1323,
+     "end": 1329
+    },
+    {
+     "text": "achhe",
+     "hi": false,
+     "start": 1329,
+     "end": 1341
+    },
+    {
+     "text": "din",
+     "hi": false,
+     "start": 1341,
+     "end": 1349
+    },
+    {
+     "text": "aksar",
+     "hi": false,
+     "start": 1349,
+     "end": 1361
+    },
+    {
+     "text": "bure",
+     "hi": false,
+     "start": 1361,
+     "end": 1371
+    },
+    {
+     "text": "dino",
+     "hi": false,
+     "start": 1371,
+     "end": 1381
+    },
+    {
+     "text": "ke",
+     "hi": false,
+     "start": 1381,
+     "end": 1388
+    },
+    {
+     "text": "thik",
+     "hi": true,
+     "start": 1388,
+     "end": 1398
+    },
+    {
+     "text": "baad",
+     "hi": true,
+     "start": 1398,
+     "end": 1408
+    },
+    {
+     "text": "aate",
+     "hi": false,
+     "start": 1408,
+     "end": 1418
+    },
+    {
+     "text": "hain.",
+     "hi": false,
+     "start": 1418,
+     "end": 1428
+    }
+   ]
+  },
+  {
+   "id": "L11",
+   "scene": "c",
+   "start": 1433,
+   "end": 1537,
+   "words": [
+    {
+     "text": "Isliye",
+     "hi": false,
+     "start": 1433,
+     "end": 1449
+    },
+    {
+     "text": "kehte",
+     "hi": false,
+     "start": 1449,
+     "end": 1463
+    },
+    {
+     "text": "hain:",
+     "hi": false,
+     "start": 1463,
+     "end": 1475
+    },
+    {
+     "text": "time",
+     "hi": true,
+     "start": 1475,
+     "end": 1486
+    },
+    {
+     "text": "in",
+     "hi": true,
+     "start": 1486,
+     "end": 1492
+    },
+    {
+     "text": "the",
+     "hi": true,
+     "start": 1492,
+     "end": 1501
+    },
+    {
+     "text": "market,",
+     "hi": true,
+     "start": 1501,
+     "end": 1516
+    },
+    {
+     "text": "timing",
+     "hi": false,
+     "start": 1516,
+     "end": 1528
+    },
+    {
+     "text": "nahi.",
+     "hi": false,
+     "start": 1528,
+     "end": 1537
+    }
+   ]
+  },
+  {
+   "id": "L12",
+   "scene": "d",
+   "start": 1555,
+   "end": 1661,
+   "words": [
+    {
+     "text": "Par",
+     "hi": false,
+     "start": 1555,
+     "end": 1562
+    },
+    {
+     "text": "itni",
+     "hi": false,
+     "start": 1562,
+     "end": 1571
+    },
+    {
+     "text": "tez",
+     "hi": false,
+     "start": 1571,
+     "end": 1579
+    },
+    {
+     "text": "rally",
+     "hi": false,
+     "start": 1579,
+     "end": 1589
+    },
+    {
+     "text": "ke",
+     "hi": false,
+     "start": 1589,
+     "end": 1595
+    },
+    {
+     "text": "baad",
+     "hi": false,
+     "start": 1595,
+     "end": 1604
+    },
+    {
+     "text": "profit",
+     "hi": true,
+     "start": 1604,
+     "end": 1616
+    },
+    {
+     "text": "booking",
+     "hi": true,
+     "start": 1616,
+     "end": 1630
+    },
+    {
+     "text": "bhi",
+     "hi": false,
+     "start": 1630,
+     "end": 1638
+    },
+    {
+     "text": "aa",
+     "hi": false,
+     "start": 1638,
+     "end": 1643
+    },
+    {
+     "text": "sakti",
+     "hi": false,
+     "start": 1643,
+     "end": 1654
+    },
+    {
+     "text": "hai.",
+     "hi": false,
+     "start": 1654,
+     "end": 1661
+    }
+   ]
+  },
+  {
+   "id": "L13",
+   "scene": "d",
+   "start": 1666,
+   "end": 1784,
+   "words": [
+    {
+     "text": "Toh",
+     "hi": false,
+     "start": 1666,
+     "end": 1679
+    },
+    {
+     "text": "SIP",
+     "hi": false,
+     "start": 1679,
+     "end": 1692
+    },
+    {
+     "text": "chalne",
+     "hi": false,
+     "start": 1692,
+     "end": 1714
+    },
+    {
+     "text": "do.",
+     "hi": false,
+     "start": 1714,
+     "end": 1724
+    },
+    {
+     "text": "Aur",
+     "hi": false,
+     "start": 1724,
+     "end": 1731
+    },
+    {
+     "text": "ek",
+     "hi": true,
+     "start": 1731,
+     "end": 1737
+    },
+    {
+     "text": "saath",
+     "hi": true,
+     "start": 1737,
+     "end": 1748
+    },
+    {
+     "text": "bada",
+     "hi": false,
+     "start": 1748,
+     "end": 1757
+    },
+    {
+     "text": "daav",
+     "hi": false,
+     "start": 1757,
+     "end": 1766
+    },
+    {
+     "text": "mat",
+     "hi": false,
+     "start": 1766,
+     "end": 1773
+    },
+    {
+     "text": "lagao.",
+     "hi": false,
+     "start": 1773,
+     "end": 1784
+    }
+   ]
+  },
+  {
+   "id": "L14",
+   "scene": "e",
+   "start": 1802,
+   "end": 1927,
+   "words": [
+    {
+     "text": "Jisne",
+     "hi": false,
+     "start": 1802,
+     "end": 1816
+    },
+    {
+     "text": "October",
+     "hi": false,
+     "start": 1816,
+     "end": 1834
+    },
+    {
+     "text": "mein",
+     "hi": false,
+     "start": 1834,
+     "end": 1845
+    },
+    {
+     "text": "darr",
+     "hi": false,
+     "start": 1845,
+     "end": 1857
+    },
+    {
+     "text": "ke",
+     "hi": false,
+     "start": 1857,
+     "end": 1864
+    },
+    {
+     "text": "SIP",
+     "hi": false,
+     "start": 1864,
+     "end": 1874
+    },
+    {
+     "text": "band",
+     "hi": false,
+     "start": 1874,
+     "end": 1885
+    },
+    {
+     "text": "ki",
+     "hi": false,
+     "start": 1885,
+     "end": 1892
+    },
+    {
+     "text": "thi,",
+     "hi": false,
+     "start": 1892,
+     "end": 1902
+    },
+    {
+     "text": "usse",
+     "hi": false,
+     "start": 1902,
+     "end": 1910
+    },
+    {
+     "text": "yeh",
+     "hi": false,
+     "start": 1910,
+     "end": 1917
+    },
+    {
+     "text": "bhejo.",
+     "hi": true,
+     "start": 1917,
+     "end": 1927
+    }
+   ]
+  },
+  {
+   "id": "L15",
+   "scene": "e",
+   "start": 1932,
+   "end": 2014,
+   "words": [
+    {
+     "text": "Paisa",
+     "hi": false,
+     "start": 1932,
+     "end": 1950
+    },
+    {
+     "text": "samjho.",
+     "hi": false,
+     "start": 1950,
+     "end": 1972
+    },
+    {
+     "text": "Yeh",
+     "hi": false,
+     "start": 1972,
+     "end": 1980
+    },
+    {
+     "text": "hai",
+     "hi": false,
+     "start": 1980,
+     "end": 1988
+    },
+    {
+     "text": "Money",
+     "hi": true,
+     "start": 1988,
+     "end": 2000
+    },
+    {
+     "text": "Theory.",
+     "hi": true,
+     "start": 2000,
+     "end": 2014
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "a",
+   "start": 0,
+   "end": 548
+  },
+  {
+   "id": "b",
+   "start": 548,
+   "end": 1106
+  },
+  {
+   "id": "c",
+   "start": 1106,
+   "end": 1546
+  },
+  {
+   "id": "d",
+   "start": 1546,
+   "end": 1793
+  },
+  {
+   "id": "e",
+   "start": 1793,
+   "end": 2110
+  }
+ ],
+ "audio": "audio/best-november/narration.wav",
+ "music": "audio/best-november/music.wav",
+ "sfx": []
+}

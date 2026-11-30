@@ -37,7 +37,7 @@ export const Desk: React.FC<{surface: Surface; children?: React.ReactNode}> = ({
   };
   return (
     <AbsoluteFill style={bg[surface]}>
-      {surface === 'wood' ? <Img src={staticFile('img/proc/tex_wood.jpg')} style={{position: 'absolute', inset: 0, width: W, height: H, objectFit: 'cover'}} /> : null}
+      {surface === 'wood' ? <Img src={staticFile('img/tex_wood.jpg')} style={{position: 'absolute', inset: 0, width: W, height: H, objectFit: 'cover'}} /> : null}
       {surface !== 'studio' && surface !== 'dark' ? (
         <Img src={staticFile('img/paper_wrinkled.jpg')} style={{position: 'absolute', inset: 0, width: W, height: H, objectFit: 'cover', mixBlendMode: 'multiply', opacity: surface === 'grid' ? 0.35 : 0.22}} />
       ) : null}

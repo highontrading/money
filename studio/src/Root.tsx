@@ -26,6 +26,13 @@ import {festiveLoans} from './episodes/festiveLoans';
 import {diwaliGames} from './episodes/diwaliGames';
 import {binanceHack} from './episodes/binanceHack';
 import {DeskStyleTest} from './desk/styleTest';
+import {DeskDef, DeskEpisode} from './desk/DeskEpisode';
+import {DeskCover, DeskCoverProps} from './desk/cover';
+import {rbiDec} from './episodes/rbiDec';
+import {bestNovember} from './episodes/bestNovember';
+import {upiFee} from './episodes/upiFee';
+import {phonepeIpo} from './episodes/phonepeIpo';
+import {goldCools} from './episodes/goldCools';
 import {FPS, H, W} from './theme';
 import {LongEpisode} from './longform/LongEpisode';
 import {LH, LW} from './longform/frame';
@@ -62,6 +69,16 @@ const EPISODES: {def: EpisodeDef; cover: CoverProps}[] = [
 // components, so each episode gets its own wrapper component instead.
 const COMPONENTS = Object.fromEntries(EPISODES.map(({def}) => [def.id, () => <Episode def={def} />]));
 
+// Desk-style (v2) Reels.
+const DESK: {def: DeskDef; cover: DeskCoverProps}[] = [
+  {def: rbiDec, cover: {top: '4 DECEMBER', big: 'EMI ↑?', bottom: 'RBI KA FAISLA', photo: 'rbi.jpg', pos: '45% 50%'}},
+  {def: bestNovember, cover: {top: 'BAZAAR', big: '+12%', bigTone: 'green', bottom: '21 SAAL KA BEST NOVEMBER', photo: 'bse.jpg', pos: '50% 35%', bigSize: 260}},
+  {def: upiFee, cover: {top: 'UPI AB', big: 'FREE NAHI?', bottom: 'SACH KYA HAI', photo: 'chai_stall.jpg', surface: 'wood', bigSize: 190}},
+  {def: phonepeIpo, cover: {top: 'UPI FREE HAI', big: 'PHONEPE', bigTone: 'yellow', bottom: 'KAMAATA KAISE?', photo: 'cardterminal.jpg', surface: 'felt', bigSize: 200}},
+  {def: goldCools, cover: {top: 'SONA', big: '−₹17,000', bottom: 'DIWALI KE BAAD SASTA KYUN?', photo: 'goldbangles.jpg', surface: 'wood', bigSize: 200}},
+];
+const DESK_COMPONENTS = Object.fromEntries(DESK.map(({def}) => [def.id, () => <DeskEpisode def={def} />]));
+
 const IpoJourney = () => <LongEpisode def={ipoJourney} />;
 
 const Root: React.FC = () => (
@@ -70,6 +87,12 @@ const Root: React.FC = () => (
       <React.Fragment key={def.id}>
         <Composition id={def.id} component={COMPONENTS[def.id]} durationInFrames={def.timeline.duration} fps={FPS} width={W} height={H} />
         <Still id={def.id + '-cover'} component={Cover} defaultProps={cover} width={W} height={H} />
+      </React.Fragment>
+    ))}
+    {DESK.map(({def, cover}) => (
+      <React.Fragment key={def.id}>
+        <Composition id={def.id} component={DESK_COMPONENTS[def.id]} durationInFrames={def.timeline.duration} fps={FPS} width={W} height={H} />
+        <Still id={def.id + '-cover'} component={DeskCover} defaultProps={cover} width={W} height={H} />
       </React.Fragment>
     ))}
     {/* Desk style (v2) sample */}

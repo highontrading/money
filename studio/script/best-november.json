@@ -1,0 +1,21 @@
+{
+ "title": "Bazaar ka 21 saal ka sabse achha November",
+ "data_note": "Sensex and Nifty up ~12% in November 2026, strongest November in 21 years (Daijiworld, Telangana Today). Nifty ~22,700 on 28 Oct (RBI reference) and 26,150.55 close on 30 Nov, an 11-month high (Nation Press). FII net buying in November ~Rs 1.22 lakh crore per NSDL (other reports up to Rs 1.54 lakh crore), after record outflows earlier in 2026. Rupee ~95 (late Oct) to ~92.3 (30 Nov). US-India trade-talk optimism cited.",
+ "lines": [
+  {"id": "L01", "scene": "a", "cap": "Sirf ek mahina. Aur bazaar lagbhag *12%* upar.", "tts": "सिर्फ़ एक महीना. और बाज़ार, लगभग बारह परसेंट ऊपर."},
+  {"id": "L02", "scene": "a", "cap": "Sensex aur Nifty ka *21 saal* ka sabse achha November.", "tts": "सेंसेक्स और निफ़्टी का, इक्कीस साल का सबसे अच्छा नवंबर."},
+  {"id": "L03", "scene": "a", "cap": "28 October ko Nifty tha lagbhag *22,700.* 30 November ko *26,150.*", "tts": "अट्ठाईस अक्टूबर को निफ़्टी था, लगभग बाईस हज़ार सात सौ. तीस नवंबर को, छब्बीस हज़ार एक सौ पचास."},
+  {"id": "L04", "scene": "b", "cap": "Kya badla? Videshi investor *wapas* aaye.", "tts": "क्या बदला? विदेशी इन्वेस्टर वापस आए."},
+  {"id": "L05", "scene": "b", "cap": "Jo saal bhar bech rahe the, unhone November mein *₹1.2 lakh crore* se zyada ke shares khareede.", "tts": "जो साल भर बेच रहे थे, उन्होंने नवंबर में, एक पॉइंट दो लाख करोड़ से ज़्यादा के शेयर्स ख़रीदे."},
+  {"id": "L06", "scene": "b", "cap": "Rupee bhi sambhla. *95* se lagbhag *92* pe.", "tts": "रुपया भी संभला. पचानवे से, लगभग बानवे पे."},
+  {"id": "L07", "scene": "b", "cap": "Aur US-India *trade deal* ki ummeed ne mood badal diya.", "tts": "और यू एस इंडिया ट्रेड डील की उम्मीद ने, मूड बदल दिया."},
+  {"id": "L08", "scene": "c", "cap": "Ab socho. October mein darr ke *sab bech* diya hota toh?", "tts": "अब सोचो. अक्टूबर में डर के, सब बेच दिया होता तो?"},
+  {"id": "L09", "scene": "c", "cap": "Aap yeh poori rally *miss* kar dete.", "tts": "आप यह पूरी रैली, मिस कर देते."},
+  {"id": "L10", "scene": "c", "cap": "Bazaar ke achhe din aksar bure dino ke *thik baad* aate hain.", "tts": "बाज़ार के अच्छे दिन, अक्सर बुरे दिनों के ठीक बाद आते हैं."},
+  {"id": "L11", "scene": "c", "cap": "Isliye kehte hain: *time in the market,* timing nahi.", "tts": "इसलिए कहते हैं. टाइम इन द मार्केट, टाइमिंग नहीं."},
+  {"id": "L12", "scene": "d", "cap": "Par itni tez rally ke baad *profit booking* bhi aa sakti hai.", "tts": "पर इतनी तेज़ रैली के बाद, प्रॉफ़िट बुकिंग भी आ सकती है."},
+  {"id": "L13", "scene": "d", "cap": "Toh SIP chalne do. Aur *ek saath* bada daav mat lagao.", "tts": "तो एस आई पी चलने दो. और एक साथ बड़ा दाँव मत लगाओ."},
+  {"id": "L14", "scene": "e", "cap": "Jisne October mein darr ke SIP band ki thi, usse yeh *bhejo.*", "tts": "जिसने अक्टूबर में डर के एस आई पी बंद की थी, उसे यह भेजो."},
+  {"id": "L15", "scene": "e", "cap": "Paisa samjho. Yeh hai *Money Theory.*", "tts": "पैसा समझो. यह है मनी थ्योरी."}
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "title": "UPI ab free nahi? Sach kya hai",
+ "data_note": "From 15 Oct 2026: 0.4% MDR on person-to-merchant UPI payments above Rs 2,000, capped at Rs 300 (reached at Rs 75,000+). Railways, telecom, fuel, insurance: flat Rs 5 per transaction above Rs 2,000. Fee is paid by the merchant and cannot be passed on; apps cannot add platform fees. P2P transfers and P2M up to Rs 2,000 stay free; govt says ~96% of P2M transactions unaffected (YourStory, Moneylife, ThePrint).",
+ "lines": [
+  {"id": "L01", "scene": "a", "cap": "UPI ab *free nahi?* WhatsApp pe yeh message ghoom raha hai.", "tts": "यू पी आई अब फ़्री नहीं? व्हॉट्सऐप पे यह मैसेज घूम रहा है."},
+  {"id": "L02", "scene": "a", "cap": "Sach kya hai? *15 October* se ek naya niyam aaya.", "tts": "सच क्या है? पंद्रह अक्टूबर से, एक नया नियम आया."},
+  {"id": "L03", "scene": "b", "cap": "Dukaan ko UPI se *₹2,000 se zyada* ka payment, toh ek fees lagti hai.", "tts": "दुकान को यू पी आई से, दो हज़ार से ज़्यादा का पेमेंट, तो एक फ़ीस लगती है."},
+  {"id": "L04", "scene": "b", "cap": "*0.4%.* Yaani ₹10,000 ke payment pe *₹40.*", "tts": "ज़ीरो पॉइंट चार परसेंट. यानी दस हज़ार के पेमेंट पे, चालीस रुपये."},
+  {"id": "L05", "scene": "b", "cap": "Aur zyada se zyada *₹300.*", "tts": "और ज़्यादा से ज़्यादा, तीन सौ रुपये."},
+  {"id": "L06", "scene": "c", "cap": "Par yeh fees bharta kaun hai? *Aap nahi.* Dukaandaar.", "tts": "पर यह फ़ीस भरता कौन है? आप नहीं. दुकानदार."},
+  {"id": "L07", "scene": "c", "cap": "Aur niyam kehta hai: dukaandaar yeh fees aap pe *daal nahi* sakta.", "tts": "और नियम कहता है. दुकानदार यह फ़ीस, आप पे डाल नहीं सकता."},
+  {"id": "L08", "scene": "d", "cap": "Dost ko paise bheje? *Koi fees nahi.*", "tts": "दोस्त को पैसे भेजे? कोई फ़ीस नहीं."},
+  {"id": "L09", "scene": "d", "cap": "₹2,000 tak ki kharidaari bhi free. Sarkar ke mutabik lagbhag *96%* merchant payments pe koi fees nahi.", "tts": "दो हज़ार तक की ख़रीदारी भी फ़्री. सरकार के मुताबिक, लगभग छियानवे परसेंट मर्चेंट पेमेंट्स पे, कोई फ़ीस नहीं."},
+  {"id": "L10", "scene": "d", "cap": "Railway, recharge, petrol, insurance? ₹2,000 se upar sirf *₹5* flat.", "tts": "रेलवे, रीचार्ज, पेट्रोल, इंश्योरेंस? दो हज़ार से ऊपर, सिर्फ़ पाँच रुपये फ़्लैट."},
+  {"id": "L11", "scene": "e", "cap": "Fees kyun? Banks aur apps ko UPI chalane ka *kharcha* aata hai.", "tts": "फ़ीस क्यों? बैंक्स और ऐप्स को, यू पी आई चलाने का ख़र्चा आता है."},
+  {"id": "L12", "scene": "e", "cap": "Toh dukaandaar 'UPI charge' maange, toh yaad rakho: yeh *niyam ke khilaaf* hai.", "tts": "तो दुकानदार यू पी आई चार्ज माँगे, तो याद रखो. यह नियम के ख़िलाफ़ है."},
+  {"id": "L13", "scene": "f", "cap": "Jo kehta hai 'UPI pe ab tax lagega', usse yeh *bhejo.*", "tts": "जो कहता है, यू पी आई पे अब टैक्स लगेगा, उसे यह भेजो."},
+  {"id": "L14", "scene": "f", "cap": "Paisa samjho. Yeh hai *Money Theory.*", "tts": "पैसा समझो. यह है मनी थ्योरी."}
+ ]
+}

@@ -1,0 +1,1115 @@
+{
+ "fps": 30,
+ "duration": 2386,
+ "lines": [
+  {
+   "id": "L01",
+   "scene": "a",
+   "start": 14,
+   "end": 111,
+   "words": [
+    {
+     "text": "UPI",
+     "hi": false,
+     "start": 14,
+     "end": 28
+    },
+    {
+     "text": "free",
+     "hi": false,
+     "start": 28,
+     "end": 46
+    },
+    {
+     "text": "hai.",
+     "hi": false,
+     "start": 46,
+     "end": 61
+    },
+    {
+     "text": "Phir",
+     "hi": false,
+     "start": 61,
+     "end": 68
+    },
+    {
+     "text": "PhonePe",
+     "hi": true,
+     "start": 68,
+     "end": 78
+    },
+    {
+     "text": "paise",
+     "hi": false,
+     "start": 78,
+     "end": 86
+    },
+    {
+     "text": "kaise",
+     "hi": false,
+     "start": 86,
+     "end": 95
+    },
+    {
+     "text": "kamaata",
+     "hi": false,
+     "start": 95,
+     "end": 105
+    },
+    {
+     "text": "hai?",
+     "hi": false,
+     "start": 105,
+     "end": 111
+    }
+   ]
+  },
+  {
+   "id": "L02",
+   "scene": "a",
+   "start": 116,
+   "end": 209,
+   "words": [
+    {
+     "text": "Aur",
+     "hi": false,
+     "start": 116,
+     "end": 123
+    },
+    {
+     "text": "ab",
+     "hi": false,
+     "start": 123,
+     "end": 129
+    },
+    {
+     "text": "yeh",
+     "hi": false,
+     "start": 129,
+     "end": 137
+    },
+    {
+     "text": "company",
+     "hi": false,
+     "start": 137,
+     "end": 151
+    },
+    {
+     "text": "IPO",
+     "hi": true,
+     "start": 151,
+     "end": 159
+    },
+    {
+     "text": "laane",
+     "hi": false,
+     "start": 159,
+     "end": 170
+    },
+    {
+     "text": "ki",
+     "hi": false,
+     "start": 170,
+     "end": 176
+    },
+    {
+     "text": "taiyaari",
+     "hi": false,
+     "start": 176,
+     "end": 192
+    },
+    {
+     "text": "mein",
+     "hi": false,
+     "start": 192,
+     "end": 201
+    },
+    {
+     "text": "hai.",
+     "hi": false,
+     "start": 201,
+     "end": 209
+    }
+   ]
+  },
+  {
+   "id": "L03",
+   "scene": "b",
+   "start": 227,
+   "end": 426,
+   "words": [
+    {
+     "text": "Pehle",
+     "hi": false,
+     "start": 227,
+     "end": 245
+    },
+    {
+     "text": "size",
+     "hi": false,
+     "start": 245,
+     "end": 260
+    },
+    {
+     "text": "dekho.",
+     "hi": false,
+     "start": 260,
+     "end": 277
+    },
+    {
+     "text": "UPI",
+     "hi": false,
+     "start": 277,
+     "end": 286
+    },
+    {
+     "text": "ke",
+     "hi": false,
+     "start": 286,
+     "end": 293
+    },
+    {
+     "text": "har",
+     "hi": false,
+     "start": 293,
+     "end": 302
+    },
+    {
+     "text": "100",
+     "hi": true,
+     "start": 302,
+     "end": 330
+    },
+    {
+     "text": "payment",
+     "hi": false,
+     "start": 330,
+     "end": 347
+    },
+    {
+     "text": "mein",
+     "hi": false,
+     "start": 347,
+     "end": 358
+    },
+    {
+     "text": "se",
+     "hi": false,
+     "start": 358,
+     "end": 365
+    },
+    {
+     "text": "lagbhag",
+     "hi": false,
+     "start": 365,
+     "end": 382
+    },
+    {
+     "text": "45",
+     "hi": true,
+     "start": 382,
+     "end": 402
+    },
+    {
+     "text": "PhonePe",
+     "hi": false,
+     "start": 402,
+     "end": 419
+    },
+    {
+     "text": "se.",
+     "hi": false,
+     "start": 419,
+     "end": 426
+    }
+   ]
+  },
+  {
+   "id": "L04",
+   "scene": "b",
+   "start": 430,
+   "end": 496,
+   "words": [
+    {
+     "text": "Google",
+     "hi": false,
+     "start": 430,
+     "end": 445
+    },
+    {
+     "text": "Pay",
+     "hi": false,
+     "start": 445,
+     "end": 453
+    },
+    {
+     "text": "se",
+     "hi": false,
+     "start": 453,
+     "end": 460
+    },
+    {
+     "text": "lagbhag",
+     "hi": false,
+     "start": 460,
+     "end": 477
+    },
+    {
+     "text": "32.",
+     "hi": true,
+     "start": 477,
+     "end": 496
+    }
+   ]
+  },
+  {
+   "id": "L05",
+   "scene": "c",
+   "start": 514,
+   "end": 678,
+   "words": [
+    {
+     "text": "Par",
+     "hi": false,
+     "start": 514,
+     "end": 524
+    },
+    {
+     "text": "aapke",
+     "hi": false,
+     "start": 524,
+     "end": 538
+    },
+    {
+     "text": "payment",
+     "hi": false,
+     "start": 538,
+     "end": 557
+    },
+    {
+     "text": "se",
+     "hi": false,
+     "start": 557,
+     "end": 565
+    },
+    {
+     "text": "seedhi",
+     "hi": false,
+     "start": 565,
+     "end": 582
+    },
+    {
+     "text": "kamaai",
+     "hi": false,
+     "start": 582,
+     "end": 599
+    },
+    {
+     "text": "na",
+     "hi": true,
+     "start": 599,
+     "end": 607
+    },
+    {
+     "text": "ke",
+     "hi": true,
+     "start": 607,
+     "end": 614
+    },
+    {
+     "text": "barabar.",
+     "hi": true,
+     "start": 614,
+     "end": 633
+    },
+    {
+     "text": "Toh",
+     "hi": false,
+     "start": 633,
+     "end": 641
+    },
+    {
+     "text": "paisa",
+     "hi": false,
+     "start": 641,
+     "end": 652
+    },
+    {
+     "text": "aata",
+     "hi": false,
+     "start": 652,
+     "end": 661
+    },
+    {
+     "text": "kahan",
+     "hi": false,
+     "start": 661,
+     "end": 672
+    },
+    {
+     "text": "se?",
+     "hi": false,
+     "start": 672,
+     "end": 678
+    }
+   ]
+  },
+  {
+   "id": "L06",
+   "scene": "c",
+   "start": 683,
+   "end": 857,
+   "words": [
+    {
+     "text": "Ek:",
+     "hi": false,
+     "start": 683,
+     "end": 710
+    },
+    {
+     "text": "dukaanon",
+     "hi": false,
+     "start": 710,
+     "end": 737
+    },
+    {
+     "text": "se.",
+     "hi": false,
+     "start": 737,
+     "end": 746
+    },
+    {
+     "text": "Payment",
+     "hi": true,
+     "start": 746,
+     "end": 763
+    },
+    {
+     "text": "gateway",
+     "hi": true,
+     "start": 763,
+     "end": 780
+    },
+    {
+     "text": "aur",
+     "hi": false,
+     "start": 780,
+     "end": 789
+    },
+    {
+     "text": "sound",
+     "hi": false,
+     "start": 789,
+     "end": 802
+    },
+    {
+     "text": "box",
+     "hi": false,
+     "start": 802,
+     "end": 811
+    },
+    {
+     "text": "ka",
+     "hi": false,
+     "start": 811,
+     "end": 818
+    },
+    {
+     "text": "mahine",
+     "hi": false,
+     "start": 818,
+     "end": 833
+    },
+    {
+     "text": "ka",
+     "hi": false,
+     "start": 833,
+     "end": 840
+    },
+    {
+     "text": "kiraaya.",
+     "hi": false,
+     "start": 840,
+     "end": 857
+    }
+   ]
+  },
+  {
+   "id": "L07",
+   "scene": "c",
+   "start": 862,
+   "end": 995,
+   "words": [
+    {
+     "text": "Do:",
+     "hi": false,
+     "start": 862,
+     "end": 890
+    },
+    {
+     "text": "loan",
+     "hi": true,
+     "start": 890,
+     "end": 903
+    },
+    {
+     "text": "aur",
+     "hi": true,
+     "start": 903,
+     "end": 913
+    },
+    {
+     "text": "insurance",
+     "hi": true,
+     "start": 913,
+     "end": 938
+    },
+    {
+     "text": "bechna.",
+     "hi": false,
+     "start": 938,
+     "end": 956
+    },
+    {
+     "text": "Har",
+     "hi": false,
+     "start": 956,
+     "end": 963
+    },
+    {
+     "text": "sale",
+     "hi": false,
+     "start": 963,
+     "end": 972
+    },
+    {
+     "text": "pe",
+     "hi": false,
+     "start": 972,
+     "end": 977
+    },
+    {
+     "text": "commission.",
+     "hi": false,
+     "start": 977,
+     "end": 995
+    }
+   ]
+  },
+  {
+   "id": "L08",
+   "scene": "c",
+   "start": 1000,
+   "end": 1127,
+   "words": [
+    {
+     "text": "Teen:",
+     "hi": false,
+     "start": 1000,
+     "end": 1028
+    },
+    {
+     "text": "share",
+     "hi": true,
+     "start": 1028,
+     "end": 1040
+    },
+    {
+     "text": "market",
+     "hi": true,
+     "start": 1040,
+     "end": 1053
+    },
+    {
+     "text": "app",
+     "hi": false,
+     "start": 1053,
+     "end": 1061
+    },
+    {
+     "text": "aur",
+     "hi": false,
+     "start": 1061,
+     "end": 1069
+    },
+    {
+     "text": "app",
+     "hi": false,
+     "start": 1069,
+     "end": 1077
+    },
+    {
+     "text": "store",
+     "hi": false,
+     "start": 1077,
+     "end": 1089
+    },
+    {
+     "text": "jaise",
+     "hi": false,
+     "start": 1089,
+     "end": 1100
+    },
+    {
+     "text": "naye",
+     "hi": false,
+     "start": 1100,
+     "end": 1110
+    },
+    {
+     "text": "business.",
+     "hi": false,
+     "start": 1110,
+     "end": 1127
+    }
+   ]
+  },
+  {
+   "id": "L09",
+   "scene": "d",
+   "start": 1145,
+   "end": 1371,
+   "words": [
+    {
+     "text": "Pichhle",
+     "hi": false,
+     "start": 1145,
+     "end": 1167
+    },
+    {
+     "text": "saal",
+     "hi": false,
+     "start": 1167,
+     "end": 1181
+    },
+    {
+     "text": "kamaai",
+     "hi": false,
+     "start": 1181,
+     "end": 1200
+    },
+    {
+     "text": "lagbhag",
+     "hi": false,
+     "start": 1200,
+     "end": 1222
+    },
+    {
+     "text": "₹7,920",
+     "hi": true,
+     "start": 1222,
+     "end": 1265
+    },
+    {
+     "text": "crore.",
+     "hi": true,
+     "start": 1265,
+     "end": 1282
+    },
+    {
+     "text": "Par",
+     "hi": false,
+     "start": 1282,
+     "end": 1293
+    },
+    {
+     "text": "nuksaan",
+     "hi": false,
+     "start": 1293,
+     "end": 1314
+    },
+    {
+     "text": "₹2,792",
+     "hi": true,
+     "start": 1314,
+     "end": 1355
+    },
+    {
+     "text": "crore.",
+     "hi": true,
+     "start": 1355,
+     "end": 1371
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "scene": "d",
+   "start": 1376,
+   "end": 1475,
+   "words": [
+    {
+     "text": "Matlab",
+     "hi": false,
+     "start": 1376,
+     "end": 1393
+    },
+    {
+     "text": "company",
+     "hi": false,
+     "start": 1393,
+     "end": 1413
+    },
+    {
+     "text": "badi",
+     "hi": false,
+     "start": 1413,
+     "end": 1425
+    },
+    {
+     "text": "hai,",
+     "hi": false,
+     "start": 1425,
+     "end": 1436
+    },
+    {
+     "text": "par",
+     "hi": false,
+     "start": 1436,
+     "end": 1444
+    },
+    {
+     "text": "abhi",
+     "hi": false,
+     "start": 1444,
+     "end": 1453
+    },
+    {
+     "text": "munafa",
+     "hi": true,
+     "start": 1453,
+     "end": 1466
+    },
+    {
+     "text": "nahi.",
+     "hi": true,
+     "start": 1466,
+     "end": 1475
+    }
+   ]
+  },
+  {
+   "id": "L11",
+   "scene": "e",
+   "start": 1493,
+   "end": 1695,
+   "words": [
+    {
+     "text": "IPO",
+     "hi": false,
+     "start": 1493,
+     "end": 1508
+    },
+    {
+     "text": "ka",
+     "hi": false,
+     "start": 1508,
+     "end": 1520
+    },
+    {
+     "text": "plan:",
+     "hi": false,
+     "start": 1520,
+     "end": 1538
+    },
+    {
+     "text": "2027",
+     "hi": true,
+     "start": 1538,
+     "end": 1578
+    },
+    {
+     "text": "ki",
+     "hi": false,
+     "start": 1578,
+     "end": 1586
+    },
+    {
+     "text": "shuruaat.",
+     "hi": false,
+     "start": 1586,
+     "end": 1608
+    },
+    {
+     "text": "Valuation",
+     "hi": false,
+     "start": 1608,
+     "end": 1629
+    },
+    {
+     "text": "$12",
+     "hi": true,
+     "start": 1629,
+     "end": 1650
+    },
+    {
+     "text": "se",
+     "hi": true,
+     "start": 1650,
+     "end": 1657
+    },
+    {
+     "text": "15",
+     "hi": true,
+     "start": 1657,
+     "end": 1678
+    },
+    {
+     "text": "billion.",
+     "hi": true,
+     "start": 1678,
+     "end": 1695
+    }
+   ]
+  },
+  {
+   "id": "L12",
+   "scene": "e",
+   "start": 1700,
+   "end": 1947,
+   "words": [
+    {
+     "text": "Aur",
+     "hi": false,
+     "start": 1700,
+     "end": 1716
+    },
+    {
+     "text": "ek",
+     "hi": false,
+     "start": 1716,
+     "end": 1728
+    },
+    {
+     "text": "talwaar:",
+     "hi": false,
+     "start": 1728,
+     "end": 1759
+    },
+    {
+     "text": "ek",
+     "hi": false,
+     "start": 1759,
+     "end": 1766
+    },
+    {
+     "text": "app",
+     "hi": false,
+     "start": 1766,
+     "end": 1776
+    },
+    {
+     "text": "ka",
+     "hi": false,
+     "start": 1776,
+     "end": 1784
+    },
+    {
+     "text": "UPI",
+     "hi": false,
+     "start": 1784,
+     "end": 1793
+    },
+    {
+     "text": "share",
+     "hi": false,
+     "start": 1793,
+     "end": 1807
+    },
+    {
+     "text": "30%",
+     "hi": true,
+     "start": 1807,
+     "end": 1829
+    },
+    {
+     "text": "se",
+     "hi": false,
+     "start": 1829,
+     "end": 1836
+    },
+    {
+     "text": "zyada",
+     "hi": false,
+     "start": 1836,
+     "end": 1850
+    },
+    {
+     "text": "nahi",
+     "hi": false,
+     "start": 1850,
+     "end": 1862
+    },
+    {
+     "text": "hona",
+     "hi": false,
+     "start": 1862,
+     "end": 1874
+    },
+    {
+     "text": "chahiye.",
+     "hi": false,
+     "start": 1874,
+     "end": 1892
+    },
+    {
+     "text": "Deadline",
+     "hi": false,
+     "start": 1892,
+     "end": 1908
+    },
+    {
+     "text": "abhi",
+     "hi": false,
+     "start": 1908,
+     "end": 1917
+    },
+    {
+     "text": "aage",
+     "hi": false,
+     "start": 1917,
+     "end": 1927
+    },
+    {
+     "text": "khiski",
+     "hi": false,
+     "start": 1927,
+     "end": 1939
+    },
+    {
+     "text": "hai.",
+     "hi": false,
+     "start": 1939,
+     "end": 1947
+    }
+   ]
+  },
+  {
+   "id": "L13",
+   "scene": "e",
+   "start": 1952,
+   "end": 2082,
+   "words": [
+    {
+     "text": "Toh",
+     "hi": false,
+     "start": 1952,
+     "end": 1964
+    },
+    {
+     "text": "IPO",
+     "hi": false,
+     "start": 1964,
+     "end": 1977
+    },
+    {
+     "text": "aaye",
+     "hi": false,
+     "start": 1977,
+     "end": 1992
+    },
+    {
+     "text": "toh",
+     "hi": false,
+     "start": 1992,
+     "end": 2005
+    },
+    {
+     "text": "pucho:",
+     "hi": false,
+     "start": 2005,
+     "end": 2023
+    },
+    {
+     "text": "kamaai",
+     "hi": false,
+     "start": 2023,
+     "end": 2036
+    },
+    {
+     "text": "kahan",
+     "hi": true,
+     "start": 2036,
+     "end": 2048
+    },
+    {
+     "text": "se,",
+     "hi": true,
+     "start": 2048,
+     "end": 2054
+    },
+    {
+     "text": "aur",
+     "hi": false,
+     "start": 2054,
+     "end": 2062
+    },
+    {
+     "text": "munafa",
+     "hi": false,
+     "start": 2062,
+     "end": 2074
+    },
+    {
+     "text": "kab?",
+     "hi": true,
+     "start": 2074,
+     "end": 2082
+    }
+   ]
+  },
+  {
+   "id": "L14",
+   "scene": "f",
+   "start": 2100,
+   "end": 2205,
+   "words": [
+    {
+     "text": "Jo",
+     "hi": false,
+     "start": 2100,
+     "end": 2107
+    },
+    {
+     "text": "PhonePe",
+     "hi": false,
+     "start": 2107,
+     "end": 2124
+    },
+    {
+     "text": "IPO",
+     "hi": false,
+     "start": 2124,
+     "end": 2133
+    },
+    {
+     "text": "ka",
+     "hi": false,
+     "start": 2133,
+     "end": 2140
+    },
+    {
+     "text": "wait",
+     "hi": false,
+     "start": 2140,
+     "end": 2151
+    },
+    {
+     "text": "kar",
+     "hi": false,
+     "start": 2151,
+     "end": 2160
+    },
+    {
+     "text": "raha",
+     "hi": false,
+     "start": 2160,
+     "end": 2171
+    },
+    {
+     "text": "hai,",
+     "hi": false,
+     "start": 2171,
+     "end": 2179
+    },
+    {
+     "text": "usse",
+     "hi": false,
+     "start": 2179,
+     "end": 2188
+    },
+    {
+     "text": "yeh",
+     "hi": false,
+     "start": 2188,
+     "end": 2195
+    },
+    {
+     "text": "bhejo.",
+     "hi": true,
+     "start": 2195,
+     "end": 2205
+    }
+   ]
+  },
+  {
+   "id": "L15",
+   "scene": "f",
+   "start": 2210,
+   "end": 2290,
+   "words": [
+    {
+     "text": "Paisa",
+     "hi": false,
+     "start": 2210,
+     "end": 2228
+    },
+    {
+     "text": "samjho.",
+     "hi": false,
+     "start": 2228,
+     "end": 2250
+    },
+    {
+     "text": "Yeh",
+     "hi": false,
+     "start": 2250,
+     "end": 2258
+    },
+    {
+     "text": "hai",
+     "hi": false,
+     "start": 2258,
+     "end": 2266
+    },
+    {
+     "text": "Money",
+     "hi": true,
+     "start": 2266,
+     "end": 2277
+    },
+    {
+     "text": "Theory.",
+     "hi": true,
+     "start": 2277,
+     "end": 2290
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "a",
+   "start": 0,
+   "end": 218
+  },
+  {
+   "id": "b",
+   "start": 218,
+   "end": 505
+  },
+  {
+   "id": "c",
+   "start": 505,
+   "end": 1136
+  },
+  {
+   "id": "d",
+   "start": 1136,
+   "end": 1484
+  },
+  {
+   "id": "e",
+   "start": 1484,
+   "end": 2091
+  },
+  {
+   "id": "f",
+   "start": 2091,
+   "end": 2386
+  }
+ ],
+ "audio": "audio/phonepe-ipo/narration.wav",
+ "music": "audio/phonepe-ipo/music.wav",
+ "sfx": []
+}

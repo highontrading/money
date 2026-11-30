@@ -1,0 +1,19 @@
+{
+ "title": "Diwali ke baad sona sasta kyun?",
+ "data_note": "24K gold ~Rs 1.43-1.46 lakh/10g in late Oct 2026 (Goodreturns, IBTimes); ~Rs 1.28 lakh/10g on 30 Nov 2026 (Goodreturns via Eastern Herald: Rs 12,785/g). Silver ~Rs 2.02 lakh/kg (Delhi, 23 Oct) to ~Rs 1.6 lakh/kg (late Nov; sources vary 1.54-1.75). Post-Diwali fall linked to a stronger US dollar, higher bond yields and US rate-hike expectations (IBTimes, 18 Nov). Rupee ~95 -> ~92.3 per $.",
+ "lines": [
+  {"id": "L01", "scene": "a", "cap": "Dhanteras pe sona khareeda tha? Toh yeh dekho.", "tts": "धनतेरस पे सोना ख़रीदा था? तो यह देखो."},
+  {"id": "L02", "scene": "a", "cap": "October ke aakhir mein 24 carat lagbhag *₹1.45 lakh* per 10 gram. Aaj lagbhag *₹1.28 lakh.*", "tts": "अक्टूबर के आख़िर में, चौबीस कैरेट, लगभग एक पॉइंट चार पाँच लाख, प्रति दस ग्राम. आज, लगभग एक पॉइंट दो आठ लाख."},
+  {"id": "L03", "scene": "a", "cap": "Chandi aur zyada giri. *₹2 lakh* per kg se lagbhag *₹1.6 lakh.*", "tts": "चाँदी और ज़्यादा गिरी. दो लाख प्रति किलो से, लगभग एक पॉइंट छह लाख."},
+  {"id": "L04", "scene": "b", "cap": "Kyun? *Teen* kaaran.", "tts": "क्यों? तीन कारण."},
+  {"id": "L05", "scene": "b", "cap": "Ek: *dollar mazboot.* Sona dollar mein bikta hai. Dollar mehenga, toh sona dabaav mein.", "tts": "एक. डॉलर मज़बूत. सोना डॉलर में बिकता है. डॉलर महँगा, तो सोना दबाव में."},
+  {"id": "L06", "scene": "b", "cap": "Do: America mein *rate hike* ki ummeed. Byaaj badha, toh bina byaaj wala sona kam aakarshak.", "tts": "दो. अमेरिका में रेट हाइक की उम्मीद. ब्याज बढ़ा, तो बिना ब्याज वाला सोना, कम आकर्षक."},
+  {"id": "L07", "scene": "b", "cap": "Teen: India mein rupee *95* se lagbhag *92* pe aaya. Toh imported sona aur sasta.", "tts": "तीन. इंडिया में रुपया, पचानवे से लगभग बानवे पे आया. तो इम्पोर्टेड सोना, और सस्ता."},
+  {"id": "L08", "scene": "c", "cap": "Ab sawaal: *kya karein?*", "tts": "अब सवाल. क्या करें?"},
+  {"id": "L09", "scene": "c", "cap": "Gehna pehnne ke liye liya tha? Toh daam ka *asar nahi.* Woh gehna hai, trade nahi.", "tts": "गहना पहनने के लिए लिया था? तो दाम का असर नहीं. वो गहना है, ट्रेड नहीं."},
+  {"id": "L10", "scene": "c", "cap": "Investment ke liye? Ek saath nahi, *thoda-thoda* khareedo.", "tts": "इन्वेस्टमेंट के लिए? एक साथ नहीं, थोड़ा-थोड़ा ख़रीदो."},
+  {"id": "L11", "scene": "c", "cap": "Aur sona portfolio ka *chhota hissa* rakho. Yeh upar bhi tez jaata hai, neeche bhi.", "tts": "और सोना, पोर्टफ़ोलियो का छोटा हिस्सा रखो. यह ऊपर भी तेज़ जाता है, नीचे भी."},
+  {"id": "L12", "scene": "d", "cap": "Jisne Dhanteras pe sona liya tha, usse yeh *bhejo.*", "tts": "जिसने धनतेरस पे सोना लिया था, उसे यह भेजो."},
+  {"id": "L13", "scene": "d", "cap": "Paisa samjho. Yeh hai *Money Theory.*", "tts": "पैसा समझो. यह है मनी थ्योरी."}
+ ]
+}

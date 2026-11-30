@@ -1,0 +1,21 @@
+{
+ "title": "UPI free hai, PhonePe kamaata kaise?",
+ "data_note": "NPCI Oct 2026: PhonePe ~45% of UPI payer-app volume, Google Pay ~32%. FY26 consolidated revenue ~Rs 7,920 cr (+11%), net loss ~Rs 2,792 cr. IPO plan resumed: listing targeted Jan-Mar 2027 (Q4 FY27) at $12-15bn valuation, offer for sale. NPCI 30% per-app cap; deadline extended by two more years. Revenue lines: merchant payments/gateway, sound-box rentals, lending and insurance distribution, Share.Market broking, Indus Appstore (company and reports).",
+ "lines": [
+  {"id": "L01", "scene": "a", "cap": "UPI free hai. Phir *PhonePe* paise kaise kamaata hai?", "tts": "यू पी आई फ़्री है. फिर फ़ोनपे पैसे कैसे कमाता है?"},
+  {"id": "L02", "scene": "a", "cap": "Aur ab yeh company *IPO* laane ki taiyaari mein hai.", "tts": "और अब यह कंपनी, आई पी ओ लाने की तैयारी में है."},
+  {"id": "L03", "scene": "b", "cap": "Pehle size dekho. UPI ke har *100* payment mein se lagbhag *45* PhonePe se.", "tts": "पहले साइज़ देखो. यू पी आई के हर सौ पेमेंट में से, लगभग पैंतालीस फ़ोनपे से."},
+  {"id": "L04", "scene": "b", "cap": "Google Pay se lagbhag *32.*", "tts": "गूगल पे से, लगभग बत्तीस."},
+  {"id": "L05", "scene": "c", "cap": "Par aapke payment se seedhi kamaai *na ke barabar.* Toh paisa aata kahan se?", "tts": "पर आपके पेमेंट से सीधी कमाई, ना के बराबर. तो पैसा आता कहाँ से?"},
+  {"id": "L06", "scene": "c", "cap": "Ek: dukaanon se. *Payment gateway* aur sound box ka mahine ka kiraaya.", "tts": "एक. दुकानों से. पेमेंट गेटवे, और साउंड बॉक्स का महीने का किराया."},
+  {"id": "L07", "scene": "c", "cap": "Do: *loan aur insurance* bechna. Har sale pe commission.", "tts": "दो. लोन और इंश्योरेंस बेचना. हर सेल पे कमीशन."},
+  {"id": "L08", "scene": "c", "cap": "Teen: *share market* app aur app store jaise naye business.", "tts": "तीन. शेयर मार्केट ऐप, और ऐप स्टोर जैसे नए बिज़नेस."},
+  {"id": "L09", "scene": "d", "cap": "Pichhle saal kamaai lagbhag *₹7,920 crore.* Par nuksaan *₹2,792 crore.*", "tts": "पिछले साल कमाई, लगभग सात हज़ार नौ सौ बीस करोड़. पर नुकसान, दो हज़ार सात सौ बानवे करोड़."},
+  {"id": "L10", "scene": "d", "cap": "Matlab company badi hai, par abhi *munafa nahi.*", "tts": "मतलब कंपनी बड़ी है, पर अभी मुनाफ़ा नहीं."},
+  {"id": "L11", "scene": "e", "cap": "IPO ka plan: *2027* ki shuruaat. Valuation *$12 se 15 billion.*", "tts": "आई पी ओ का प्लान, दो हज़ार सत्ताईस की शुरुआत. वैल्यूएशन, बारह से पंद्रह बिलियन डॉलर."},
+  {"id": "L12", "scene": "e", "cap": "Aur ek talwaar: ek app ka UPI share *30%* se zyada nahi hona chahiye. Deadline abhi aage khiski hai.", "tts": "और एक तलवार. एक ऐप का यू पी आई शेयर, तीस परसेंट से ज़्यादा नहीं होना चाहिए. डेडलाइन अभी आगे खिसकी है."},
+  {"id": "L13", "scene": "e", "cap": "Toh IPO aaye toh pucho: kamaai *kahan se,* aur munafa *kab?*", "tts": "तो आई पी ओ आए, तो पूछो. कमाई कहाँ से, और मुनाफ़ा कब?"},
+  {"id": "L14", "scene": "f", "cap": "Jo PhonePe IPO ka wait kar raha hai, usse yeh *bhejo.*", "tts": "जो फ़ोनपे आई पी ओ का वेट कर रहा है, उसे यह भेजो."},
+  {"id": "L15", "scene": "f", "cap": "Paisa samjho. Yeh hai *Money Theory.*", "tts": "पैसा समझो. यह है मनी थ्योरी."}
+ ]
+}
