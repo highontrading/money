@@ -30,17 +30,20 @@ export const Ticket: React.FC<{price: React.ReactNode; sub?: string}> = ({price,
   </div>
 );
 
-// b01: ₹100 ka safar → ticket sirf ₹57
+// b01: ₹100 ka safar → ticket sirf ₹57 (the ₹57 lands on the ticket, over the crossed ₹100)
 const B01: React.FC = () => {
   const {word} = useCues();
+  const f = useCurrentFrame();
+  const n = word('L01', '₹57', -2);
   return (
     <AbsoluteFill>
-      <Desk surface="oak" seed="rt1" props={[{kind: 'note', x: -70, y: 250, rot: -14, w: 400}, {kind: 'cup', x: 780, y: 300, w: 280}, {kind: 'pen', x: 600, y: 1560, rot: 22, w: 260}, {kind: 'coins', x: -30, y: 1500, w: 220, rot: 10}]} />
-      <Paper x={140} y={400} w={800} h={420} rot={-3} at={2} tint="#F8EFE4">
-        <Ticket price={word('L01', '₹100', -2) <= useCurrentFrame() ? '₹100' : '₹ ?'} />
+      <Desk surface="oak" seed="rt1" props={[{kind: 'note', x: -90, y: 1180, rot: -14, w: 380}, {kind: 'cup', x: 820, y: 240, w: 260}, {kind: 'pen', x: 620, y: 1560, rot: 22, w: 260}, {kind: 'coins', x: -40, y: 300, w: 220, rot: 10}]} />
+      <Paper x={80} y={470} w={920} h={480} rot={-3} at={2} tint="#F8EFE4">
+        <Ticket price={word('L01', '₹100', -2) <= f ? '₹100' : '₹ ?'} />
       </Paper>
-      <Heavy words={['AAP', 'DETE', 'HO']} at={[word('L01', 'aap', -2), word('L01', 'dete', -2), word('L01', 'ho', -2)]} size={84} color={V.white} y={850} />
-      <Num text="₹57" at={word('L01', '₹57', -2)} size={260} y={930} />
+      <Cross id="rt1x" x={120} y={720} w={300} h={110} at={n} />
+      <Num text="₹57" at={n} size={250} x={360} w={620} y={640} />
+      <Heavy words={['AAP', 'DETE', 'HO']} at={[word('L01', 'aap', -2), word('L01', 'dete', -2), word('L01', 'ho', -2)]} size={120} color={V.white} y={1000} />
     </AbsoluteFill>
   );
 };
@@ -57,44 +60,62 @@ const B02: React.FC = () => {
   );
 };
 
-// b03: newspaper, 2024-25 subsidy ₹60,239 crore
+// Number counting up inside a document (paper-relative layout).
+const Count: React.FC<{at: number; to: number; dur?: number; size: number; prefix?: string}> = ({at, to, dur = 16, size, prefix = '₹'}) => {
+  const f = useCurrentFrame();
+  if (f < at) return <span style={{opacity: 0.2}}>{prefix}? ? ?</span>;
+  const v = Math.round(to * Math.min(1, (f - at) / dur));
+  return (
+    <span style={{color: V.red, textShadow: Array.from({length: 6}, (_, i) => `${i + 1}px ${i + 1}px 0 ${V.redDeep}`).join(', '), fontSize: size}}>
+      {prefix}{v.toLocaleString('en-IN')}
+      <Sfx at={at} name="hit" volume={0.4} />
+    </span>
+  );
+};
+
+// b03: newspaper, 2024-25 subsidy ₹60,239 crore (the paper fills the frame)
 const B03: React.FC = () => {
   const {word} = useCues();
   const n = word('L03', '60,239', -2);
   return (
     <AbsoluteFill>
-      <Desk surface="walnut" seed="rt3" props={[{kind: 'glasses', x: 690, y: 250, w: 320, rot: 18}, {kind: 'pen', x: -120, y: 1520, rot: -18, w: 280}, {kind: 'clip', x: 900, y: 1450, rot: 20}]} />
-      <Newspaper x={110} y={400} w={860} h={800} rot={-2} at={2} date="2024-25">
-        <div style={{fontFamily: VF.heavy, fontWeight: 900, fontSize: 62, lineHeight: 1, color: V.ink, textTransform: 'uppercase', letterSpacing: -1}}>Ticket pe sarkari chhoot</div>
-        <div style={{marginTop: 18, display: 'flex', alignItems: 'center', gap: 14}}>
-          <Tag size={22}>Passenger subsidy</Tag>
-          <Tag size={22} dark={false}>{'2024-25'}</Tag>
+      <Desk surface="walnut" seed="rt3" props={[{kind: 'glasses', x: 700, y: 230, w: 320, rot: 18}, {kind: 'pen', x: -120, y: 1520, rot: -18, w: 280}, {kind: 'clip', x: 900, y: 1450, rot: 20}]} />
+      <Newspaper x={70} y={430} w={940} h={760} rot={-2} at={2} date="2024-25">
+        <div style={{display: 'flex', alignItems: 'center', justifyContent: 'space-between'}}>
+          <div style={{fontFamily: VF.heavy, fontWeight: 900, fontSize: 46, lineHeight: 1, color: V.ink, textTransform: 'uppercase', letterSpacing: -1}}>Ticket pe sarkari chhoot</div>
+          <Tag size={20} dark={false}>{'2024-25'}</Tag>
         </div>
-        <div style={{height: 40}} />
-        <Lines n={20} cols={2} gap={24} color="rgba(30,30,30,0.18)" />
+        <div style={{textAlign: 'center', fontFamily: VF.heavy, fontWeight: 900, fontSize: 170, lineHeight: 1.02, letterSpacing: -4, marginTop: 18}}>
+          <Count at={n} to={60239} size={170} />
+        </div>
+        <div style={{textAlign: 'center', fontFamily: VF.heavy, fontWeight: 900, fontSize: 74, lineHeight: 1, color: V.ink, letterSpacing: -1, opacity: useCurrentFrame() >= word('L03', 'crore', -2) ? 1 : 0.15}}>CRORE SUBSIDY</div>
+        <div style={{display: 'flex', gap: 22, marginTop: 22}}>
+          <div style={{width: 360, height: 230, overflow: 'hidden', border: '2px solid #222', flexShrink: 0}}>
+            <Img src={staticFile(R + 'station_hall.jpg')} style={{width: '100%', height: '100%', objectFit: 'cover', filter: 'grayscale(1) contrast(1.15)'}} />
+          </div>
+          <div style={{flex: 1}}><Lines n={11} cols={2} gap={21} color="rgba(30,30,30,0.26)" /></div>
+        </div>
       </Newspaper>
-      <Num from={0} to={60239} fmt={(v) => '₹' + Math.round(v).toLocaleString('en-IN')} at={n} dur={16} size={170} y={880} />
-      <Heavy words={['CRORE']} at={word('L03', 'crore', -2)} size={84} y={1060} />
-      <Circle id="rt3c" cx={540} cy={970} rx={420} ry={125} at={word('L03', 'crore', 2)} />
+      <Circle id="rt3c" cx={540} cy={770} rx={410} ry={92} at={word('L03', 'crore', 2)} />
     </AbsoluteFill>
   );
 };
 
-// b04: device beat, the minister said it in Parliament
+// b04: device beat, the minister said it in Parliament (headline on the TV)
 const B04: React.FC = () => {
   const {word} = useCues();
   const f = useCurrentFrame();
   return (
     <AbsoluteFill>
-      <Desk surface="teak" seed="rt4" props={[{kind: 'notebook', x: -140, y: 1300, w: 330, rot: -12}, {kind: 'cup', x: 800, y: 1420, w: 260}]} />
-      <Device kind="tv" x={110} y={420} w={860} rot={-2} at={2}>
-        <Img src={staticFile(R + 'parliament.jpg')} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', filter: GRADE, transform: `scale(${1.05 + f / 2000})`}} />
+      <Desk surface="teak" seed="rt4" props={[{kind: 'notebook', x: -150, y: 1300, w: 330, rot: -12}, {kind: 'cup', x: 820, y: 1380, w: 260}, {kind: 'pen', x: 640, y: 260, rot: -15, w: 240}]} />
+      <Device kind="tv" x={70} y={450} w={940} rot={-2} at={2}>
+        <Img src={staticFile(R + 'parliament.jpg')} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', filter: `${GRADE} brightness(0.7)`, transform: `scale(${1.05 + f / 2000})`}} />
         <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, background: 'rgba(170,20,18,0.92)', color: V.white, fontFamily: VF.heavy, fontWeight: 900, fontSize: 34, padding: '10px 22px', textTransform: 'uppercase', opacity: ease(f, word('L04', 'railway', -4), word('L04', 'railway', 2))}}>
           Railway Minister · Parliament reply
         </div>
         <div style={{position: 'absolute', left: 18, top: 16, background: V.red, color: V.white, fontFamily: VF.mono, fontWeight: 700, fontSize: 20, padding: '4px 10px', letterSpacing: 2}}>● LIVE</div>
       </Device>
-      <Heavy words={['PARLIAMENT', 'MEIN', {t: 'BATAYA', c: V.yellow}]} at={[word('L04', 'parliament', -2), word('L04', 'mein', -2), word('L04', 'bataya', -2)]} size={84} color={V.white} y={1000} />
+      <Heavy words={['PARLIAMENT', 'MEIN', {t: 'BATAYA', c: V.yellow}]} at={[word('L04', 'parliament', -2), word('L04', 'mein', -2), word('L04', 'bataya', -2)]} size={104} color={V.white} y={640} />
     </AbsoluteFill>
   );
 };
@@ -103,7 +124,7 @@ const B04: React.FC = () => {
 const B05: React.FC = () => {
   const {word} = useCues();
   return (
-    <Full {...clipOr(R + 'train_vertical.mp4', R + 'crowd2.jpg')} dim={0.32}>
+    <Full {...clipOr(R + 'train_vertical.mp4', R + 'crowd2.jpg')} startSec={3} dim={0.36}>
       <Heavy words={['SAAL', 'MEIN']} at={[2, word('L05', 'mein', -2)]} size={96} color={V.white} y={430} />
       <Num from={0} to={720} fmt={(v) => Math.round(v) + ' CRORE+'} at={word('L05', '720', -2)} dur={18} size={140} y={570} />
       <Heavy words={['YATRI']} at={word('L05', 'yatri', -2)} size={120} color={V.white} y={760} />
@@ -123,17 +144,17 @@ const B06: React.FC = () => {
   );
 };
 
-// b07: desk with cargo prints; most of the earnings come from here
+// b07: cargo prints fill the desk; the headline lands over them
 const B07: React.FC = () => {
   const {word} = useCues();
   return (
     <AbsoluteFill>
       <Desk surface="grid" seed="rt7" props={[{kind: 'pen', x: 640, y: 1560, rot: 26, w: 260}, {kind: 'receipt', x: -60, y: 1420, rot: -8, w: 260}]} />
-      <Print src={R + 'coal.jpg'} x={70} y={420} w={330} h={300} rot={-5} at={2} caption="Koyla" />
-      <Print src={R + 'cement.jpg'} x={380} y={460} w={330} h={300} rot={3} at={word('L07', 'cement', -4)} caption="Cement" pos="50% 40%" />
-      <Print src={R + 'grain.jpg'} x={690} y={410} w={320} h={300} rot={-2} at={word('L07', 'anaaj', -4)} caption="Anaaj" />
-      <Heavy words={['KAMAAI', 'KA']} at={[word('L07', 'kamaai', -2), word('L07', 'ka', -2)]} size={90} y={850} />
-      <Heavy words={[{t: 'BADA', c: V.red}, {t: 'HISSA', c: V.red}]} at={[word('L07', 'bada', -2), word('L07', 'hissa', -2)]} size={120} y={955} />
+      <Print src={R + 'coal.jpg'} x={50} y={440} w={440} h={330} rot={-5} at={2} caption="Koyla" />
+      <Print src={R + 'cement.jpg'} x={560} y={430} w={440} h={330} rot={4} at={word('L07', 'cement', -4)} caption="Cement" pos="50% 40%" />
+      <Print src={R + 'grain.jpg'} x={280} y={750} w={520} h={350} rot={-2} at={word('L07', 'anaaj', -4)} caption="Anaaj" />
+      <Heavy words={['KAMAAI', 'KA']} at={[word('L07', 'kamaai', -2), word('L07', 'ka', -2)]} size={110} color={V.white} y={600} />
+      <Heavy words={[{t: 'BADA', c: V.red}, {t: 'HISSA', c: V.red}]} at={[word('L07', 'bada', -2), word('L07', 'hissa', -2)]} size={170} y={720} />
     </AbsoluteFill>
   );
 };
@@ -161,18 +182,19 @@ const B08: React.FC = () => {
   return (
     <AbsoluteFill>
       <Board kind="white" />
-      <Block x={90} y={460} w={400} h={300} at={2} bg={V.yellow} title="Maal gaadi" sub="BHAADA ↑" />
-      <Block x={590} y={460} w={400} h={300} at={word('L08', 'yatriyon', -4)} bg={V.card} title="Yatri" sub="GHAATA ↓" />
-      <Marker id="rt8a" d="M 500 610 Q 540 560 580 610" at={flow} dur={8} color={V.ink} width={10} />
-      <Marker id="rt8b" d="M 560 590 L 582 612 L 556 628" at={flow + 6} dur={4} color={V.ink} width={10} />
-      {[0, 1, 2].map((i) => {
-        const s = flow + i * 6;
+      <div style={{position: 'absolute', left: 0, right: 0, top: 450, textAlign: 'center'}}><Tag size={26}>Kaun kiska ghaata bharta hai?</Tag></div>
+      <Block x={50} y={540} w={390} h={380} at={2} bg={V.yellow} title="Maal gaadi" sub="BHAADA ↑" />
+      <Block x={640} y={540} w={390} h={380} at={word('L08', 'yatriyon', -4)} bg={V.card} title="Yatri" sub="GHAATA ↓" />
+      <Marker id="rt8a" d="M 455 730 Q 540 640 625 730" at={flow} dur={8} color={V.ink} width={12} />
+      <Marker id="rt8b" d="M 596 702 L 627 732 L 590 750" at={flow + 6} dur={4} color={V.ink} width={12} />
+      {[0, 1, 2, 3, 4].map((i) => {
+        const s = flow + i * 7;
         if (f < s) return null;
         const p = Math.min(1, (f - s) / 18);
-        return <div key={i} style={{position: 'absolute', left: 470 + p * 100, top: 700 - Math.sin(p * Math.PI) * 60, width: 50, height: 50, borderRadius: '50%', background: 'radial-gradient(circle at 35% 30%, #F1D27A, #B8902E 60%, #7A5C14)', boxShadow: '2px 4px 6px rgba(0,0,0,0.4)', fontFamily: VF.heavy, fontWeight: 900, fontSize: 28, display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#5A4210', opacity: p < 1 ? 1 : 0}}>₹</div>;
+        return <div key={i} style={{position: 'absolute', left: 430 + p * 170, top: 700 - Math.sin(p * Math.PI) * 80, width: 64, height: 64, borderRadius: '50%', background: 'radial-gradient(circle at 35% 30%, #F1D27A, #B8902E 60%, #7A5C14)', boxShadow: '2px 4px 6px rgba(0,0,0,0.4)', fontFamily: VF.heavy, fontWeight: 900, fontSize: 34, display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#5A4210', opacity: p < 1 ? 1 : 0}}>₹</div>;
       })}
-      <Hand x={250} y={810} at={word('L08', 'ghaata', -2)} size={52} rot={-3}>ghaata yahin se bharta hai ↑</Hand>
-      <div style={{position: 'absolute', left: 60, right: 60, top: 980, textAlign: 'center', whiteSpace: 'nowrap', fontFamily: VF.heavy, fontWeight: 900, fontSize: 100, lineHeight: 1, letterSpacing: -2, color: V.ink, opacity: f >= word('L08', 'cross', -2) ? 1 : 0}}>
+      <Hand x={230} y={945} at={word('L08', 'ghaata', -2)} size={52} rot={-3}>ghaata yahin se bharta hai ↑</Hand>
+      <div style={{position: 'absolute', left: 40, right: 40, top: 1040, textAlign: 'center', whiteSpace: 'nowrap', fontFamily: VF.heavy, fontWeight: 900, fontSize: 102, lineHeight: 1, letterSpacing: -2, color: V.ink, opacity: f >= word('L08', 'cross', -2) ? 1 : 0}}>
         <Mark at={word('L08', 'cross', -2)}>CROSS-SUBSIDY</Mark>
       </div>
       <Sfx at={word('L08', 'cross', -2)} name="hit" volume={0.35} />
@@ -189,7 +211,7 @@ const PriceTag: React.FC<{x: number; y: number; at: number; label: string; rot: 
       <Sfx at={at} name="pop" volume={0.22} />
       <div style={{position: 'absolute', left: x, top: y, transformOrigin: '50% 0%', transform: `rotate(${rot + swing}deg)`, filter: 'drop-shadow(6px 10px 10px rgba(0,0,0,0.45))'}}>
         <div style={{width: 2, height: 60, background: '#333', margin: '0 auto'}} />
-        <div style={{width: 230, background: V.card, borderRadius: 10, padding: '18px 14px 16px', textAlign: 'center', clipPath: 'polygon(20% 0, 80% 0, 100% 12%, 100% 100%, 0 100%, 0 12%)'}}>
+        <div style={{width: 260, background: V.card, borderRadius: 10, padding: '20px 14px 18px', textAlign: 'center', clipPath: 'polygon(20% 0, 80% 0, 100% 12%, 100% 100%, 0 100%, 0 12%)'}}>
           <div style={{width: 16, height: 16, borderRadius: '50%', background: '#555', margin: '0 auto 8px'}} />
           <div style={{fontFamily: VF.heavy, fontWeight: 900, fontSize: 40, color: V.ink, textTransform: 'uppercase'}}>{label}</div>
           <div style={{fontFamily: VF.heavy, fontWeight: 900, fontSize: 46, color: V.red}}>₹ ↑</div>
@@ -205,20 +227,20 @@ const B09: React.FC = () => {
   return (
     <AbsoluteFill>
       <Desk surface="oak" seed="rt9" props={[{kind: 'coins', x: 820, y: 1480, w: 230, rot: -10}, {kind: 'glasses', x: -80, y: 1450, w: 300, rot: -16}]} />
-      <Paper x={120} y={410} w={840} h={300} rot={-2} at={2} lined>
-        <div style={{padding: '24px 34px'}}>
-          <Tag size={22}>Freight bill</Tag>
-          <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginTop: 26}}>
-            <div style={{fontFamily: VF.heavy, fontWeight: 900, fontSize: 64, color: V.ink, textTransform: 'uppercase'}}>Maal ka bhaada</div>
-            <div style={{fontFamily: VF.heavy, fontWeight: 900, fontSize: 80, color: V.red}}>↑↑</div>
+      <Paper x={70} y={450} w={940} h={340} rot={-2} at={2} lined>
+        <div style={{padding: '26px 38px'}}>
+          <Tag size={24}>Freight bill</Tag>
+          <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginTop: 30}}>
+            <div style={{fontFamily: VF.heavy, fontWeight: 900, fontSize: 80, color: V.ink, textTransform: 'uppercase'}}>Maal ka bhaada</div>
+            <div style={{fontFamily: VF.heavy, fontWeight: 900, fontSize: 100, color: V.red}}>↑↑</div>
           </div>
         </div>
       </Paper>
-      <Stamp id="rt9s" text="Mehenga" x={760} y={690} at={word('L09', 'mehenga', -2)} size={70} rot={-8} />
-      <PriceTag x={110} y={760} at={word('L09', 'cheezon', -4)} label="Sabun" rot={-4} />
-      <PriceTag x={420} y={740} at={word('L09', 'cheezon', 2)} label="Cement" rot={3} />
-      <PriceTag x={730} y={770} at={word('L09', 'cheezon', 8)} label="Sabzi" rot={-2} />
-      <Heavy words={['DAAM', 'MEIN', {t: 'JUDTA', c: V.yellow}, 'HAI']} at={[word('L09', 'daam', -2), word('L09', 'mein', -2), word('L09', 'judta', -2), word('L09', 'hai', -2)]} size={74} color={V.white} y={1090} />
+      <Stamp id="rt9s" text="Mehenga" x={780} y={760} at={word('L09', 'mehenga', -2)} size={76} rot={-8} />
+      <PriceTag x={60} y={810} at={word('L09', 'cheezon', -4)} label="Sabun" rot={-4} />
+      <PriceTag x={410} y={790} at={word('L09', 'cheezon', 2)} label="Cement" rot={3} />
+      <PriceTag x={760} y={820} at={word('L09', 'cheezon', 8)} label="Sabzi" rot={-2} />
+      <Heavy words={['DAAM', 'MEIN', {t: 'JUDTA HAI', c: V.yellow}]} at={[word('L09', 'daam', -2), word('L09', 'mein', -2), word('L09', 'judta', -2)]} size={68} color={V.white} x={30} w={1020} y={1115} />
     </AbsoluteFill>
   );
 };
@@ -229,16 +251,14 @@ const B10: React.FC = () => {
   return (
     <AbsoluteFill>
       <Board kind="drama" />
-      <Paper x={250} y={420} w={580} h={300} rot={-6} at={2} tint="#F8EFE4" sfx="drop">
-        <div style={{transform: 'scale(0.72)', transformOrigin: '0 0', width: 800, height: 420, position: 'relative'}}>
-          <Ticket price="₹57" sub="AAPNE DIYE" />
-        </div>
+      <Paper x={110} y={450} w={860} h={430} rot={-5} at={2} tint="#F8EFE4" sfx="drop">
+        <Ticket price="₹57" sub="AAPNE DIYE" />
       </Paper>
-      <Heavy words={['SAWAAL:']} at={word('L10', 'sawaal', -2)} size={72} color={V.white} y={760} out={word('L10', 'sasta', -2)} />
-      <Heavy words={['SASTA', 'TICKET']} at={[word('L10', 'sasta', -2), word('L10', 'ticket', -2)]} size={100} color={V.white} y={770} />
-      <Heavy words={[{t: 'SACH', c: V.yellow}, {t: 'MEIN', c: V.yellow}, {t: 'SASTA?', c: V.yellow}]} at={[word('L10', 'sach', -2), word('L10', 'mein', -2), word('L10', 'hai?', -6)]} size={84} y={880} />
-      <Heavy words={['YA', 'KAHIN', 'AUR', 'CHUKA', 'RAHE', 'HAIN?']} at={[word('L10', 'ya', -2), word('L10', 'kahin', -2), word('L10', 'aur', -2), word('L10', 'chuka', -2), word('L10', 'rahe', -2), word('L10', 'hain?', -2)]} size={56} color={V.white} y={990} />
-      <Cross id="rt10x" x={430} y={560} w={300} h={110} at={word('L10', 'kahin', 2)} color={V.yellow} />
+      <Heavy words={['SAWAAL:']} at={word('L10', 'sawaal', -2)} size={80} color={V.white} y={930} out={word('L10', 'sasta', -2)} />
+      <Heavy words={['SASTA', 'TICKET']} at={[word('L10', 'sasta', -2), word('L10', 'ticket', -2)]} size={96} color={V.white} y={920} />
+      <Heavy words={[{t: 'SACH', c: V.yellow}, {t: 'MEIN', c: V.yellow}, {t: 'SASTA?', c: V.yellow}]} at={[word('L10', 'sach', -2), word('L10', 'mein', -2), word('L10', 'hai?', -6)]} size={80} y={1020} />
+      <Heavy words={['YA', 'KAHIN', 'AUR', 'CHUKA', 'RAHE', 'HAIN?']} at={[word('L10', 'ya', -2), word('L10', 'kahin', -2), word('L10', 'aur', -2), word('L10', 'chuka', -2), word('L10', 'rahe', -2), word('L10', 'hain?', -2)]} size={50} color={V.white} y={1110} />
+      <Cross id="rt10x" x={150} y={660} w={320} h={120} at={word('L10', 'kahin', 2)} color={V.yellow} />
     </AbsoluteFill>
   );
 };

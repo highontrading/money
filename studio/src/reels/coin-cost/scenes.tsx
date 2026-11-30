@@ -42,7 +42,7 @@ const B02: React.FC = () => {
       <Desk surface="slate" seed="c2" props={[{kind: 'coins', x: 760, y: 1450, w: 260, rot: 10}, {kind: 'clip', x: 80, y: 1480, rot: -30}]} />
       <CutOut src={COIN(1)} x={290} y={330} w={500} rot={6} at={1} />
       <Heavy words={['HAR', 'SIKKE', 'PE']} at={word('L02', 'har', -2)} size={110} color={V.white} y={860} />
-      <Heavy words={[{t: 'GHAATA', c: V.red}]} at={g} size={225} y={975} />
+      <Heavy words={[{t: 'GHAATA', c: V.red}]} at={g} size={190} y={985} />
       <Marker id="c2arrow" d="M900,430 Q915,620 905,760" at={g} dur={6} width={14} />
       <Marker id="c2head" d="M860,700 L905,770 L950,700" at={g + 6} dur={4} width={14} />
     </AbsoluteFill>
@@ -137,7 +137,7 @@ const B06: React.FC = () => {
   return (
     <AbsoluteFill>
       <Desk surface="grid" seed="c6" props={[{kind: 'notebook', x: 760, y: 1380, w: 300, rot: 12}, {kind: 'coins', x: -40, y: 1500, w: 250, rot: 8}]} />
-      <Heavy words={['₹10', 'KE', 'SIKKE', 'PE']} at={word('L06', '₹10', -2)} size={104} y={330} />
+      <Heavy words={['₹10', 'KE', 'SIKKE', 'PE']} at={word('L06', '₹10', -2)} size={100} x={20} w={1040} y={330} />
       <Device kind="phone" x={110} y={470} w={360} rot={-5} at={1}>
         <div style={{position: 'absolute', inset: 0, background: '#111', padding: '78px 22px 0', boxSizing: 'border-box', fontFamily: VF.sans}}>
           <div style={{textAlign: 'right', color: '#9A9A9A', fontSize: 40, fontWeight: 600}}>10 − 5.54</div>
@@ -149,7 +149,7 @@ const B06: React.FC = () => {
           </div>
         </div>
       </Device>
-      <Badge text="FAAYDA" at={word('L06', 'faayda', -2)} x={760} y={620} size={92} rot={4} />
+      <Badge text="FAAYDA" at={word('L06', 'faayda', -2)} x={770} y={680} size={88} rot={4} />
       <Num text="₹4.46" at={r} size={235} y={960} />
     </AbsoluteFill>
   );
@@ -168,7 +168,7 @@ const B07: React.FC = () => {
       <Paper x={70} y={500} w={940} h={600} rot={-1.5} at={word('L07', 'naam', -6)} grid>
         <div style={{padding: '34px 44px'}}>
           <Tag size={26}>Definition</Tag>
-          <div style={{fontFamily: VF.heavy, fontWeight: 900, fontSize: 128, lineHeight: 1, letterSpacing: -3, color: V.ink, marginTop: 34, textTransform: 'uppercase', opacity: f >= sg ? 1 : 0, transform: `scale(${interpolate(f - sg, [0, 3, 6], [1.3, 0.95, 1], clamp)})`, transformOrigin: '0% 50%'}}>Seigniorage</div>
+          <div style={{fontFamily: VF.heavy, fontWeight: 900, fontSize: 106, lineHeight: 1, letterSpacing: -3, color: V.ink, marginTop: 34, textTransform: 'uppercase', opacity: f >= sg ? 1 : 0, transform: `scale(${interpolate(f - sg, [0, 3, 6], [1.3, 0.95, 1], clamp)})`, transformOrigin: '0% 50%'}}>Seigniorage</div>
           <div style={{fontFamily: VF.type, fontSize: 38, color: V.inkSoft, marginTop: 10, opacity: f >= sg + 6 ? 1 : 0}}>(sin-yo-rej)</div>
           <div style={{fontFamily: VF.heavy, fontWeight: 900, fontSize: 76, lineHeight: 1.1, color: V.ink, marginTop: 40, textTransform: 'uppercase', opacity: f >= p ? 1 : 0, transform: `scale(${interpolate(f - p, [0, 3, 6], [1.3, 0.95, 1], clamp)})`, transformOrigin: '0% 50%'}}>
             = Paisa banane ka <Mark at={word('L07', 'munafa', -2)}>munafa</Mark>
