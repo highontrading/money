@@ -113,6 +113,27 @@
    "license": "by-sa 2.0",
    "author": "Sistak",
    "file": "farmer-share/milk_coop.jpg"
+  },
+  "onion_one": {
+   "title": "Onions",
+   "page": "https://www.flickr.com/photos/39160147@N03/16078329022",
+   "license": "by 2.0",
+   "author": "JeepersMedia",
+   "file": "farmer-share/onion_one.jpg"
+  },
+  "tomato_one": {
+   "title": "Tomato",
+   "page": "https://www.flickr.com/photos/133904091@N04/24453432035",
+   "license": "by 2.0",
+   "author": "VV Nincic",
+   "file": "farmer-share/tomato_one.jpg"
+  },
+  "potato_one": {
+   "title": "Potato On White Background",
+   "page": "https://www.rawpixel.com/image/5966199/potato-white-background",
+   "license": "cc0 1.0",
+   "author": "",
+   "file": "farmer-share/potato_one.jpg"
   }
  },
  "ipl-money": {
