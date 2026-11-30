@@ -1,0 +1,993 @@
+{
+ "fps": 30,
+ "duration": 1823,
+ "lines": [
+  {
+   "id": "L01",
+   "scene": "b01",
+   "start": 14,
+   "end": 69,
+   "words": [
+    {
+     "text": "Aapne",
+     "hi": false,
+     "start": 14,
+     "end": 22
+    },
+    {
+     "text": "₹100",
+     "hi": false,
+     "start": 22,
+     "end": 40
+    },
+    {
+     "text": "ka",
+     "hi": false,
+     "start": 40,
+     "end": 45
+    },
+    {
+     "text": "pyaaz",
+     "hi": true,
+     "start": 45,
+     "end": 53
+    },
+    {
+     "text": "kharida.",
+     "hi": false,
+     "start": 53,
+     "end": 65
+    }
+   ]
+  },
+  {
+   "id": "L02",
+   "scene": "b02",
+   "start": 78,
+   "end": 159,
+   "words": [
+    {
+     "text": "Usme",
+     "hi": false,
+     "start": 78,
+     "end": 89
+    },
+    {
+     "text": "kisaan",
+     "hi": false,
+     "start": 89,
+     "end": 105
+    },
+    {
+     "text": "ko",
+     "hi": false,
+     "start": 105,
+     "end": 113
+    },
+    {
+     "text": "mile?",
+     "hi": false,
+     "start": 113,
+     "end": 124
+    },
+    {
+     "text": "Sirf",
+     "hi": false,
+     "start": 126,
+     "end": 138
+    },
+    {
+     "text": "₹36.",
+     "hi": true,
+     "start": 138,
+     "end": 159
+    }
+   ]
+  },
+  {
+   "id": "L03",
+   "scene": "b03",
+   "start": 168,
+   "end": 258,
+   "words": [
+    {
+     "text": "Tamatar",
+     "hi": false,
+     "start": 168,
+     "end": 182
+    },
+    {
+     "text": "pe",
+     "hi": false,
+     "start": 182,
+     "end": 188
+    },
+    {
+     "text": "₹33.",
+     "hi": true,
+     "start": 188,
+     "end": 205
+    },
+    {
+     "text": "Aalu",
+     "hi": false,
+     "start": 221,
+     "end": 231
+    },
+    {
+     "text": "pe",
+     "hi": false,
+     "start": 231,
+     "end": 237
+    },
+    {
+     "text": "₹37.",
+     "hi": true,
+     "start": 237,
+     "end": 254
+    }
+   ]
+  },
+  {
+   "id": "L04",
+   "scene": "b04",
+   "start": 266,
+   "end": 380,
+   "words": [
+    {
+     "text": "Yeh",
+     "hi": false,
+     "start": 266,
+     "end": 274
+    },
+    {
+     "text": "RBI",
+     "hi": false,
+     "start": 274,
+     "end": 281
+    },
+    {
+     "text": "ki",
+     "hi": false,
+     "start": 281,
+     "end": 287
+    },
+    {
+     "text": "ek",
+     "hi": false,
+     "start": 287,
+     "end": 293
+    },
+    {
+     "text": "research",
+     "hi": true,
+     "start": 293,
+     "end": 308
+    },
+    {
+     "text": "study",
+     "hi": true,
+     "start": 308,
+     "end": 319
+    },
+    {
+     "text": "ka",
+     "hi": false,
+     "start": 319,
+     "end": 325
+    },
+    {
+     "text": "hisaab",
+     "hi": false,
+     "start": 325,
+     "end": 337
+    },
+    {
+     "text": "hai,",
+     "hi": false,
+     "start": 337,
+     "end": 344
+    },
+    {
+     "text": "2024",
+     "hi": false,
+     "start": 346,
+     "end": 374
+    },
+    {
+     "text": "ka.",
+     "hi": false,
+     "start": 374,
+     "end": 380
+    }
+   ]
+  },
+  {
+   "id": "L05",
+   "scene": "b05",
+   "start": 389,
+   "end": 517,
+   "words": [
+    {
+     "text": "Toh",
+     "hi": false,
+     "start": 389,
+     "end": 395
+    },
+    {
+     "text": "baaki",
+     "hi": false,
+     "start": 395,
+     "end": 405
+    },
+    {
+     "text": "₹64",
+     "hi": true,
+     "start": 405,
+     "end": 420
+    },
+    {
+     "text": "kahan",
+     "hi": false,
+     "start": 420,
+     "end": 429
+    },
+    {
+     "text": "gaye?",
+     "hi": false,
+     "start": 429,
+     "end": 437
+    },
+    {
+     "text": "Chalo",
+     "hi": false,
+     "start": 457,
+     "end": 466
+    },
+    {
+     "text": "pyaaz",
+     "hi": false,
+     "start": 466,
+     "end": 474
+    },
+    {
+     "text": "ke",
+     "hi": false,
+     "start": 474,
+     "end": 479
+    },
+    {
+     "text": "saath",
+     "hi": false,
+     "start": 479,
+     "end": 487
+    },
+    {
+     "text": "chalte",
+     "hi": false,
+     "start": 487,
+     "end": 497
+    },
+    {
+     "text": "hain.",
+     "hi": false,
+     "start": 497,
+     "end": 504
+    }
+   ]
+  },
+  {
+   "id": "L06",
+   "scene": "b06",
+   "start": 526,
+   "end": 640,
+   "words": [
+    {
+     "text": "Khet",
+     "hi": false,
+     "start": 526,
+     "end": 536
+    },
+    {
+     "text": "se",
+     "hi": false,
+     "start": 536,
+     "end": 542
+    },
+    {
+     "text": "mandi.",
+     "hi": true,
+     "start": 542,
+     "end": 554
+    },
+    {
+     "text": "Transport,",
+     "hi": false,
+     "start": 569,
+     "end": 589
+    },
+    {
+     "text": "mandi",
+     "hi": false,
+     "start": 597,
+     "end": 606
+    },
+    {
+     "text": "fee,",
+     "hi": false,
+     "start": 606,
+     "end": 612
+    },
+    {
+     "text": "commission.",
+     "hi": false,
+     "start": 624,
+     "end": 637
+    }
+   ]
+  },
+  {
+   "id": "L07",
+   "scene": "b07",
+   "start": 649,
+   "end": 792,
+   "words": [
+    {
+     "text": "Mandi",
+     "hi": false,
+     "start": 649,
+     "end": 664
+    },
+    {
+     "text": "se",
+     "hi": false,
+     "start": 664,
+     "end": 672
+    },
+    {
+     "text": "wholesaler.",
+     "hi": true,
+     "start": 672,
+     "end": 698
+    },
+    {
+     "text": "Phir",
+     "hi": false,
+     "start": 700,
+     "end": 714
+    },
+    {
+     "text": "retailer.",
+     "hi": false,
+     "start": 714,
+     "end": 738
+    },
+    {
+     "text": "Har",
+     "hi": false,
+     "start": 742,
+     "end": 753
+    },
+    {
+     "text": "haath,",
+     "hi": false,
+     "start": 753,
+     "end": 769
+    },
+    {
+     "text": "apna",
+     "hi": false,
+     "start": 771,
+     "end": 781
+    },
+    {
+     "text": "hissa.",
+     "hi": false,
+     "start": 781,
+     "end": 792
+    }
+   ]
+  },
+  {
+   "id": "L08",
+   "scene": "b08",
+   "start": 800,
+   "end": 935,
+   "words": [
+    {
+     "text": "Aur",
+     "hi": false,
+     "start": 800,
+     "end": 808
+    },
+    {
+     "text": "raste",
+     "hi": false,
+     "start": 808,
+     "end": 818
+    },
+    {
+     "text": "mein",
+     "hi": false,
+     "start": 818,
+     "end": 827
+    },
+    {
+     "text": "kuch",
+     "hi": false,
+     "start": 827,
+     "end": 836
+    },
+    {
+     "text": "maal",
+     "hi": false,
+     "start": 836,
+     "end": 845
+    },
+    {
+     "text": "sad",
+     "hi": true,
+     "start": 845,
+     "end": 853
+    },
+    {
+     "text": "bhi",
+     "hi": false,
+     "start": 853,
+     "end": 860
+    },
+    {
+     "text": "jaata",
+     "hi": false,
+     "start": 860,
+     "end": 871
+    },
+    {
+     "text": "hai.",
+     "hi": false,
+     "start": 871,
+     "end": 878
+    },
+    {
+     "text": "Woh",
+     "hi": false,
+     "start": 883,
+     "end": 889
+    },
+    {
+     "text": "nuksaan",
+     "hi": false,
+     "start": 889,
+     "end": 900
+    },
+    {
+     "text": "bhi",
+     "hi": false,
+     "start": 900,
+     "end": 906
+    },
+    {
+     "text": "daam",
+     "hi": false,
+     "start": 906,
+     "end": 913
+    },
+    {
+     "text": "mein",
+     "hi": false,
+     "start": 913,
+     "end": 920
+    },
+    {
+     "text": "judta",
+     "hi": false,
+     "start": 920,
+     "end": 929
+    },
+    {
+     "text": "hai.",
+     "hi": false,
+     "start": 929,
+     "end": 935
+    }
+   ]
+  },
+  {
+   "id": "L09",
+   "scene": "b09",
+   "start": 943,
+   "end": 1063,
+   "words": [
+    {
+     "text": "Ab",
+     "hi": false,
+     "start": 943,
+     "end": 949
+    },
+    {
+     "text": "doodh",
+     "hi": false,
+     "start": 949,
+     "end": 961
+    },
+    {
+     "text": "dekho.",
+     "hi": false,
+     "start": 961,
+     "end": 972
+    },
+    {
+     "text": "Wahan",
+     "hi": false,
+     "start": 980,
+     "end": 991
+    },
+    {
+     "text": "kisaan",
+     "hi": false,
+     "start": 991,
+     "end": 1003
+    },
+    {
+     "text": "ko",
+     "hi": false,
+     "start": 1003,
+     "end": 1009
+    },
+    {
+     "text": "lagbhag",
+     "hi": false,
+     "start": 1009,
+     "end": 1024
+    },
+    {
+     "text": "₹70",
+     "hi": true,
+     "start": 1024,
+     "end": 1041
+    },
+    {
+     "text": "milte",
+     "hi": false,
+     "start": 1041,
+     "end": 1052
+    },
+    {
+     "text": "hain.",
+     "hi": false,
+     "start": 1052,
+     "end": 1061
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "scene": "b10",
+   "start": 1072,
+   "end": 1229,
+   "words": [
+    {
+     "text": "Fark?",
+     "hi": false,
+     "start": 1072,
+     "end": 1083
+    },
+    {
+     "text": "Doodh",
+     "hi": false,
+     "start": 1103,
+     "end": 1114
+    },
+    {
+     "text": "ki",
+     "hi": false,
+     "start": 1114,
+     "end": 1120
+    },
+    {
+     "text": "chain",
+     "hi": true,
+     "start": 1120,
+     "end": 1132
+    },
+    {
+     "text": "majboot",
+     "hi": false,
+     "start": 1132,
+     "end": 1146
+    },
+    {
+     "text": "hai.",
+     "hi": false,
+     "start": 1146,
+     "end": 1154
+    },
+    {
+     "text": "Collection,",
+     "hi": false,
+     "start": 1156,
+     "end": 1179
+    },
+    {
+     "text": "cold",
+     "hi": false,
+     "start": 1180,
+     "end": 1190
+    },
+    {
+     "text": "storage,",
+     "hi": false,
+     "start": 1190,
+     "end": 1205
+    },
+    {
+     "text": "co-operatives.",
+     "hi": false,
+     "start": 1207,
+     "end": 1229
+    }
+   ]
+  },
+  {
+   "id": "L11",
+   "scene": "b11",
+   "start": 1237,
+   "end": 1389,
+   "words": [
+    {
+     "text": "Isliye",
+     "hi": false,
+     "start": 1237,
+     "end": 1252
+    },
+    {
+     "text": "study",
+     "hi": false,
+     "start": 1252,
+     "end": 1264
+    },
+    {
+     "text": "kehti",
+     "hi": false,
+     "start": 1264,
+     "end": 1277
+    },
+    {
+     "text": "hai:",
+     "hi": false,
+     "start": 1277,
+     "end": 1286
+    },
+    {
+     "text": "storage",
+     "hi": true,
+     "start": 1288,
+     "end": 1303
+    },
+    {
+     "text": "aur",
+     "hi": false,
+     "start": 1303,
+     "end": 1312
+    },
+    {
+     "text": "processing",
+     "hi": false,
+     "start": 1312,
+     "end": 1332
+    },
+    {
+     "text": "badhao.",
+     "hi": false,
+     "start": 1332,
+     "end": 1346
+    },
+    {
+     "text": "Kisaan",
+     "hi": false,
+     "start": 1348,
+     "end": 1360
+    },
+    {
+     "text": "ka",
+     "hi": false,
+     "start": 1360,
+     "end": 1365
+    },
+    {
+     "text": "hissa",
+     "hi": false,
+     "start": 1365,
+     "end": 1376
+    },
+    {
+     "text": "badhega.",
+     "hi": false,
+     "start": 1376,
+     "end": 1389
+    }
+   ]
+  },
+  {
+   "id": "L12",
+   "scene": "b12",
+   "start": 1397,
+   "end": 1528,
+   "words": [
+    {
+     "text": "Toh",
+     "hi": false,
+     "start": 1397,
+     "end": 1406
+    },
+    {
+     "text": "agli",
+     "hi": false,
+     "start": 1406,
+     "end": 1416
+    },
+    {
+     "text": "baar",
+     "hi": false,
+     "start": 1416,
+     "end": 1426
+    },
+    {
+     "text": "pyaaz",
+     "hi": false,
+     "start": 1426,
+     "end": 1438
+    },
+    {
+     "text": "mehenga",
+     "hi": false,
+     "start": 1438,
+     "end": 1454
+    },
+    {
+     "text": "lage,",
+     "hi": false,
+     "start": 1454,
+     "end": 1464
+    },
+    {
+     "text": "socho:",
+     "hi": false,
+     "start": 1466,
+     "end": 1489
+    },
+    {
+     "text": "paisa",
+     "hi": true,
+     "start": 1491,
+     "end": 1500
+    },
+    {
+     "text": "jaa",
+     "hi": false,
+     "start": 1500,
+     "end": 1506
+    },
+    {
+     "text": "kahan",
+     "hi": false,
+     "start": 1506,
+     "end": 1515
+    },
+    {
+     "text": "raha",
+     "hi": false,
+     "start": 1515,
+     "end": 1522
+    },
+    {
+     "text": "hai?",
+     "hi": false,
+     "start": 1522,
+     "end": 1528
+    }
+   ]
+  },
+  {
+   "id": "L13",
+   "scene": "outro",
+   "start": 1537,
+   "end": 1643,
+   "words": [
+    {
+     "text": "Jo",
+     "hi": false,
+     "start": 1537,
+     "end": 1543
+    },
+    {
+     "text": "dost",
+     "hi": false,
+     "start": 1543,
+     "end": 1553
+    },
+    {
+     "text": "sabzi",
+     "hi": false,
+     "start": 1553,
+     "end": 1564
+    },
+    {
+     "text": "wale",
+     "hi": false,
+     "start": 1564,
+     "end": 1574
+    },
+    {
+     "text": "se",
+     "hi": false,
+     "start": 1574,
+     "end": 1581
+    },
+    {
+     "text": "bhaav",
+     "hi": false,
+     "start": 1581,
+     "end": 1592
+    },
+    {
+     "text": "karta",
+     "hi": false,
+     "start": 1592,
+     "end": 1604
+    },
+    {
+     "text": "hai,",
+     "hi": false,
+     "start": 1604,
+     "end": 1612
+    },
+    {
+     "text": "use",
+     "hi": true,
+     "start": 1614,
+     "end": 1622
+    },
+    {
+     "text": "yeh",
+     "hi": true,
+     "start": 1622,
+     "end": 1631
+    },
+    {
+     "text": "bhejo.",
+     "hi": true,
+     "start": 1631,
+     "end": 1643
+    }
+   ]
+  },
+  {
+   "id": "L14",
+   "scene": "outro",
+   "start": 1648,
+   "end": 1727,
+   "words": [
+    {
+     "text": "Paisa",
+     "hi": false,
+     "start": 1648,
+     "end": 1661
+    },
+    {
+     "text": "samjho.",
+     "hi": false,
+     "start": 1661,
+     "end": 1675
+    },
+    {
+     "text": "Yeh",
+     "hi": false,
+     "start": 1690,
+     "end": 1697
+    },
+    {
+     "text": "hai",
+     "hi": false,
+     "start": 1697,
+     "end": 1703
+    },
+    {
+     "text": "Money",
+     "hi": true,
+     "start": 1703,
+     "end": 1713
+    },
+    {
+     "text": "Theory.",
+     "hi": true,
+     "start": 1713,
+     "end": 1724
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b01",
+   "mood": "hook",
+   "start": 0,
+   "end": 73
+  },
+  {
+   "id": "b02",
+   "mood": "hook",
+   "start": 73,
+   "end": 164
+  },
+  {
+   "id": "b03",
+   "mood": "hook",
+   "start": 164,
+   "end": 262
+  },
+  {
+   "id": "b04",
+   "mood": "build",
+   "start": 262,
+   "end": 384
+  },
+  {
+   "id": "b05",
+   "mood": "build",
+   "start": 384,
+   "end": 521
+  },
+  {
+   "id": "b06",
+   "mood": "drive",
+   "start": 521,
+   "end": 645
+  },
+  {
+   "id": "b07",
+   "mood": "drive",
+   "start": 645,
+   "end": 796
+  },
+  {
+   "id": "b08",
+   "mood": "tension",
+   "start": 796,
+   "end": 939
+  },
+  {
+   "id": "b09",
+   "mood": "build",
+   "start": 939,
+   "end": 1068
+  },
+  {
+   "id": "b10",
+   "mood": "drive",
+   "start": 1068,
+   "end": 1233
+  },
+  {
+   "id": "b11",
+   "mood": "lift",
+   "start": 1233,
+   "end": 1393
+  },
+  {
+   "id": "b12",
+   "mood": "lift",
+   "start": 1393,
+   "end": 1532
+  },
+  {
+   "id": "outro",
+   "mood": "outro",
+   "start": 1532,
+   "end": 1823
+  }
+ ],
+ "audio": "audio/farmer-share/narration.wav",
+ "music": "audio/farmer-share/music.wav",
+ "sfx": []
+}

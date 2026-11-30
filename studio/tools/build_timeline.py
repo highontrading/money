@@ -17,7 +17,7 @@ SR = 48000
 FPS = 30
 TEMPO = float(os.environ.get("TEMPO", "1.08"))
 GAP = 0.16
-SCENE_GAP = 0.60
+SCENE_GAP = float(os.environ.get("SCENE_GAP", "0.60"))
 LEAD_IN = 0.45
 TAIL = 3.2
 

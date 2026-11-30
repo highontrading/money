@@ -1,0 +1,107 @@
+{
+ "topic": "GOLD · INDIA",
+ "title": "Gharon mein central banks se zyada sona",
+ "style": "v2",
+ "data_note": "Indian households and temples: ~25,000 tonnes of gold (World Gold Council estimate, about a decade old; a revised study is pending); HSBC and ASSOCHAM (2026) say household gold exceeds the combined official reserves of the world's top 10 central banks. RBI official gold reserves ~880 tonnes (WGC). India imports most of its gold.",
+ "moods": {
+  "b01": "hook",
+  "b02": "hook",
+  "b03": "hook",
+  "b04": "build",
+  "b05": "tension",
+  "b06": "build",
+  "b07": "build",
+  "b08": "drive",
+  "b09": "drive",
+  "b10": "drive",
+  "b11": "lift",
+  "b12": "lift",
+  "outro": "outro"
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "scene": "b01",
+   "cap": "Duniya ke *10 sabse bade* central banks ka sona. Sab mila do.",
+   "tts": "दुनिया के दस सबसे बड़े सेंट्रल बैंक्स का सोना. सब मिला दो."
+  },
+  {
+   "id": "L02",
+   "scene": "b02",
+   "cap": "Phir bhi, *Indian gharon* mein usse zyada sona hai.",
+   "tts": "फिर भी, इंडियन घरों में उससे ज़्यादा सोना है."
+  },
+  {
+   "id": "L03",
+   "scene": "b03",
+   "cap": "Andaza: lagbhag *25,000 tonne.* Gharon aur mandiron mein.",
+   "tts": "अंदाज़ा: लगभग पच्चीस हज़ार टन. घरों और मंदिरों में."
+  },
+  {
+   "id": "L04",
+   "scene": "b04",
+   "cap": "Aur RBI ke paas? Lagbhag *880 tonne.*",
+   "tts": "और आरबीआई के पास? लगभग आठ सौ अस्सी टन."
+  },
+  {
+   "id": "L05",
+   "scene": "b05",
+   "cap": "Yaani desh ka sabse bada *gold reserve,* aapki almari mein hai.",
+   "tts": "यानी देश का सबसे बड़ा गोल्ड रिज़र्व, आपकी अलमारी में है."
+  },
+  {
+   "id": "L06",
+   "scene": "b06",
+   "cap": "Itna sona kyun? *Bharosa.* Bank door the, sona paas tha.",
+   "tts": "इतना सोना क्यों? भरोसा. बैंक दूर थे, सोना पास था."
+  },
+  {
+   "id": "L07",
+   "scene": "b07",
+   "cap": "Shaadi mein *gehna.* Mushkil waqt mein girvi. Mehngai se bachaav.",
+   "tts": "शादी में गहना. मुश्किल वक़्त में गिरवी. महंगाई से बचाव."
+  },
+  {
+   "id": "L08",
+   "scene": "b08",
+   "cap": "Par ek dikkat: almari ka sona *kaam* nahi karta. Na byaaj, na business.",
+   "tts": "पर एक दिक्कत: अलमारी का सोना काम नहीं करता. ना ब्याज, ना बिज़नेस."
+  },
+  {
+   "id": "L09",
+   "scene": "b09",
+   "cap": "Aur India apna zyaadatar sona *import* karta hai. Dollar mein.",
+   "tts": "और इंडिया अपना ज़्यादातर सोना इम्पोर्ट करता है. डॉलर में."
+  },
+  {
+   "id": "L10",
+   "scene": "b10",
+   "cap": "Isliye sarkar ne schemes laayi, taaki gharon ka sona *bank mein* kaam kare.",
+   "tts": "इसलिए सरकार ने स्कीम्स लाईं, ताकि घरों का सोना बैंक में काम करे."
+  },
+  {
+   "id": "L11",
+   "scene": "b11",
+   "cap": "Aur aaj sona *Gold ETF* ya gold fund se bhi le sakte ho, bina almari ke.",
+   "tts": "और आज सोना गोल्ड ई टी एफ़ या गोल्ड फ़ंड से भी ले सकते हो, बिना अलमारी के."
+  },
+  {
+   "id": "L12",
+   "scene": "b12",
+   "cap": "Toh sawaal: aapke ghar ka sona, *gehna* hai ya investment?",
+   "tts": "तो सवाल: आपके घर का सोना, गहना है या इन्वेस्टमेंट?"
+  },
+  {
+   "id": "L13",
+   "scene": "outro",
+   "cap": "Family group mein daalo aur *yeh bhejo.*",
+   "tts": "फ़ैमिली ग्रुप में डालो और ये वीडियो भेजो."
+  },
+  {
+   "id": "L14",
+   "scene": "outro",
+   "cap": "Paisa samjho. Yeh hai *Money Theory.*",
+   "tts": "पैसा समझो. ये है मनी थ्योरी."
+  }
+ ]
+}

@@ -7,4 +7,5 @@ export type ReelDef = {
   tl: Timeline;
   scenes: Record<string, React.FC>;
   Cover: React.FC;
+  style?: 'v1' | 'v2';
 };

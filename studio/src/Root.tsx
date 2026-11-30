@@ -27,10 +27,15 @@ import {reel as moneyPrinting} from './reels/money-printing';
 import {reel as price999} from './reels/price-999';
 import {reel as gold1991} from './reels/gold-1991';
 import {reel as harshad1992} from './reels/harshad-1992';
+import {reel as railwayTicket} from './reels/railway-ticket';
+import {reel as farmerShare} from './reels/farmer-share';
+import {reel as iplMoney} from './reels/ipl-money';
+import {reel as householdGold} from './reels/household-gold';
+import {reel as coinCost} from './reels/coin-cost';
 import {ReelCompositions} from './reels/register';
 import {FPS, H, W} from './theme';
 
-const REELS = [gold, creditCard, policyIrr, directVsRegular, averageVsCagr, homeLoan, flatRate, roomRent, depositInsurance, sipStepUp, pfWithdrawal, cardClose, ltcg, taxRegime, retirement, ctcInHand, taskScam, fnoLosses, popcornPrice, upiFree, moneyPrinting, price999, gold1991, harshad1992];
+const REELS = [gold, creditCard, policyIrr, directVsRegular, averageVsCagr, homeLoan, flatRate, roomRent, depositInsurance, sipStepUp, pfWithdrawal, cardClose, ltcg, taxRegime, retirement, ctcInHand, taskScam, fnoLosses, popcornPrice, upiFree, moneyPrinting, price999, gold1991, harshad1992, railwayTicket, farmerShare, iplMoney, householdGold, coinCost];
 
 const Root: React.FC = () => (
   <>

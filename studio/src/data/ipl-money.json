@@ -1,0 +1,1149 @@
+{
+ "fps": 30,
+ "duration": 2080,
+ "lines": [
+  {
+   "id": "L01",
+   "scene": "b01",
+   "start": 14,
+   "end": 141,
+   "words": [
+    {
+     "text": "IPL",
+     "hi": false,
+     "start": 14,
+     "end": 24
+    },
+    {
+     "text": "team.",
+     "hi": false,
+     "start": 24,
+     "end": 38
+    },
+    {
+     "text": "Trophy",
+     "hi": false,
+     "start": 52,
+     "end": 65
+    },
+    {
+     "text": "na",
+     "hi": false,
+     "start": 65,
+     "end": 71
+    },
+    {
+     "text": "bhi",
+     "hi": false,
+     "start": 71,
+     "end": 78
+    },
+    {
+     "text": "jeete,",
+     "hi": false,
+     "start": 78,
+     "end": 89
+    },
+    {
+     "text": "phir",
+     "hi": false,
+     "start": 99,
+     "end": 106
+    },
+    {
+     "text": "bhi",
+     "hi": false,
+     "start": 106,
+     "end": 112
+    },
+    {
+     "text": "croron",
+     "hi": true,
+     "start": 112,
+     "end": 121
+    },
+    {
+     "text": "kamaati",
+     "hi": false,
+     "start": 121,
+     "end": 132
+    },
+    {
+     "text": "hai.",
+     "hi": false,
+     "start": 132,
+     "end": 138
+    }
+   ]
+  },
+  {
+   "id": "L02",
+   "scene": "b02",
+   "start": 149,
+   "end": 285,
+   "words": [
+    {
+     "text": "Kaise?",
+     "hi": false,
+     "start": 149,
+     "end": 160
+    },
+    {
+     "text": "Yeh",
+     "hi": false,
+     "start": 180,
+     "end": 189
+    },
+    {
+     "text": "khel",
+     "hi": false,
+     "start": 189,
+     "end": 199
+    },
+    {
+     "text": "cricket",
+     "hi": false,
+     "start": 199,
+     "end": 215
+    },
+    {
+     "text": "ka",
+     "hi": false,
+     "start": 215,
+     "end": 221
+    },
+    {
+     "text": "kam,",
+     "hi": false,
+     "start": 221,
+     "end": 229
+    },
+    {
+     "text": "media",
+     "hi": true,
+     "start": 232,
+     "end": 244
+    },
+    {
+     "text": "rights",
+     "hi": true,
+     "start": 244,
+     "end": 258
+    },
+    {
+     "text": "ka",
+     "hi": false,
+     "start": 258,
+     "end": 264
+    },
+    {
+     "text": "zyada",
+     "hi": false,
+     "start": 264,
+     "end": 276
+    },
+    {
+     "text": "hai.",
+     "hi": false,
+     "start": 276,
+     "end": 285
+    }
+   ]
+  },
+  {
+   "id": "L03",
+   "scene": "b03",
+   "start": 293,
+   "end": 511,
+   "words": [
+    {
+     "text": "2023",
+     "hi": false,
+     "start": 293,
+     "end": 322
+    },
+    {
+     "text": "se",
+     "hi": false,
+     "start": 322,
+     "end": 328
+    },
+    {
+     "text": "2027",
+     "hi": false,
+     "start": 328,
+     "end": 357
+    },
+    {
+     "text": "tak,",
+     "hi": false,
+     "start": 357,
+     "end": 364
+    },
+    {
+     "text": "IPL",
+     "hi": false,
+     "start": 378,
+     "end": 385
+    },
+    {
+     "text": "ke",
+     "hi": false,
+     "start": 385,
+     "end": 390
+    },
+    {
+     "text": "rights",
+     "hi": false,
+     "start": 390,
+     "end": 402
+    },
+    {
+     "text": "bike:",
+     "hi": false,
+     "start": 402,
+     "end": 411
+    },
+    {
+     "text": "₹48,390",
+     "hi": true,
+     "start": 424,
+     "end": 473
+    },
+    {
+     "text": "crore",
+     "hi": true,
+     "start": 473,
+     "end": 489
+    },
+    {
+     "text": "mein.",
+     "hi": false,
+     "start": 489,
+     "end": 502
+    }
+   ]
+  },
+  {
+   "id": "L04",
+   "scene": "b04",
+   "start": 519,
+   "end": 607,
+   "words": [
+    {
+     "text": "Yeh",
+     "hi": false,
+     "start": 519,
+     "end": 527
+    },
+    {
+     "text": "paisa",
+     "hi": false,
+     "start": 527,
+     "end": 538
+    },
+    {
+     "text": "jaata",
+     "hi": false,
+     "start": 538,
+     "end": 550
+    },
+    {
+     "text": "hai",
+     "hi": false,
+     "start": 550,
+     "end": 557
+    },
+    {
+     "text": "BCCI",
+     "hi": false,
+     "start": 557,
+     "end": 567
+    },
+    {
+     "text": "ke",
+     "hi": false,
+     "start": 567,
+     "end": 573
+    },
+    {
+     "text": "central",
+     "hi": true,
+     "start": 573,
+     "end": 588
+    },
+    {
+     "text": "pool",
+     "hi": true,
+     "start": 588,
+     "end": 597
+    },
+    {
+     "text": "mein.",
+     "hi": false,
+     "start": 597,
+     "end": 607
+    }
+   ]
+  },
+  {
+   "id": "L05",
+   "scene": "b05",
+   "start": 615,
+   "end": 752,
+   "words": [
+    {
+     "text": "Aur",
+     "hi": false,
+     "start": 615,
+     "end": 624
+    },
+    {
+     "text": "pool",
+     "hi": false,
+     "start": 624,
+     "end": 635
+    },
+    {
+     "text": "ka",
+     "hi": false,
+     "start": 635,
+     "end": 641
+    },
+    {
+     "text": "bada",
+     "hi": false,
+     "start": 641,
+     "end": 652
+    },
+    {
+     "text": "hissa,",
+     "hi": false,
+     "start": 652,
+     "end": 664
+    },
+    {
+     "text": "sab",
+     "hi": true,
+     "start": 667,
+     "end": 673
+    },
+    {
+     "text": "teams",
+     "hi": true,
+     "start": 673,
+     "end": 683
+    },
+    {
+     "text": "mein",
+     "hi": false,
+     "start": 683,
+     "end": 691
+    },
+    {
+     "text": "baanta",
+     "hi": false,
+     "start": 691,
+     "end": 702
+    },
+    {
+     "text": "jaata",
+     "hi": false,
+     "start": 702,
+     "end": 711
+    },
+    {
+     "text": "hai.",
+     "hi": false,
+     "start": 711,
+     "end": 718
+    },
+    {
+     "text": "Jeeto",
+     "hi": false,
+     "start": 720,
+     "end": 733
+    },
+    {
+     "text": "ya",
+     "hi": false,
+     "start": 733,
+     "end": 739
+    },
+    {
+     "text": "haaro.",
+     "hi": false,
+     "start": 739,
+     "end": 752
+    }
+   ]
+  },
+  {
+   "id": "L06",
+   "scene": "b06",
+   "start": 760,
+   "end": 914,
+   "words": [
+    {
+     "text": "Ek",
+     "hi": false,
+     "start": 760,
+     "end": 767
+    },
+    {
+     "text": "andaze",
+     "hi": false,
+     "start": 767,
+     "end": 783
+    },
+    {
+     "text": "ke",
+     "hi": false,
+     "start": 783,
+     "end": 790
+    },
+    {
+     "text": "mutabik,",
+     "hi": false,
+     "start": 790,
+     "end": 807
+    },
+    {
+     "text": "har",
+     "hi": false,
+     "start": 809,
+     "end": 816
+    },
+    {
+     "text": "team",
+     "hi": false,
+     "start": 816,
+     "end": 825
+    },
+    {
+     "text": "ko",
+     "hi": false,
+     "start": 825,
+     "end": 830
+    },
+    {
+     "text": "saal",
+     "hi": false,
+     "start": 830,
+     "end": 839
+    },
+    {
+     "text": "ke",
+     "hi": false,
+     "start": 839,
+     "end": 845
+    },
+    {
+     "text": "lagbhag",
+     "hi": false,
+     "start": 845,
+     "end": 858
+    },
+    {
+     "text": "₹400",
+     "hi": true,
+     "start": 858,
+     "end": 879
+    },
+    {
+     "text": "crore,",
+     "hi": true,
+     "start": 879,
+     "end": 889
+    },
+    {
+     "text": "sirf",
+     "hi": false,
+     "start": 891,
+     "end": 901
+    },
+    {
+     "text": "isi",
+     "hi": false,
+     "start": 901,
+     "end": 908
+    },
+    {
+     "text": "se.",
+     "hi": false,
+     "start": 908,
+     "end": 914
+    }
+   ]
+  },
+  {
+   "id": "L07",
+   "scene": "b07",
+   "start": 922,
+   "end": 1048,
+   "words": [
+    {
+     "text": "Reports",
+     "hi": false,
+     "start": 922,
+     "end": 938
+    },
+    {
+     "text": "kehti",
+     "hi": false,
+     "start": 938,
+     "end": 950
+    },
+    {
+     "text": "hain,",
+     "hi": false,
+     "start": 950,
+     "end": 960
+    },
+    {
+     "text": "team",
+     "hi": false,
+     "start": 962,
+     "end": 971
+    },
+    {
+     "text": "ki",
+     "hi": false,
+     "start": 971,
+     "end": 976
+    },
+    {
+     "text": "kamaai",
+     "hi": false,
+     "start": 976,
+     "end": 988
+    },
+    {
+     "text": "ka",
+     "hi": false,
+     "start": 988,
+     "end": 993
+    },
+    {
+     "text": "teen-chauthaai",
+     "hi": true,
+     "start": 993,
+     "end": 1016
+    },
+    {
+     "text": "yahi",
+     "hi": false,
+     "start": 1016,
+     "end": 1025
+    },
+    {
+     "text": "central",
+     "hi": false,
+     "start": 1025,
+     "end": 1038
+    },
+    {
+     "text": "paisa.",
+     "hi": false,
+     "start": 1038,
+     "end": 1048
+    }
+   ]
+  },
+  {
+   "id": "L08",
+   "scene": "b08",
+   "start": 1056,
+   "end": 1181,
+   "words": [
+    {
+     "text": "Phir",
+     "hi": false,
+     "start": 1056,
+     "end": 1070
+    },
+    {
+     "text": "sponsors.",
+     "hi": true,
+     "start": 1070,
+     "end": 1094
+    },
+    {
+     "text": "Jersey",
+     "hi": false,
+     "start": 1103,
+     "end": 1118
+    },
+    {
+     "text": "pe",
+     "hi": false,
+     "start": 1118,
+     "end": 1125
+    },
+    {
+     "text": "har",
+     "hi": false,
+     "start": 1125,
+     "end": 1134
+    },
+    {
+     "text": "logo,",
+     "hi": false,
+     "start": 1134,
+     "end": 1145
+    },
+    {
+     "text": "ek",
+     "hi": false,
+     "start": 1148,
+     "end": 1156
+    },
+    {
+     "text": "alag",
+     "hi": false,
+     "start": 1156,
+     "end": 1168
+    },
+    {
+     "text": "deal.",
+     "hi": false,
+     "start": 1168,
+     "end": 1181
+    }
+   ]
+  },
+  {
+   "id": "L09",
+   "scene": "b09",
+   "start": 1190,
+   "end": 1307,
+   "words": [
+    {
+     "text": "Phir",
+     "hi": false,
+     "start": 1190,
+     "end": 1203
+    },
+    {
+     "text": "tickets.",
+     "hi": true,
+     "start": 1203,
+     "end": 1225
+    },
+    {
+     "text": "Home",
+     "hi": false,
+     "start": 1226,
+     "end": 1235
+    },
+    {
+     "text": "match",
+     "hi": false,
+     "start": 1235,
+     "end": 1245
+    },
+    {
+     "text": "ki",
+     "hi": false,
+     "start": 1245,
+     "end": 1250
+    },
+    {
+     "text": "kamaai",
+     "hi": false,
+     "start": 1250,
+     "end": 1262
+    },
+    {
+     "text": "ka",
+     "hi": false,
+     "start": 1262,
+     "end": 1267
+    },
+    {
+     "text": "bada",
+     "hi": false,
+     "start": 1267,
+     "end": 1275
+    },
+    {
+     "text": "hissa,",
+     "hi": false,
+     "start": 1275,
+     "end": 1285
+    },
+    {
+     "text": "home",
+     "hi": false,
+     "start": 1287,
+     "end": 1295
+    },
+    {
+     "text": "team",
+     "hi": false,
+     "start": 1295,
+     "end": 1303
+    },
+    {
+     "text": "ka.",
+     "hi": false,
+     "start": 1303,
+     "end": 1307
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "scene": "b10",
+   "start": 1316,
+   "end": 1457,
+   "words": [
+    {
+     "text": "Sabse",
+     "hi": false,
+     "start": 1316,
+     "end": 1324
+    },
+    {
+     "text": "bada",
+     "hi": false,
+     "start": 1324,
+     "end": 1331
+    },
+    {
+     "text": "kharcha?",
+     "hi": false,
+     "start": 1331,
+     "end": 1343
+    },
+    {
+     "text": "Players.",
+     "hi": true,
+     "start": 1359,
+     "end": 1374
+    },
+    {
+     "text": "Par",
+     "hi": false,
+     "start": 1389,
+     "end": 1396
+    },
+    {
+     "text": "auction",
+     "hi": false,
+     "start": 1396,
+     "end": 1410
+    },
+    {
+     "text": "mein,",
+     "hi": false,
+     "start": 1410,
+     "end": 1418
+    },
+    {
+     "text": "ek",
+     "hi": false,
+     "start": 1420,
+     "end": 1425
+    },
+    {
+     "text": "fixed",
+     "hi": false,
+     "start": 1425,
+     "end": 1434
+    },
+    {
+     "text": "purse",
+     "hi": false,
+     "start": 1434,
+     "end": 1443
+    },
+    {
+     "text": "ke",
+     "hi": false,
+     "start": 1443,
+     "end": 1448
+    },
+    {
+     "text": "andar.",
+     "hi": false,
+     "start": 1448,
+     "end": 1457
+    }
+   ]
+  },
+  {
+   "id": "L11",
+   "scene": "b11",
+   "start": 1465,
+   "end": 1597,
+   "words": [
+    {
+     "text": "Isliye",
+     "hi": false,
+     "start": 1465,
+     "end": 1483
+    },
+    {
+     "text": "IPL",
+     "hi": false,
+     "start": 1483,
+     "end": 1494
+    },
+    {
+     "text": "team,",
+     "hi": false,
+     "start": 1494,
+     "end": 1507
+    },
+    {
+     "text": "cricket",
+     "hi": false,
+     "start": 1514,
+     "end": 1526
+    },
+    {
+     "text": "club",
+     "hi": false,
+     "start": 1526,
+     "end": 1534
+    },
+    {
+     "text": "kam,",
+     "hi": false,
+     "start": 1534,
+     "end": 1541
+    },
+    {
+     "text": "media",
+     "hi": true,
+     "start": 1556,
+     "end": 1566
+    },
+    {
+     "text": "business",
+     "hi": true,
+     "start": 1566,
+     "end": 1580
+    },
+    {
+     "text": "zyada",
+     "hi": false,
+     "start": 1580,
+     "end": 1590
+    },
+    {
+     "text": "hai.",
+     "hi": false,
+     "start": 1590,
+     "end": 1597
+    }
+   ]
+  },
+  {
+   "id": "L12",
+   "scene": "b12",
+   "start": 1605,
+   "end": 1780,
+   "words": [
+    {
+     "text": "Toh",
+     "hi": false,
+     "start": 1605,
+     "end": 1614
+    },
+    {
+     "text": "agli",
+     "hi": false,
+     "start": 1614,
+     "end": 1623
+    },
+    {
+     "text": "baar",
+     "hi": false,
+     "start": 1623,
+     "end": 1633
+    },
+    {
+     "text": "match",
+     "hi": false,
+     "start": 1633,
+     "end": 1645
+    },
+    {
+     "text": "dekho,",
+     "hi": false,
+     "start": 1645,
+     "end": 1657
+    },
+    {
+     "text": "socho:",
+     "hi": false,
+     "start": 1659,
+     "end": 1681
+    },
+    {
+     "text": "asli",
+     "hi": false,
+     "start": 1683,
+     "end": 1694
+    },
+    {
+     "text": "product",
+     "hi": true,
+     "start": 1694,
+     "end": 1710
+    },
+    {
+     "text": "kya",
+     "hi": false,
+     "start": 1710,
+     "end": 1719
+    },
+    {
+     "text": "hai?",
+     "hi": false,
+     "start": 1719,
+     "end": 1728
+    },
+    {
+     "text": "Cricket,",
+     "hi": false,
+     "start": 1729,
+     "end": 1748
+    },
+    {
+     "text": "ya",
+     "hi": false,
+     "start": 1750,
+     "end": 1754
+    },
+    {
+     "text": "aapka",
+     "hi": false,
+     "start": 1754,
+     "end": 1763
+    },
+    {
+     "text": "screen",
+     "hi": false,
+     "start": 1763,
+     "end": 1773
+    },
+    {
+     "text": "time?",
+     "hi": false,
+     "start": 1773,
+     "end": 1780
+    }
+   ]
+  },
+  {
+   "id": "L13",
+   "scene": "outro",
+   "start": 1788,
+   "end": 1903,
+   "words": [
+    {
+     "text": "Jo",
+     "hi": false,
+     "start": 1788,
+     "end": 1795
+    },
+    {
+     "text": "dost",
+     "hi": false,
+     "start": 1795,
+     "end": 1805
+    },
+    {
+     "text": "IPL",
+     "hi": false,
+     "start": 1805,
+     "end": 1813
+    },
+    {
+     "text": "ke",
+     "hi": false,
+     "start": 1813,
+     "end": 1820
+    },
+    {
+     "text": "liye",
+     "hi": false,
+     "start": 1820,
+     "end": 1830
+    },
+    {
+     "text": "raat",
+     "hi": false,
+     "start": 1830,
+     "end": 1840
+    },
+    {
+     "text": "bhar",
+     "hi": false,
+     "start": 1840,
+     "end": 1850
+    },
+    {
+     "text": "jaagta",
+     "hi": false,
+     "start": 1850,
+     "end": 1864
+    },
+    {
+     "text": "hai,",
+     "hi": false,
+     "start": 1864,
+     "end": 1872
+    },
+    {
+     "text": "use",
+     "hi": true,
+     "start": 1874,
+     "end": 1882
+    },
+    {
+     "text": "yeh",
+     "hi": true,
+     "start": 1882,
+     "end": 1891
+    },
+    {
+     "text": "bhejo.",
+     "hi": true,
+     "start": 1891,
+     "end": 1903
+    }
+   ]
+  },
+  {
+   "id": "L14",
+   "scene": "outro",
+   "start": 1908,
+   "end": 1984,
+   "words": [
+    {
+     "text": "Paisa",
+     "hi": false,
+     "start": 1908,
+     "end": 1918
+    },
+    {
+     "text": "samjho.",
+     "hi": false,
+     "start": 1918,
+     "end": 1930
+    },
+    {
+     "text": "Yeh",
+     "hi": false,
+     "start": 1945,
+     "end": 1952
+    },
+    {
+     "text": "hai",
+     "hi": false,
+     "start": 1952,
+     "end": 1959
+    },
+    {
+     "text": "Money",
+     "hi": true,
+     "start": 1959,
+     "end": 1969
+    },
+    {
+     "text": "Theory.",
+     "hi": true,
+     "start": 1969,
+     "end": 1981
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "b01",
+   "mood": "hook",
+   "start": 0,
+   "end": 145
+  },
+  {
+   "id": "b02",
+   "mood": "hook",
+   "start": 145,
+   "end": 289
+  },
+  {
+   "id": "b03",
+   "mood": "build",
+   "start": 289,
+   "end": 515
+  },
+  {
+   "id": "b04",
+   "mood": "build",
+   "start": 515,
+   "end": 611
+  },
+  {
+   "id": "b05",
+   "mood": "drive",
+   "start": 611,
+   "end": 756
+  },
+  {
+   "id": "b06",
+   "mood": "drive",
+   "start": 756,
+   "end": 918
+  },
+  {
+   "id": "b07",
+   "mood": "drive",
+   "start": 918,
+   "end": 1052
+  },
+  {
+   "id": "b08",
+   "mood": "build",
+   "start": 1052,
+   "end": 1185
+  },
+  {
+   "id": "b09",
+   "mood": "build",
+   "start": 1185,
+   "end": 1312
+  },
+  {
+   "id": "b10",
+   "mood": "tension",
+   "start": 1312,
+   "end": 1461
+  },
+  {
+   "id": "b11",
+   "mood": "lift",
+   "start": 1461,
+   "end": 1601
+  },
+  {
+   "id": "b12",
+   "mood": "lift",
+   "start": 1601,
+   "end": 1784
+  },
+  {
+   "id": "outro",
+   "mood": "outro",
+   "start": 1784,
+   "end": 2080
+  }
+ ],
+ "audio": "audio/ipl-money/narration.wav",
+ "music": "audio/ipl-money/music.wav",
+ "sfx": []
+}

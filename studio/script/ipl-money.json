@@ -1,0 +1,107 @@
+{
+ "topic": "CRICKET · BUSINESS",
+ "title": "Trophy na jeete, phir bhi croron ki kamaai",
+ "style": "v2",
+ "data_note": "IPL media rights 2023-2027: ₹48,390 crore (Disney Star TV + Viacom18 digital, plus other packages). Rights money goes to BCCI's central pool, a large part of which is shared among franchises; one estimate puts it near ₹400 crore per team per year; reports put central revenue at ~70-75% of a team's income. Home teams keep most home-match ticket revenue. Figures are reported estimates.",
+ "moods": {
+  "b01": "hook",
+  "b02": "hook",
+  "b03": "build",
+  "b04": "build",
+  "b05": "drive",
+  "b06": "drive",
+  "b07": "drive",
+  "b08": "build",
+  "b09": "build",
+  "b10": "tension",
+  "b11": "lift",
+  "b12": "lift",
+  "outro": "outro"
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "scene": "b01",
+   "cap": "IPL team. Trophy na bhi jeete, phir bhi *croron* kamaati hai.",
+   "tts": "आई पी एल टीम. ट्रॉफ़ी ना भी जीते, फिर भी करोड़ों कमाती है."
+  },
+  {
+   "id": "L02",
+   "scene": "b02",
+   "cap": "Kaise? Yeh khel cricket ka kam, *media rights* ka zyada hai.",
+   "tts": "कैसे? ये खेल क्रिकेट का कम, मीडिया राइट्स का ज़्यादा है."
+  },
+  {
+   "id": "L03",
+   "scene": "b03",
+   "cap": "2023 se 2027 tak, IPL ke rights bike: *₹48,390 crore* mein.",
+   "tts": "दो हज़ार तेईस से दो हज़ार सत्ताईस तक, आई पी एल के राइट्स बिके: अड़तालीस हज़ार तीन सौ नब्बे करोड़ में."
+  },
+  {
+   "id": "L04",
+   "scene": "b04",
+   "cap": "Yeh paisa jaata hai BCCI ke *central pool* mein.",
+   "tts": "ये पैसा जाता है बी सी सी आई के सेंट्रल पूल में."
+  },
+  {
+   "id": "L05",
+   "scene": "b05",
+   "cap": "Aur pool ka bada hissa, *sab teams* mein baanta jaata hai. Jeeto ya haaro.",
+   "tts": "और पूल का बड़ा हिस्सा, सब टीम्स में बाँटा जाता है. जीतो या हारो."
+  },
+  {
+   "id": "L06",
+   "scene": "b06",
+   "cap": "Ek andaze ke mutabik, har team ko saal ke lagbhag *₹400 crore,* sirf isi se.",
+   "tts": "एक अंदाज़े के मुताबिक, हर टीम को साल के लगभग चार सौ करोड़, सिर्फ़ इसी से."
+  },
+  {
+   "id": "L07",
+   "scene": "b07",
+   "cap": "Reports kehti hain, team ki kamaai ka *teen-chauthaai* yahi central paisa.",
+   "tts": "रिपोर्ट्स कहती हैं, टीम की कमाई का तीन चौथाई यही सेंट्रल पैसा."
+  },
+  {
+   "id": "L08",
+   "scene": "b08",
+   "cap": "Phir *sponsors.* Jersey pe har logo, ek alag deal.",
+   "tts": "फिर स्पॉन्सर्स. जर्सी पे हर लोगो, एक अलग डील."
+  },
+  {
+   "id": "L09",
+   "scene": "b09",
+   "cap": "Phir *tickets.* Home match ki kamaai ka bada hissa, home team ka.",
+   "tts": "फिर टिकट्स. होम मैच की कमाई का बड़ा हिस्सा, होम टीम का."
+  },
+  {
+   "id": "L10",
+   "scene": "b10",
+   "cap": "Sabse bada kharcha? *Players.* Par auction mein, ek fixed purse ke andar.",
+   "tts": "सबसे बड़ा ख़र्चा? प्लेयर्स. पर ऑक्शन में, एक फ़िक्स्ड पर्स के अंदर."
+  },
+  {
+   "id": "L11",
+   "scene": "b11",
+   "cap": "Isliye IPL team, cricket club kam, *media business* zyada hai.",
+   "tts": "इसलिए आई पी एल टीम, क्रिकेट क्लब कम, मीडिया बिज़नेस ज़्यादा है."
+  },
+  {
+   "id": "L12",
+   "scene": "b12",
+   "cap": "Toh agli baar match dekho, socho: asli *product* kya hai? Cricket, ya aapka screen time?",
+   "tts": "तो अगली बार मैच देखो, सोचो: असली प्रोडक्ट क्या है? क्रिकेट, या आपका स्क्रीन टाइम?"
+  },
+  {
+   "id": "L13",
+   "scene": "outro",
+   "cap": "Jo dost IPL ke liye raat bhar jaagta hai, *use yeh bhejo.*",
+   "tts": "जो दोस्त आई पी एल के लिए रात भर जागता है, उसे ये वीडियो भेजो."
+  },
+  {
+   "id": "L14",
+   "scene": "outro",
+   "cap": "Paisa samjho. Yeh hai *Money Theory.*",
+   "tts": "पैसा समझो. ये है मनी थ्योरी."
+  }
+ ]
+}

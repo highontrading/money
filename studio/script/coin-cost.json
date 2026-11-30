@@ -1,0 +1,107 @@
+{
+ "topic": "MONEY · MINT",
+ "title": "₹1 ka sikka, banane mein ₹1.11",
+ "style": "v2",
+ "data_note": "RBI reply to an RTI query (2018; Hyderabad mint figures): average cost to mint ₹1 coin ₹1.11, ₹2 coin ₹1.28, ₹5 coin ₹3.69, ₹10 coin ₹5.54. Coins are minted by the Government (SPMCIL mints); notes are printed for the RBI. Newer official per-coin costs are not public; metal prices have risen since.",
+ "moods": {
+  "b01": "hook",
+  "b02": "hook",
+  "b03": "build",
+  "b04": "drive",
+  "b05": "drive",
+  "b06": "drive",
+  "b07": "build",
+  "b08": "build",
+  "b09": "build",
+  "b10": "lift",
+  "b11": "lift",
+  "b12": "lift",
+  "outro": "outro"
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "scene": "b01",
+   "cap": "₹1 ka sikka. Banane mein lagte hain *₹1.11.*",
+   "tts": "एक रुपये का सिक्का. बनाने में लगते हैं एक रुपया ग्यारह पैसे."
+  },
+  {
+   "id": "L02",
+   "scene": "b02",
+   "cap": "Yaani har sikke pe sarkar *ghaate* mein.",
+   "tts": "यानी हर सिक्के पे सरकार घाटे में."
+  },
+  {
+   "id": "L03",
+   "scene": "b03",
+   "cap": "Yeh hisaab 2018 ki ek *RTI* ka hai. Tab se metal aur mehenga hua hai.",
+   "tts": "ये हिसाब दो हज़ार अठारह की एक आर टी आई का है. तब से मेटल और महंगा हुआ है."
+  },
+  {
+   "id": "L04",
+   "scene": "b04",
+   "cap": "Par ₹10 ka sikka? Banta hai sirf *₹5.54* mein.",
+   "tts": "पर दस रुपये का सिक्का? बनता है सिर्फ़ पाँच रुपये चौवन पैसे में."
+  },
+  {
+   "id": "L05",
+   "scene": "b05",
+   "cap": "₹5 ka sikka: *₹3.69.* ₹2 ka: *₹1.28.*",
+   "tts": "पाँच रुपये का सिक्का: तीन रुपये उनहत्तर पैसे. दो रुपये का: एक रुपया अट्ठाईस पैसे."
+  },
+  {
+   "id": "L06",
+   "scene": "b06",
+   "cap": "Toh ₹10 ke sikke pe sarkar ko lagbhag *₹4.46* ka faayda.",
+   "tts": "तो दस रुपये के सिक्के पे सरकार को लगभग चार रुपये छियालीस पैसे का फ़ायदा."
+  },
+  {
+   "id": "L07",
+   "scene": "b07",
+   "cap": "Is faayde ka naam hai: *seigniorage.* Paisa banane ka munafa.",
+   "tts": "इस फ़ायदे का नाम है: सिन्योरेज. पैसा बनाने का मुनाफ़ा."
+  },
+  {
+   "id": "L08",
+   "scene": "b08",
+   "cap": "Sikke *sarkar* banati hai, mint mein. Note *RBI* ke liye chhapte hain.",
+   "tts": "सिक्के सरकार बनाती है, मिंट में. नोट आरबीआई के लिए छपते हैं."
+  },
+  {
+   "id": "L09",
+   "scene": "b09",
+   "cap": "Aur ek note chhapne ka kharcha, uski keemat se *kahin kam* hota hai.",
+   "tts": "और एक नोट छापने का ख़र्चा, उसकी कीमत से कहीं कम होता है."
+  },
+  {
+   "id": "L10",
+   "scene": "b10",
+   "cap": "Toh ₹1 ka sikka banate hi kyun hain? Kyunki *khulla* zaroori hai.",
+   "tts": "तो एक रुपये का सिक्का बनाते ही क्यों हैं? क्योंकि खुल्ला ज़रूरी है."
+  },
+  {
+   "id": "L11",
+   "scene": "b11",
+   "cap": "Aur sikka *saalon* chalta hai. Note jaldi phat jaata hai.",
+   "tts": "और सिक्का सालों चलता है. नोट जल्दी फट जाता है."
+  },
+  {
+   "id": "L12",
+   "scene": "b12",
+   "cap": "Toh agli baar ₹1 ka sikka mile, yaad rakhna: woh *₹1 se zyada* ka hai.",
+   "tts": "तो अगली बार एक रुपये का सिक्का मिले, याद रखना: वो एक रुपये से ज़्यादा का है."
+  },
+  {
+   "id": "L13",
+   "scene": "outro",
+   "cap": "Jo dost khulle ke liye ladta hai, *use yeh bhejo.*",
+   "tts": "जो दोस्त खुल्ले के लिए लड़ता है, उसे ये वीडियो भेजो."
+  },
+  {
+   "id": "L14",
+   "scene": "outro",
+   "cap": "Paisa samjho. Yeh hai *Money Theory.*",
+   "tts": "पैसा समझो. ये है मनी थ्योरी."
+  }
+ ]
+}

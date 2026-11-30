@@ -1,0 +1,93 @@
+{
+ "topic": "RAILWAYS",
+ "title": "₹100 ka safar, ticket ₹57",
+ "style": "v2",
+ "data_note": "Railway Minister (Parliament reply, 2025): passenger subsidy ₹60,239 crore in 2024-25, average concession ~43% ('if the cost of service is ₹100, the ticket is ₹57'). 720+ crore passengers a year (2024-25). Freight earns the larger share of railway revenue and cross-subsidises passenger services.",
+ "moods": {
+  "b01": "hook",
+  "b02": "hook",
+  "b03": "hook",
+  "b04": "build",
+  "b05": "build",
+  "b06": "drive",
+  "b07": "drive",
+  "b08": "tension",
+  "b09": "tension",
+  "b10": "lift",
+  "outro": "outro"
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "scene": "b01",
+   "cap": "₹100 ka train ka safar. Aap ticket dete ho sirf *₹57.*",
+   "tts": "सौ रुपये का ट्रेन का सफ़र. आप टिकट देते हो सिर्फ़ सत्तावन रुपये."
+  },
+  {
+   "id": "L02",
+   "scene": "b02",
+   "cap": "Baaki *₹43?* Sarkar bharti hai.",
+   "tts": "बाकी तैंतालीस? सरकार भरती है."
+  },
+  {
+   "id": "L03",
+   "scene": "b03",
+   "cap": "2024-25 mein yeh subsidy thi: *₹60,239 crore.*",
+   "tts": "दो हज़ार चौबीस पच्चीस में ये सब्सिडी थी: साठ हज़ार दो सौ उनतालीस करोड़."
+  },
+  {
+   "id": "L04",
+   "scene": "b04",
+   "cap": "Yeh khud Railway Minister ne *Parliament* mein bataya.",
+   "tts": "ये ख़ुद रेलवे मिनिस्टर ने पार्लियामेंट में बताया."
+  },
+  {
+   "id": "L05",
+   "scene": "b05",
+   "cap": "Saal mein *720 crore* se zyada yatri. Har ek ko chhoot.",
+   "tts": "साल में सात सौ बीस करोड़ से ज़्यादा यात्री. हर एक को छूट."
+  },
+  {
+   "id": "L06",
+   "scene": "b06",
+   "cap": "Toh railway kamaati kahan se? *Maal gaadi* se.",
+   "tts": "तो रेलवे कमाती कहाँ से? मालगाड़ी से."
+  },
+  {
+   "id": "L07",
+   "scene": "b07",
+   "cap": "Koyla, cement, anaaj. Railway ki kamaai ka *bada hissa* yahin se.",
+   "tts": "कोयला, सीमेंट, अनाज. रेलवे की कमाई का बड़ा हिस्सा यहीं से."
+  },
+  {
+   "id": "L08",
+   "scene": "b08",
+   "cap": "Maal ke bhaade se, yatriyon ka ghaata bharta hai. Ise kehte hain *cross-subsidy.*",
+   "tts": "माल के भाड़े से, यात्रियों का घाटा भरता है. इसे कहते हैं क्रॉस सब्सिडी."
+  },
+  {
+   "id": "L09",
+   "scene": "b09",
+   "cap": "Isliye maal ka bhaada *mehenga.* Aur woh kharcha, cheezon ke daam mein judta hai.",
+   "tts": "इसलिए माल का भाड़ा महंगा. और वो ख़र्चा, चीज़ों के दाम में जुड़ता है."
+  },
+  {
+   "id": "L10",
+   "scene": "b10",
+   "cap": "Toh sawaal: sasta ticket *sach mein* sasta hai? Ya hum kahin aur chuka rahe hain?",
+   "tts": "तो सवाल: सस्ता टिकट सच में सस्ता है? या हम कहीं और चुका रहे हैं?"
+  },
+  {
+   "id": "L11",
+   "scene": "outro",
+   "cap": "Jo dost kehta hai train bahut mehengi hai, *use yeh bhejo.*",
+   "tts": "जो दोस्त कहता है ट्रेन बहुत महंगी है, उसे ये वीडियो भेजो."
+  },
+  {
+   "id": "L12",
+   "scene": "outro",
+   "cap": "Paisa samjho. Yeh hai *Money Theory.*",
+   "tts": "पैसा समझो. ये है मनी थ्योरी."
+  }
+ ]
+}

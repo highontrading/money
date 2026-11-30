@@ -198,6 +198,11 @@ def sfx():
     s["coin"] = sum(np.sin(2 * np.pi * f * tt) * np.exp(-tt * d) * a for f, d, a in [(2093, 5, 0.5), (3270, 7, 0.35), (4730, 9, 0.25), (6200, 12, 0.15)]) * np.minimum(1, tt / 0.002) * 0.35
     tt = t(0.25)
     s["pop"] = np.sin(2 * np.pi * (300 + 500 * np.exp(-tt * 30)) * tt) * np.exp(-tt * 25) * 0.35
+    tt = t(0.45)
+    s["hit"] = (np.sin(2 * np.pi * (55 + 90 * np.exp(-tt * 25)) * tt) * np.exp(-tt * 9) * 0.9
+                + lp(rng.normal(0, 1, len(tt)), 2500) * np.exp(-tt * 30) * 0.5)
+    tt = t(1.2)
+    s["riser"] = bp(rng.normal(0, 1, len(tt)), 800, 9000) * (tt / 1.2) ** 2.2 * 0.6
     return s
 
 

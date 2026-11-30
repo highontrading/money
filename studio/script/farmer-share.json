@@ -1,0 +1,107 @@
+{
+ "topic": "FOOD · FARMERS",
+ "title": "₹100 ka pyaaz, kisaan ko ₹36",
+ "style": "v2",
+ "data_note": "RBI Working Paper 08/2024 (Oct 2024), 'Vegetables Inflation in India: A Study of Tomato, Onion and Potato': farmers' share in the consumer rupee ~33% tomato, ~36% onion, ~37% potato; dairy ~70%. Provisional research views, not RBI's official position.",
+ "moods": {
+  "b01": "hook",
+  "b02": "hook",
+  "b03": "hook",
+  "b04": "build",
+  "b05": "build",
+  "b06": "drive",
+  "b07": "drive",
+  "b08": "tension",
+  "b09": "build",
+  "b10": "drive",
+  "b11": "lift",
+  "b12": "lift",
+  "outro": "outro"
+ },
+ "lines": [
+  {
+   "id": "L01",
+   "scene": "b01",
+   "cap": "Aapne ₹100 ka *pyaaz* kharida.",
+   "tts": "आपने सौ रुपये का प्याज़ ख़रीदा."
+  },
+  {
+   "id": "L02",
+   "scene": "b02",
+   "cap": "Usme kisaan ko mile? Sirf *₹36.*",
+   "tts": "उसमें किसान को मिले? सिर्फ़ छत्तीस रुपये."
+  },
+  {
+   "id": "L03",
+   "scene": "b03",
+   "cap": "Tamatar pe *₹33.* Aalu pe *₹37.*",
+   "tts": "टमाटर पे तैंतीस. आलू पे सैंतीस."
+  },
+  {
+   "id": "L04",
+   "scene": "b04",
+   "cap": "Yeh RBI ki ek *research study* ka hisaab hai, 2024 ka.",
+   "tts": "ये आरबीआई की एक रिसर्च स्टडी का हिसाब है, दो हज़ार चौबीस का."
+  },
+  {
+   "id": "L05",
+   "scene": "b05",
+   "cap": "Toh baaki *₹64* kahan gaye? Chalo pyaaz ke saath chalte hain.",
+   "tts": "तो बाकी चौंसठ रुपये कहाँ गए? चलो प्याज़ के साथ चलते हैं."
+  },
+  {
+   "id": "L06",
+   "scene": "b06",
+   "cap": "Khet se *mandi.* Transport, mandi fee, commission.",
+   "tts": "खेत से मंडी. ट्रांसपोर्ट, मंडी फ़ी, कमीशन."
+  },
+  {
+   "id": "L07",
+   "scene": "b07",
+   "cap": "Mandi se *wholesaler.* Phir retailer. Har haath, apna hissa.",
+   "tts": "मंडी से होलसेलर. फिर रिटेलर. हर हाथ, अपना हिस्सा."
+  },
+  {
+   "id": "L08",
+   "scene": "b08",
+   "cap": "Aur raste mein kuch maal *sad* bhi jaata hai. Woh nuksaan bhi daam mein judta hai.",
+   "tts": "और रास्ते में कुछ माल सड़ भी जाता है. वो नुकसान भी दाम में जुड़ता है."
+  },
+  {
+   "id": "L09",
+   "scene": "b09",
+   "cap": "Ab doodh dekho. Wahan kisaan ko lagbhag *₹70* milte hain.",
+   "tts": "अब दूध देखो. वहाँ किसान को लगभग सत्तर रुपये मिलते हैं."
+  },
+  {
+   "id": "L10",
+   "scene": "b10",
+   "cap": "Fark? Doodh ki *chain* majboot hai. Collection, cold storage, co-operatives.",
+   "tts": "फ़र्क? दूध की चेन मज़बूत है. कलेक्शन, कोल्ड स्टोरेज, कोऑपरेटिव्स."
+  },
+  {
+   "id": "L11",
+   "scene": "b11",
+   "cap": "Isliye study kehti hai: *storage* aur processing badhao. Kisaan ka hissa badhega.",
+   "tts": "इसलिए स्टडी कहती है: स्टोरेज और प्रोसेसिंग बढ़ाओ. किसान का हिस्सा बढ़ेगा."
+  },
+  {
+   "id": "L12",
+   "scene": "b12",
+   "cap": "Toh agli baar pyaaz mehenga lage, socho: *paisa* jaa kahan raha hai?",
+   "tts": "तो अगली बार प्याज़ महंगा लगे, सोचो: पैसा जा कहाँ रहा है?"
+  },
+  {
+   "id": "L13",
+   "scene": "outro",
+   "cap": "Jo dost sabzi wale se bhaav karta hai, *use yeh bhejo.*",
+   "tts": "जो दोस्त सब्ज़ी वाले से भाव करता है, उसे ये वीडियो भेजो."
+  },
+  {
+   "id": "L14",
+   "scene": "outro",
+   "cap": "Paisa samjho. Yeh hai *Money Theory.*",
+   "tts": "पैसा समझो. ये है मनी थ्योरी."
+  }
+ ]
+}
