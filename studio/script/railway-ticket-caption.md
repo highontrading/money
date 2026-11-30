@@ -13,3 +13,5 @@ Jo dost kehta hai train bahut mehengi hai, use bhejo 📲
 Educational only · not financial advice. Source: Railway Minister's replies in Parliament (2025): ₹60,239 crore subsidy in 2024-25, ~43% average concession.
 
 #moneytheory #indianrailways #train #subsidy #economy #india #paisa
+
+Photos & footage: desk wood textures (Openverse, CC BY 2.0: Tech109, pixelbuffer, jerrysEYES). Via Openverse / Wikimedia Commons. Narration voice: ElevenLabs (eleven_v4).

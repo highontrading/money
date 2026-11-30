@@ -1,6 +1,6 @@
 # Money Theory topic reels
 
-Twenty-four Hinglish explainer reels in the paper-collage design system, 1080×1920 at 30 fps, about 4.5 Mbps, −14 LUFS. ElevenLabs narration (Hindi voice "Amrut Deshmukh"; `eleven_v4` from the third batch on). The source, scripts and captions are in `studio/` (see `studio/README.md`).
+Twenty-nine Hinglish explainer reels in the paper-collage design system, 1080×1920 at 30 fps, about 4.5 Mbps, −14 LUFS. ElevenLabs narration (Hindi voice "Amrut Deshmukh"; `eleven_v4` from the third batch on). The source, scripts and captions are in `studio/` (see `studio/README.md`).
 
 | Reel | Length | Video | Cover | Caption |
 |---|---|---|---|---|
@@ -28,5 +28,15 @@ Twenty-four Hinglish explainer reels in the paper-collage design system, 1080×1
 | ₹999 kyun, ₹1,000 kyun nahi? | 1:20 | `price-999.mp4` | `price-999-cover.jpg` | `studio/script/price-999-caption.md` |
 | 1991: India ne apna sona girvi kyun rakha? | 1:28 | `gold-1991.mp4` | `gold-1991-cover.jpg` | `studio/script/gold-1991-caption.md` |
 | 1992: ek kaagaz se hazaaron crore ka scam | 1:24 | `harshad-1992.mp4` | `harshad-1992-cover.jpg` | `studio/script/harshad-1992-caption.md` |
+
+**Style v2 ("Desk Files", see `studio/STYLE_V2.md`):**
+
+| Reel | Length | Video | Cover | Caption |
+|---|---|---|---|---|
+| ₹100 ka safar, ticket ₹57 | 0:55 | `railway-ticket.mp4` | `railway-ticket-cover.jpg` | `studio/script/railway-ticket-caption.md` |
+| ₹100 ka pyaaz, kisaan ko ₹36 | 1:01 | `farmer-share.mp4` | `farmer-share-cover.jpg` | `studio/script/farmer-share-caption.md` |
+| Trophy na jeete, phir bhi croron ki kamaai (IPL) | 1:09 | `ipl-money.mp4` | `ipl-money-cover.jpg` | `studio/script/ipl-money-caption.md` |
+| Gharon mein central banks se zyada sona | 1:03 | `household-gold.mp4` | `household-gold-cover.jpg` | `studio/script/household-gold-caption.md` |
+| ₹1 ka sikka, banane mein ₹1.11 | 1:06 | `coin-cost.mp4` | `coin-cost-cover.jpg` | `studio/script/coin-cost-caption.md` |
 
 All numbers are illustrative unless a source is named; each script's `data_note` lists the assumptions.

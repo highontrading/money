@@ -13,3 +13,5 @@ Jo dost khulle ke liye ladta hai, use bhejo 📲
 Educational only · not financial advice. Source: RBI's reply to an RTI query (2018), average minting costs (Hyderabad mint); newer official per-coin costs are not public.
 
 #moneytheory #coins #rbi #mint #seigniorage #money #india #paisa
+
+Photos & footage: "Coin press - Historic Houses Trust The Mint, Sydney" by avlxyz (by-sa 2.0); "Indian 2000 Rupee Note" by Dr. Partha Sarathi Sahana (by 2.0); "I'm Rich!" by mynameisharsha (by-sa 2.0); "India new 500 INR, MG series, 2016, obverse.jpg" by Reserve Bank of India (GODL-India); desk wood textures (Openverse, CC BY 2.0: Tech109, pixelbuffer, jerrysEYES). Via Openverse / Wikimedia Commons. Narration voice: ElevenLabs (eleven_v4).
