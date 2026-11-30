@@ -25,6 +25,7 @@ import {diwaliBonus} from './episodes/diwaliBonus';
 import {festiveLoans} from './episodes/festiveLoans';
 import {diwaliGames} from './episodes/diwaliGames';
 import {binanceHack} from './episodes/binanceHack';
+import {DeskStyleTest} from './desk/styleTest';
 import {FPS, H, W} from './theme';
 import {LongEpisode} from './longform/LongEpisode';
 import {LH, LW} from './longform/frame';
@@ -71,6 +72,8 @@ const Root: React.FC = () => (
         <Still id={def.id + '-cover'} component={Cover} defaultProps={cover} width={W} height={H} />
       </React.Fragment>
     ))}
+    {/* Desk style (v2) sample */}
+    <Composition id="desk-style-test" component={DeskStyleTest} durationInFrames={360} fps={FPS} width={W} height={H} />
     {/* YouTube long-form, 16:9 */}
     <Composition id={ipoJourney.id} component={IpoJourney} durationInFrames={ipoJourney.timeline.duration} fps={FPS} width={LW} height={LH} />
     <Still id="ipo-journey-thumb-a" component={ThumbA} width={1280} height={720} />

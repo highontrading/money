@@ -17,6 +17,10 @@ const faces: [string, string, string, string?][] = [
   ['Caveat', 'caveat-latin-ext-700-normal.woff2', '700', 'U+0100-024F, U+20A0-20C0'],
   ['Special Elite', 'special-elite-latin-400-normal.woff2', '400'],
   ['Permanent Marker', 'permanent-marker-latin-400-normal.woff2', '400'],
+  ['Montserrat', 'montserrat-latin-800-normal.woff2', '800'],
+  ['Montserrat', 'montserrat-latin-ext-800-normal.woff2', '800', 'U+0100-024F, U+20A0-20C0'],
+  ['Montserrat', 'montserrat-latin-900-normal.woff2', '900'],
+  ['Montserrat', 'montserrat-latin-ext-900-normal.woff2', '900', 'U+0100-024F, U+20A0-20C0'],
 ];
 
 let loaded = false;

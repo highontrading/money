@@ -10,8 +10,35 @@ writes out_dir/<id>.mp3 and out_dir/<id>.align.json
 import base64, json, os, sys, time, urllib.request
 
 VOICE = os.environ.get("ELEVENLABS_VOICE_ID", "LHJy3mhZWsvhUjy0zUM1")
-# eleven_v4 is the channel standard for every video (Reels, Shorts, long-form).
-MODEL = os.environ.get("ELEVENLABS_MODEL", "eleven_v4")
+
+
+def latest_model(fallback="eleven_v4"):
+    """The newest full-quality ElevenLabs TTS model that speaks Hindi.
+
+    Channel rule: always narrate with the latest model. Speed/chat variants
+    (turbo, flash, conversational) and speech-to-speech models are skipped.
+    """
+    import re
+    try:
+        req = urllib.request.Request("https://api.elevenlabs.io/v1/models", headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"]})
+        best = None
+        for m in json.load(urllib.request.urlopen(req, timeout=30)):
+            mid = m["model_id"]
+            if not m.get("can_do_text_to_speech") or re.search(r"turbo|flash|conversational|sts|english", mid):
+                continue
+            if not any(l.get("language_id") == "hi" for l in m.get("languages", [])):
+                continue
+            v = re.search(r"v(\d+)(?:_(\d+))?", mid)
+            key = (int(v.group(1)), int(v.group(2) or 0)) if v else (0, 0)
+            if best is None or key > best[0]:
+                best = (key, mid)
+        return best[1] if best else fallback
+    except Exception as e:  # offline or API change: keep the last known latest
+        print("model lookup failed:", e, file=sys.stderr)
+        return fallback
+
+
+MODEL = os.environ.get("ELEVENLABS_MODEL") or latest_model()
 SETTINGS = {"stability": 0.45, "similarity_boost": 0.8, "style": 0.25, "use_speaker_boost": True, "speed": 1.06}
 # Long-form reads slower and steadier than Reels: ELEVENLABS_STABILITY / ELEVENLABS_SPEED override the defaults.
 for key in ("stability", "speed"):
@@ -47,6 +74,7 @@ def main():
     only = set(sys.argv[sys.argv.index("--only") + 1].split(",")) if "--only" in sys.argv else None
     os.makedirs(out, exist_ok=True)
     lines = script["lines"]
+    print("model", MODEL, flush=True)
     for i, ln in enumerate(lines):
         if only and ln["id"] not in only: continue
         mp3 = os.path.join(out, ln["id"] + ".mp3")
