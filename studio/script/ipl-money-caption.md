@@ -12,7 +12,7 @@ Jo dost IPL ke liye raat bhar jaagta hai, use bhejo 📲
 
 Educational only · not financial advice. Media-rights figure from the 2022 auction (2023-27 cycle); team-level figures are reported estimates.
 
-#moneytheory #ipl #cricket #businessofsport #mediarights #bcci #paisa
+#moneytheory #ipl #cricket #businessofsport #paisa
 
 
 Photos & footage: "IPL Match -- Dr. D Y Patil Stadium" by Ashok666 (by-sa 2.0); "Indian Cricket Fan" by Matt Dawson Photography (by 2.0); desk wood textures (Openverse, CC BY 2.0: Tech109, pixelbuffer, jerrysEYES). Via Openverse / Wikimedia Commons. Narration voice: ElevenLabs (eleven_v4).
