@@ -36,6 +36,7 @@ import {goldCools} from './episodes/goldCools';
 import {FlowDef, FlowEpisode} from './flow/FlowEpisode';
 import {FlowCover, FlowCoverProps} from './flow/cover';
 import {repo6} from './episodes/repo6';
+import {goldLoanMarginCall} from './episodes/goldLoanMarginCall';
 import {FPS, H, W} from './theme';
 import {LongEpisode} from './longform/LongEpisode';
 import {LH, LW} from './longform/frame';
@@ -84,6 +85,7 @@ const DESK_COMPONENTS = Object.fromEntries(DESK.map(({def}) => [def.id, () => <D
 
 // Flow-style (v3) Reels: the current house style.
 export const FLOW: {def: FlowDef; cover: FlowCoverProps}[] = [
+  {def: goldLoanMarginCall, cover: {kicker: 'Gold gira', title: 'MARGIN CALL', hl: '16.8%', photo: 'goldbangles.jpg'}},
   {def: repo6, cover: {kicker: 'Do mahine mein', title: 'REPO', hl: '6%', photo: 'rbi.jpg', pos: '45% 50%'}},
 ];
 const FLOW_COMPONENTS = Object.fromEntries(FLOW.map(({def}) => [def.id, () => <FlowEpisode def={def} />]));

@@ -1,0 +1,23 @@
+{
+ "title": "Gold loan margin call: aapke haq",
+ "data_note": "Gold fell 16.8% between 1 Apr and 17 Dec 2026; RBI told banks/NBFCs to step up gold-loan collections, engage borrowers and avoid rushing into auctions; gold-loan book ~Rs 23.3 lakh crore (CRIF High Mark, Sep 2026, +60.6% YoY) (Business Today, 21 Dec 2026). Finance Ministry written reply, Lok Sabha Starred Q2, Monday 21 Dec 2026: RBI Lending Against Gold and Silver Collateral Directions 2025 (6 Jun 2025) LTV caps for consumption loans 85% up to Rs 2.5 lakh, 80% up to Rs 5 lakh, 75% above, maintained throughout the tenor; RBI advised NBFCs to give borrowers time to post additional security, auction only as last option; auction safeguards: notice to borrower, reserve price at least 90% of current value, ad in at least two newspapers (one regional), surplus refunded within 7 working days; complaints via RBI Integrated Ombudsman Scheme 2021; no proposal to amend LTV rules (Upstox News, 21 Dec 2026; Hans India). Example (illustrative, interest ignored): Rs 2,00,000 loan at 85% LTV -> gold value Rs 2,35,294; after 16.8% fall -> Rs 1,95,765; 85% of that = Rs 1,66,400; shortfall ~Rs 33,600.",
+ "lines": [
+  {"id": "L01", "scene": "a", "cap": "Gold loan liya hai? Phone pe *margin call* aa sakta hai.", "tts": "गोल्ड लोन लिया है? फ़ोन पे, मार्जिन कॉल आ सकता है."},
+  {"id": "L02", "scene": "a", "cap": "1 April se 17 December tak gold *16.8%* gira.", "tts": "एक अप्रैल से सत्रह दिसंबर तक, गोल्ड, सोलह पॉइंट आठ परसेंट गिरा."},
+  {"id": "L03", "scene": "a", "cap": "Aur gold loan bazaar ab lagbhag *₹23 lakh crore.*", "tts": "और गोल्ड लोन बाज़ार, अब लगभग तेईस लाख करोड़."},
+  {"id": "L04", "scene": "b", "cap": "Rule: chhote loan pe, gold ki value ka max *85%* hi loan.", "tts": "रूल. छोटे लोन पे, गोल्ड की वैल्यू का, मैक्सिमम पचासी परसेंट ही लोन."},
+  {"id": "L05", "scene": "b", "cap": "Aur yeh seema *poore loan* tak bani rehni chahiye.", "tts": "और यह सीमा, पूरे लोन तक, बनी रहनी चाहिए."},
+  {"id": "L06", "scene": "c", "cap": "Example: *₹2 lakh* loan, gold ki value tab *₹2.35 lakh.*", "tts": "एग्ज़ाम्पल. दो लाख का लोन, गोल्ड की वैल्यू तब, दो पॉइंट तीन पाँच लाख."},
+  {"id": "L07", "scene": "c", "cap": "Gold gira, value ab sirf *₹1.96 lakh.*", "tts": "गोल्ड गिरा, वैल्यू अब सिर्फ़, एक पॉइंट नौ छह लाख."},
+  {"id": "L08", "scene": "c", "cap": "Ab max loan *₹1.66 lakh.* Gap lagbhag *₹33,600.*", "tts": "अब मैक्सिमम लोन, एक पॉइंट छह छह लाख. गैप, लगभग तैंतीस हज़ार छह सौ."},
+  {"id": "L09", "scene": "c", "cap": "Yahi hai margin call: *paisa do,* ya aur gold rakho.", "tts": "यही है मार्जिन कॉल. पैसा दो, या और गोल्ड रखो."},
+  {"id": "L10", "scene": "d", "cap": "Par aaj Lok Sabha mein sarkar ne bataya: RBI ne kaha *waqt do.*", "tts": "पर आज लोक सभा में, सरकार ने बताया. आर बी आई ने कहा, वक़्त दो."},
+  {"id": "L11", "scene": "d", "cap": "Auction sirf *aakhri* raasta.", "tts": "ऑक्शन, सिर्फ़ आख़िरी रास्ता."},
+  {"id": "L12", "scene": "e", "cap": "Auction se pehle *notice,* aur *do akhbaaron* mein ad.", "tts": "ऑक्शन से पहले नोटिस, और दो अख़बारों में ऐड."},
+  {"id": "L13", "scene": "e", "cap": "Reserve price, gold ki value ka kam se kam *90%.*", "tts": "रिज़र्व प्राइस, गोल्ड की वैल्यू का, कम से कम नब्बे परसेंट."},
+  {"id": "L14", "scene": "e", "cap": "Bacha paisa *7 working days* mein wapas.", "tts": "बचा पैसा, सात वर्किंग डेज़ में वापस."},
+  {"id": "L15", "scene": "e", "cap": "Call aaye toh ghabrao mat. Lender se *baat* karo, warna *RBI Ombudsman.*", "tts": "कॉल आए तो घबराओ मत. लेंडर से बात करो, वरना आर बी आई ओम्बड्समैन."},
+  {"id": "L16", "scene": "f", "cap": "Jisne gold girvi rakha hai, usse yeh *bhejo.*", "tts": "जिसने गोल्ड गिरवी रखा है, उसे यह भेजो."},
+  {"id": "L17", "scene": "f", "cap": "Paisa samjho. Yeh hai *Money Theory.*", "tts": "पैसा समझो. यह है मनी थ्योरी."}
+ ]
+}

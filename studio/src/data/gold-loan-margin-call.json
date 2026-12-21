@@ -1,0 +1,1101 @@
+{
+ "fps": 30,
+ "duration": 2402,
+ "lines": [
+  {
+   "id": "L01",
+   "scene": "a",
+   "start": 14,
+   "end": 119,
+   "words": [
+    {
+     "text": "Gold",
+     "hi": false,
+     "start": 14,
+     "end": 25
+    },
+    {
+     "text": "loan",
+     "hi": false,
+     "start": 25,
+     "end": 37
+    },
+    {
+     "text": "liya",
+     "hi": false,
+     "start": 37,
+     "end": 49
+    },
+    {
+     "text": "hai?",
+     "hi": false,
+     "start": 49,
+     "end": 58
+    },
+    {
+     "text": "Phone",
+     "hi": false,
+     "start": 58,
+     "end": 69
+    },
+    {
+     "text": "pe",
+     "hi": false,
+     "start": 69,
+     "end": 75
+    },
+    {
+     "text": "margin",
+     "hi": true,
+     "start": 75,
+     "end": 87
+    },
+    {
+     "text": "call",
+     "hi": true,
+     "start": 87,
+     "end": 96
+    },
+    {
+     "text": "aa",
+     "hi": false,
+     "start": 96,
+     "end": 101
+    },
+    {
+     "text": "sakta",
+     "hi": false,
+     "start": 101,
+     "end": 112
+    },
+    {
+     "text": "hai.",
+     "hi": false,
+     "start": 112,
+     "end": 119
+    }
+   ]
+  },
+  {
+   "id": "L02",
+   "scene": "a",
+   "start": 124,
+   "end": 278,
+   "words": [
+    {
+     "text": "1",
+     "hi": false,
+     "start": 124,
+     "end": 140
+    },
+    {
+     "text": "April",
+     "hi": false,
+     "start": 140,
+     "end": 155
+    },
+    {
+     "text": "se",
+     "hi": false,
+     "start": 155,
+     "end": 163
+    },
+    {
+     "text": "17",
+     "hi": false,
+     "start": 163,
+     "end": 187
+    },
+    {
+     "text": "December",
+     "hi": false,
+     "start": 187,
+     "end": 209
+    },
+    {
+     "text": "tak",
+     "hi": false,
+     "start": 209,
+     "end": 220
+    },
+    {
+     "text": "gold",
+     "hi": false,
+     "start": 220,
+     "end": 233
+    },
+    {
+     "text": "16.8%",
+     "hi": true,
+     "start": 233,
+     "end": 265
+    },
+    {
+     "text": "gira.",
+     "hi": false,
+     "start": 265,
+     "end": 278
+    }
+   ]
+  },
+  {
+   "id": "L03",
+   "scene": "a",
+   "start": 283,
+   "end": 391,
+   "words": [
+    {
+     "text": "Aur",
+     "hi": false,
+     "start": 283,
+     "end": 291
+    },
+    {
+     "text": "gold",
+     "hi": false,
+     "start": 291,
+     "end": 302
+    },
+    {
+     "text": "loan",
+     "hi": false,
+     "start": 302,
+     "end": 312
+    },
+    {
+     "text": "bazaar",
+     "hi": false,
+     "start": 312,
+     "end": 326
+    },
+    {
+     "text": "ab",
+     "hi": false,
+     "start": 326,
+     "end": 333
+    },
+    {
+     "text": "lagbhag",
+     "hi": false,
+     "start": 333,
+     "end": 349
+    },
+    {
+     "text": "₹23",
+     "hi": true,
+     "start": 349,
+     "end": 368
+    },
+    {
+     "text": "lakh",
+     "hi": true,
+     "start": 368,
+     "end": 378
+    },
+    {
+     "text": "crore.",
+     "hi": true,
+     "start": 378,
+     "end": 391
+    }
+   ]
+  },
+  {
+   "id": "L04",
+   "scene": "b",
+   "start": 409,
+   "end": 579,
+   "words": [
+    {
+     "text": "Rule:",
+     "hi": false,
+     "start": 409,
+     "end": 441
+    },
+    {
+     "text": "chhote",
+     "hi": false,
+     "start": 441,
+     "end": 459
+    },
+    {
+     "text": "loan",
+     "hi": false,
+     "start": 459,
+     "end": 472
+    },
+    {
+     "text": "pe,",
+     "hi": false,
+     "start": 472,
+     "end": 480
+    },
+    {
+     "text": "gold",
+     "hi": false,
+     "start": 480,
+     "end": 493
+    },
+    {
+     "text": "ki",
+     "hi": false,
+     "start": 493,
+     "end": 501
+    },
+    {
+     "text": "value",
+     "hi": false,
+     "start": 501,
+     "end": 516
+    },
+    {
+     "text": "ka",
+     "hi": false,
+     "start": 516,
+     "end": 524
+    },
+    {
+     "text": "max",
+     "hi": false,
+     "start": 524,
+     "end": 535
+    },
+    {
+     "text": "85%",
+     "hi": true,
+     "start": 535,
+     "end": 558
+    },
+    {
+     "text": "hi",
+     "hi": false,
+     "start": 558,
+     "end": 566
+    },
+    {
+     "text": "loan.",
+     "hi": false,
+     "start": 566,
+     "end": 579
+    }
+   ]
+  },
+  {
+   "id": "L05",
+   "scene": "b",
+   "start": 584,
+   "end": 685,
+   "words": [
+    {
+     "text": "Aur",
+     "hi": false,
+     "start": 584,
+     "end": 593
+    },
+    {
+     "text": "yeh",
+     "hi": false,
+     "start": 593,
+     "end": 601
+    },
+    {
+     "text": "seema",
+     "hi": false,
+     "start": 601,
+     "end": 614
+    },
+    {
+     "text": "poore",
+     "hi": true,
+     "start": 614,
+     "end": 627
+    },
+    {
+     "text": "loan",
+     "hi": true,
+     "start": 627,
+     "end": 637
+    },
+    {
+     "text": "tak",
+     "hi": false,
+     "start": 637,
+     "end": 646
+    },
+    {
+     "text": "bani",
+     "hi": false,
+     "start": 646,
+     "end": 656
+    },
+    {
+     "text": "rehni",
+     "hi": false,
+     "start": 656,
+     "end": 669
+    },
+    {
+     "text": "chahiye.",
+     "hi": false,
+     "start": 669,
+     "end": 685
+    }
+   ]
+  },
+  {
+   "id": "L06",
+   "scene": "c",
+   "start": 703,
+   "end": 877,
+   "words": [
+    {
+     "text": "Example:",
+     "hi": false,
+     "start": 703,
+     "end": 741
+    },
+    {
+     "text": "₹2",
+     "hi": true,
+     "start": 741,
+     "end": 758
+    },
+    {
+     "text": "lakh",
+     "hi": true,
+     "start": 758,
+     "end": 772
+    },
+    {
+     "text": "loan,",
+     "hi": false,
+     "start": 772,
+     "end": 786
+    },
+    {
+     "text": "gold",
+     "hi": false,
+     "start": 786,
+     "end": 799
+    },
+    {
+     "text": "ki",
+     "hi": false,
+     "start": 799,
+     "end": 807
+    },
+    {
+     "text": "value",
+     "hi": false,
+     "start": 807,
+     "end": 822
+    },
+    {
+     "text": "tab",
+     "hi": false,
+     "start": 822,
+     "end": 833
+    },
+    {
+     "text": "₹2.35",
+     "hi": true,
+     "start": 833,
+     "end": 864
+    },
+    {
+     "text": "lakh.",
+     "hi": true,
+     "start": 864,
+     "end": 877
+    }
+   ]
+  },
+  {
+   "id": "L07",
+   "scene": "c",
+   "start": 882,
+   "end": 1009,
+   "words": [
+    {
+     "text": "Gold",
+     "hi": false,
+     "start": 882,
+     "end": 902
+    },
+    {
+     "text": "gira,",
+     "hi": false,
+     "start": 902,
+     "end": 922
+    },
+    {
+     "text": "value",
+     "hi": false,
+     "start": 922,
+     "end": 938
+    },
+    {
+     "text": "ab",
+     "hi": false,
+     "start": 938,
+     "end": 947
+    },
+    {
+     "text": "sirf",
+     "hi": false,
+     "start": 947,
+     "end": 961
+    },
+    {
+     "text": "₹1.96",
+     "hi": true,
+     "start": 961,
+     "end": 995
+    },
+    {
+     "text": "lakh.",
+     "hi": true,
+     "start": 995,
+     "end": 1009
+    }
+   ]
+  },
+  {
+   "id": "L08",
+   "scene": "c",
+   "start": 1014,
+   "end": 1218,
+   "words": [
+    {
+     "text": "Ab",
+     "hi": false,
+     "start": 1014,
+     "end": 1025
+    },
+    {
+     "text": "max",
+     "hi": false,
+     "start": 1025,
+     "end": 1040
+    },
+    {
+     "text": "loan",
+     "hi": false,
+     "start": 1040,
+     "end": 1058
+    },
+    {
+     "text": "₹1.66",
+     "hi": true,
+     "start": 1058,
+     "end": 1101
+    },
+    {
+     "text": "lakh.",
+     "hi": true,
+     "start": 1101,
+     "end": 1119
+    },
+    {
+     "text": "Gap",
+     "hi": false,
+     "start": 1119,
+     "end": 1132
+    },
+    {
+     "text": "lagbhag",
+     "hi": false,
+     "start": 1132,
+     "end": 1157
+    },
+    {
+     "text": "₹33,600.",
+     "hi": true,
+     "start": 1157,
+     "end": 1218
+    }
+   ]
+  },
+  {
+   "id": "L09",
+   "scene": "c",
+   "start": 1223,
+   "end": 1345,
+   "words": [
+    {
+     "text": "Yahi",
+     "hi": false,
+     "start": 1223,
+     "end": 1236
+    },
+    {
+     "text": "hai",
+     "hi": false,
+     "start": 1236,
+     "end": 1247
+    },
+    {
+     "text": "margin",
+     "hi": false,
+     "start": 1247,
+     "end": 1266
+    },
+    {
+     "text": "call:",
+     "hi": false,
+     "start": 1266,
+     "end": 1280
+    },
+    {
+     "text": "paisa",
+     "hi": true,
+     "start": 1280,
+     "end": 1298
+    },
+    {
+     "text": "do,",
+     "hi": true,
+     "start": 1298,
+     "end": 1308
+    },
+    {
+     "text": "ya",
+     "hi": false,
+     "start": 1308,
+     "end": 1315
+    },
+    {
+     "text": "aur",
+     "hi": false,
+     "start": 1315,
+     "end": 1323
+    },
+    {
+     "text": "gold",
+     "hi": false,
+     "start": 1323,
+     "end": 1333
+    },
+    {
+     "text": "rakho.",
+     "hi": false,
+     "start": 1333,
+     "end": 1345
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "scene": "d",
+   "start": 1363,
+   "end": 1519,
+   "words": [
+    {
+     "text": "Par",
+     "hi": false,
+     "start": 1363,
+     "end": 1374
+    },
+    {
+     "text": "aaj",
+     "hi": false,
+     "start": 1374,
+     "end": 1384
+    },
+    {
+     "text": "Lok",
+     "hi": false,
+     "start": 1384,
+     "end": 1395
+    },
+    {
+     "text": "Sabha",
+     "hi": false,
+     "start": 1395,
+     "end": 1410
+    },
+    {
+     "text": "mein",
+     "hi": false,
+     "start": 1410,
+     "end": 1422
+    },
+    {
+     "text": "sarkar",
+     "hi": false,
+     "start": 1422,
+     "end": 1440
+    },
+    {
+     "text": "ne",
+     "hi": false,
+     "start": 1440,
+     "end": 1448
+    },
+    {
+     "text": "bataya:",
+     "hi": false,
+     "start": 1448,
+     "end": 1465
+    },
+    {
+     "text": "RBI",
+     "hi": false,
+     "start": 1465,
+     "end": 1476
+    },
+    {
+     "text": "ne",
+     "hi": false,
+     "start": 1476,
+     "end": 1484
+    },
+    {
+     "text": "kaha",
+     "hi": false,
+     "start": 1484,
+     "end": 1497
+    },
+    {
+     "text": "waqt",
+     "hi": true,
+     "start": 1497,
+     "end": 1510
+    },
+    {
+     "text": "do.",
+     "hi": true,
+     "start": 1510,
+     "end": 1519
+    }
+   ]
+  },
+  {
+   "id": "L11",
+   "scene": "d",
+   "start": 1523,
+   "end": 1593,
+   "words": [
+    {
+     "text": "Auction",
+     "hi": false,
+     "start": 1523,
+     "end": 1544
+    },
+    {
+     "text": "sirf",
+     "hi": false,
+     "start": 1544,
+     "end": 1557
+    },
+    {
+     "text": "aakhri",
+     "hi": true,
+     "start": 1557,
+     "end": 1575
+    },
+    {
+     "text": "raasta.",
+     "hi": false,
+     "start": 1575,
+     "end": 1593
+    }
+   ]
+  },
+  {
+   "id": "L12",
+   "scene": "e",
+   "start": 1611,
+   "end": 1717,
+   "words": [
+    {
+     "text": "Auction",
+     "hi": false,
+     "start": 1611,
+     "end": 1630
+    },
+    {
+     "text": "se",
+     "hi": false,
+     "start": 1630,
+     "end": 1637
+    },
+    {
+     "text": "pehle",
+     "hi": false,
+     "start": 1637,
+     "end": 1652
+    },
+    {
+     "text": "notice,",
+     "hi": true,
+     "start": 1652,
+     "end": 1669
+    },
+    {
+     "text": "aur",
+     "hi": false,
+     "start": 1669,
+     "end": 1676
+    },
+    {
+     "text": "do",
+     "hi": true,
+     "start": 1676,
+     "end": 1683
+    },
+    {
+     "text": "akhbaaron",
+     "hi": true,
+     "start": 1683,
+     "end": 1701
+    },
+    {
+     "text": "mein",
+     "hi": false,
+     "start": 1701,
+     "end": 1711
+    },
+    {
+     "text": "ad.",
+     "hi": false,
+     "start": 1711,
+     "end": 1717
+    }
+   ]
+  },
+  {
+   "id": "L13",
+   "scene": "e",
+   "start": 1722,
+   "end": 1852,
+   "words": [
+    {
+     "text": "Reserve",
+     "hi": false,
+     "start": 1722,
+     "end": 1744
+    },
+    {
+     "text": "price,",
+     "hi": false,
+     "start": 1744,
+     "end": 1761
+    },
+    {
+     "text": "gold",
+     "hi": false,
+     "start": 1761,
+     "end": 1773
+    },
+    {
+     "text": "ki",
+     "hi": false,
+     "start": 1773,
+     "end": 1781
+    },
+    {
+     "text": "value",
+     "hi": false,
+     "start": 1781,
+     "end": 1795
+    },
+    {
+     "text": "ka",
+     "hi": false,
+     "start": 1795,
+     "end": 1803
+    },
+    {
+     "text": "kam",
+     "hi": false,
+     "start": 1803,
+     "end": 1813
+    },
+    {
+     "text": "se",
+     "hi": false,
+     "start": 1813,
+     "end": 1821
+    },
+    {
+     "text": "kam",
+     "hi": false,
+     "start": 1821,
+     "end": 1830
+    },
+    {
+     "text": "90%.",
+     "hi": true,
+     "start": 1830,
+     "end": 1852
+    }
+   ]
+  },
+  {
+   "id": "L14",
+   "scene": "e",
+   "start": 1857,
+   "end": 1940,
+   "words": [
+    {
+     "text": "Bacha",
+     "hi": false,
+     "start": 1857,
+     "end": 1869
+    },
+    {
+     "text": "paisa",
+     "hi": false,
+     "start": 1869,
+     "end": 1881
+    },
+    {
+     "text": "7",
+     "hi": true,
+     "start": 1881,
+     "end": 1893
+    },
+    {
+     "text": "working",
+     "hi": true,
+     "start": 1893,
+     "end": 1908
+    },
+    {
+     "text": "days",
+     "hi": true,
+     "start": 1908,
+     "end": 1918
+    },
+    {
+     "text": "mein",
+     "hi": false,
+     "start": 1918,
+     "end": 1928
+    },
+    {
+     "text": "wapas.",
+     "hi": false,
+     "start": 1928,
+     "end": 1940
+    }
+   ]
+  },
+  {
+   "id": "L15",
+   "scene": "e",
+   "start": 1944,
+   "end": 2117,
+   "words": [
+    {
+     "text": "Call",
+     "hi": false,
+     "start": 1944,
+     "end": 1956
+    },
+    {
+     "text": "aaye",
+     "hi": false,
+     "start": 1956,
+     "end": 1968
+    },
+    {
+     "text": "toh",
+     "hi": false,
+     "start": 1968,
+     "end": 1977
+    },
+    {
+     "text": "ghabrao",
+     "hi": false,
+     "start": 1977,
+     "end": 1995
+    },
+    {
+     "text": "mat.",
+     "hi": false,
+     "start": 1995,
+     "end": 2005
+    },
+    {
+     "text": "Lender",
+     "hi": false,
+     "start": 2005,
+     "end": 2019
+    },
+    {
+     "text": "se",
+     "hi": false,
+     "start": 2019,
+     "end": 2025
+    },
+    {
+     "text": "baat",
+     "hi": true,
+     "start": 2025,
+     "end": 2035
+    },
+    {
+     "text": "karo,",
+     "hi": false,
+     "start": 2035,
+     "end": 2046
+    },
+    {
+     "text": "warna",
+     "hi": false,
+     "start": 2046,
+     "end": 2067
+    },
+    {
+     "text": "RBI",
+     "hi": true,
+     "start": 2067,
+     "end": 2082
+    },
+    {
+     "text": "Ombudsman.",
+     "hi": true,
+     "start": 2082,
+     "end": 2117
+    }
+   ]
+  },
+  {
+   "id": "L16",
+   "scene": "f",
+   "start": 2135,
+   "end": 2220,
+   "words": [
+    {
+     "text": "Jisne",
+     "hi": false,
+     "start": 2135,
+     "end": 2148
+    },
+    {
+     "text": "gold",
+     "hi": false,
+     "start": 2148,
+     "end": 2160
+    },
+    {
+     "text": "girvi",
+     "hi": false,
+     "start": 2160,
+     "end": 2173
+    },
+    {
+     "text": "rakha",
+     "hi": false,
+     "start": 2173,
+     "end": 2186
+    },
+    {
+     "text": "hai,",
+     "hi": false,
+     "start": 2186,
+     "end": 2195
+    },
+    {
+     "text": "usse",
+     "hi": false,
+     "start": 2195,
+     "end": 2204
+    },
+    {
+     "text": "yeh",
+     "hi": false,
+     "start": 2204,
+     "end": 2210
+    },
+    {
+     "text": "bhejo.",
+     "hi": true,
+     "start": 2210,
+     "end": 2220
+    }
+   ]
+  },
+  {
+   "id": "L17",
+   "scene": "f",
+   "start": 2225,
+   "end": 2306,
+   "words": [
+    {
+     "text": "Paisa",
+     "hi": false,
+     "start": 2225,
+     "end": 2244
+    },
+    {
+     "text": "samjho.",
+     "hi": false,
+     "start": 2244,
+     "end": 2265
+    },
+    {
+     "text": "Yeh",
+     "hi": false,
+     "start": 2265,
+     "end": 2273
+    },
+    {
+     "text": "hai",
+     "hi": false,
+     "start": 2273,
+     "end": 2281
+    },
+    {
+     "text": "Money",
+     "hi": true,
+     "start": 2281,
+     "end": 2292
+    },
+    {
+     "text": "Theory.",
+     "hi": true,
+     "start": 2292,
+     "end": 2306
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "id": "a",
+   "start": 0,
+   "end": 400
+  },
+  {
+   "id": "b",
+   "start": 400,
+   "end": 694
+  },
+  {
+   "id": "c",
+   "start": 694,
+   "end": 1354
+  },
+  {
+   "id": "d",
+   "start": 1354,
+   "end": 1602
+  },
+  {
+   "id": "e",
+   "start": 1602,
+   "end": 2126
+  },
+  {
+   "id": "f",
+   "start": 2126,
+   "end": 2402
+  }
+ ],
+ "audio": "audio/gold-loan-margin-call/narration.wav",
+ "music": "audio/gold-loan-margin-call/music.wav",
+ "sfx": []
+}
