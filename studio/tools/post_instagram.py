@@ -1,8 +1,13 @@
 """Publish a finished Reel to Instagram through the Meta Graph API.
 
 The access token never appears here: it is saved as a network secret on the cloud
-environment, and the session's proxy adds it to requests for graph.facebook.com and
+environment, and the session's proxy adds it to requests for the Graph host and
 rupload.facebook.com. This script only sends the requests.
+
+Two kinds of token work:
+- "Instagram API with Instagram login" (graph.instagram.com): simplest, no Facebook Page.
+- "Instagram API with Facebook login" (graph.facebook.com): via the Page linked to the account.
+`check` finds out which one is saved and remembers it in studio/config/instagram.json.
 
 usage:
   post_instagram.py check                         # who am I, which Instagram account
@@ -15,13 +20,14 @@ studio/out/posted/<video>.json, so a video is never posted twice.
 import json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
 API = "v21.0"
-GRAPH = f"https://graph.facebook.com/{API}"
+HOSTS = {"instagram": f"https://graph.instagram.com/{API}", "facebook": f"https://graph.facebook.com/{API}"}
+GRAPH = HOSTS["instagram"]
 HERE = os.path.dirname(os.path.abspath(__file__))
 CONF = os.path.join(HERE, "..", "config", "instagram.json")
 POSTED = os.path.join(HERE, "..", "out", "posted")
 
 
-def call(method, url, params=None, data=None, headers=None, timeout=120):
+def call(method, url, params=None, data=None, headers=None, timeout=120, soft=False):
     if params:
         url += ("&" if "?" in url else "?") + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, data=data, method=method, headers=headers or {})
@@ -30,24 +36,32 @@ def call(method, url, params=None, data=None, headers=None, timeout=120):
             return json.load(r)
     except urllib.error.HTTPError as e:
         body = e.read().decode("utf-8", "replace")[:600]
+        if soft:
+            return None
         raise SystemExit(f"{method} {url.split('?')[0]} -> HTTP {e.code}: {body}")
 
 
 def account():
-    """Instagram business account id: from config, else discovered via the Pages the token manages."""
-    if os.environ.get("IG_USER_ID"):
-        return os.environ["IG_USER_ID"], os.environ.get("IG_USERNAME", "")
+    """(ig_user_id, username); sets GRAPH to the host the saved token belongs to."""
+    global GRAPH
     if os.path.exists(CONF):
         c = json.load(open(CONF))
+        GRAPH = HOSTS[c.get("api", "instagram")]
         return c["ig_user_id"], c.get("username", "")
-    pages = call("GET", f"{GRAPH}/me/accounts", {"fields": "name,instagram_business_account{id,username}"})
-    for p in pages.get("data", []):
-        ig = p.get("instagram_business_account")
-        if ig:
-            os.makedirs(os.path.dirname(CONF), exist_ok=True)
-            json.dump({"ig_user_id": ig["id"], "username": ig.get("username", ""), "page": p.get("name", "")}, open(CONF, "w"), indent=1)
-            return ig["id"], ig.get("username", "")
-    raise SystemExit("No Instagram business account found on the Pages this token manages.")
+    # Instagram-login token: the user is the Instagram account itself.
+    me = call("GET", f"{HOSTS['instagram']}/me", {"fields": "user_id,username"}, soft=True)
+    if me and me.get("user_id"):
+        conf = {"api": "instagram", "ig_user_id": me["user_id"], "username": me.get("username", "")}
+    else:
+        pages = call("GET", f"{HOSTS['facebook']}/me/accounts", {"fields": "name,instagram_business_account{id,username}"})
+        ig = next((p["instagram_business_account"] for p in pages.get("data", []) if p.get("instagram_business_account")), None)
+        if not ig:
+            raise SystemExit("No Instagram business account found for the saved token.")
+        conf = {"api": "facebook", "ig_user_id": ig["id"], "username": ig.get("username", "")}
+    os.makedirs(os.path.dirname(CONF), exist_ok=True)
+    json.dump(conf, open(CONF, "w"), indent=1)
+    GRAPH = HOSTS[conf["api"]]
+    return conf["ig_user_id"], conf["username"]
 
 
 def post(video, caption, comment=None, cover_ms=1500, publish=False):
@@ -91,9 +105,8 @@ def main(a):
     if not a or a[0] not in ("check", "post"):
         raise SystemExit(__doc__)
     if a[0] == "check":
-        me = call("GET", f"{GRAPH}/me", {"fields": "id,name"})
         ig, user = account()
-        print(json.dumps({"me": me, "instagram": {"id": ig, "username": user}}))
+        print(json.dumps({"api": GRAPH, "instagram": {"id": ig, "username": user}}))
         return
     video = a[1]
     opt = lambda k, d=None: a[a.index(k) + 1] if k in a else d
