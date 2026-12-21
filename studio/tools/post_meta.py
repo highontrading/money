@@ -21,7 +21,7 @@ usage:
 
 Without --publish, `post` is a dry run: Facebook gets an unpublished upload that is deleted
 again, and Instagram processes the container but nothing is published. With --publish it
-goes live and records the result in studio/out/posted/<video>.json, so a video is never
+goes live and records the result in studio/posted/<video>.json (commit it), so a video is never
 posted twice to the same platform.
 """
 import json, os, shutil, subprocess, sys, time, urllib.error, urllib.parse, urllib.request, uuid
@@ -34,7 +34,7 @@ REPO = "highontrading/money"
 HERE = os.path.dirname(os.path.abspath(__file__))
 STUDIO = os.path.normpath(os.path.join(HERE, ".."))
 CONF = os.path.join(STUDIO, "config", "instagram.json")
-POSTED = os.path.join(STUDIO, "out", "posted")
+POSTED = os.path.join(STUDIO, "posted")  # tracked in git, so later sessions see what went out
 MEDIA = os.path.join(STUDIO, "media")
 
 
