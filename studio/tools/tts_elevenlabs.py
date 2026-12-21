@@ -10,6 +10,9 @@ writes out_dir/<id>.mp3 and out_dir/<id>.align.json
 import base64, json, os, sys, time, urllib.request
 
 VOICE = os.environ.get("ELEVENLABS_VOICE_ID", "LHJy3mhZWsvhUjy0zUM1")
+# The key may be a network secret the session proxy adds to api.elevenlabs.io requests;
+# then any placeholder works here and the proxy replaces it.
+KEY = os.environ.get("ELEVENLABS_API_KEY") or "set-by-proxy"
 
 
 def latest_model(fallback="eleven_v4"):
@@ -20,7 +23,7 @@ def latest_model(fallback="eleven_v4"):
     """
     import re
     try:
-        req = urllib.request.Request("https://api.elevenlabs.io/v1/models", headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"]})
+        req = urllib.request.Request("https://api.elevenlabs.io/v1/models", headers={"xi-api-key": KEY})
         best = None
         for m in json.load(urllib.request.urlopen(req, timeout=30)):
             mid = m["model_id"]
@@ -57,7 +60,7 @@ def synth(text, prev, nxt):
     req = urllib.request.Request(
         f"https://api.elevenlabs.io/v1/text-to-speech/{VOICE}/with-timestamps?output_format=mp3_44100_128",
         data=json.dumps(body).encode(),
-        headers={"xi-api-key": os.environ["ELEVENLABS_API_KEY"], "Content-Type": "application/json"})
+        headers={"xi-api-key": KEY, "Content-Type": "application/json"})
     for i in range(5):
         try:
             return json.load(urllib.request.urlopen(req, timeout=180))

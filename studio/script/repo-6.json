@@ -1,0 +1,22 @@
+{
+ "title": "Repo 6%: do mahine mein 0.75% upar",
+ "data_note": "RBI MPC 4 Dec 2026: repo +50 bp to 6.00% (5-1 vote; one member wanted 25 bp), stance calibrated tightening; SDF 5.75%, MSF 6.25%; FY27 GDP forecast raised to 7.5% from 7.2%; next MPC 3-5 Feb 2027 (RBI press release, Moneylife, Deccan Herald). Repo was 5.25% before the 7 Oct hike to 5.50%. Oct CPI 6.09%, above the 2-6% band. EMI Rs 50 lakh, 240 months: 8.5% -> Rs 43,391; 9.0% -> Rs 44,986 (+Rs 1,595/month, ~Rs 19,100/yr).",
+ "lines": [
+  {"id": "L01", "scene": "a", "cap": "Do mahine mein repo rate *0.75%* upar.", "tts": "दो महीने में, रेपो रेट, ज़ीरो पॉइंट सात पाँच परसेंट ऊपर."},
+  {"id": "L02", "scene": "a", "cap": "4 December ko RBI ne ek jhatke mein *0.50%* badhaya. Ab repo *6%.*", "tts": "चार दिसंबर को, आर बी आई ने एक झटके में, ज़ीरो पॉइंट पाँच परसेंट बढ़ाया. अब रेपो, छह परसेंट."},
+  {"id": "L03", "scene": "a", "cap": "Zyada tar log sirf *0.25%* soch rahe the.", "tts": "ज़्यादातर लोग, सिर्फ़ ज़ीरो पॉइंट दो पाँच परसेंट सोच रहे थे."},
+  {"id": "L04", "scene": "b", "cap": "Itna bada kadam kyun? Mehngai *6.09%.* RBI ki seema se upar.", "tts": "इतना बड़ा क़दम क्यों? महँगाई, छह पॉइंट शून्य नौ परसेंट. आर बी आई की सीमा से ऊपर."},
+  {"id": "L05", "scene": "b", "cap": "RBI ka kaam: mehngai ko *2 se 6%* ke beech rakhna.", "tts": "आर बी आई का काम. महँगाई को, दो से छह परसेंट के बीच रखना."},
+  {"id": "L06", "scene": "c", "cap": "Ab aapki EMI. *₹50 lakh* ka home loan, 20 saal.", "tts": "अब आपकी ई एम आई. पचास लाख का होम लोन, बीस साल."},
+  {"id": "L07", "scene": "c", "cap": "Rate *8.5%* se *9%,* toh EMI lagbhag *₹1,600* zyada.", "tts": "रेट, आठ पॉइंट पाँच से नौ परसेंट, तो ई एम आई, लगभग सोलह सौ रुपये ज़्यादा."},
+  {"id": "L08", "scene": "c", "cap": "Saal ka lagbhag *₹19,000.*", "tts": "साल का, लगभग उन्नीस हज़ार."},
+  {"id": "L09", "scene": "d", "cap": "Par FD walon ke liye *achhi khabar.* Rates badh sakte hain.", "tts": "पर एफ़ डी वालों के लिए अच्छी ख़बर. रेट्स बढ़ सकते हैं."},
+  {"id": "L10", "scene": "d", "cap": "Aur RBI ne growth ka andaaza badhaya: *7.5%.*", "tts": "और आर बी आई ने, ग्रोथ का अंदाज़ा बढ़ाया. सात पॉइंट पाँच परसेंट."},
+  {"id": "L11", "scene": "d", "cap": "Matlab: economy *mazboot,* bas mehngai pe *brake.*", "tts": "मतलब, इकॉनमी मज़बूत, बस महँगाई पे ब्रेक."},
+  {"id": "L12", "scene": "e", "cap": "Floating loan hai? *Prepayment* ka socho.", "tts": "फ़्लोटिंग लोन है? प्रीपेमेंट का सोचो."},
+  {"id": "L13", "scene": "e", "cap": "Naya FD lena hai? *2-3 bank* compare karo.", "tts": "नया एफ़ डी लेना है? दो-तीन बैंक कंपेयर करो."},
+  {"id": "L14", "scene": "e", "cap": "Agla faisla: *3 se 5 February.*", "tts": "अगला फ़ैसला. तीन से पाँच फ़रवरी."},
+  {"id": "L15", "scene": "f", "cap": "Jiska home loan chal raha hai, usse yeh *bhejo.*", "tts": "जिसका होम लोन चल रहा है, उसे यह भेजो."},
+  {"id": "L16", "scene": "f", "cap": "Paisa samjho. Yeh hai *Money Theory.*", "tts": "पैसा समझो. यह है मनी थ्योरी."}
+ ]
+}

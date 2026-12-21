@@ -33,6 +33,9 @@ import {bestNovember} from './episodes/bestNovember';
 import {upiFee} from './episodes/upiFee';
 import {phonepeIpo} from './episodes/phonepeIpo';
 import {goldCools} from './episodes/goldCools';
+import {FlowDef, FlowEpisode} from './flow/FlowEpisode';
+import {FlowCover, FlowCoverProps} from './flow/cover';
+import {repo6} from './episodes/repo6';
 import {FPS, H, W} from './theme';
 import {LongEpisode} from './longform/LongEpisode';
 import {LH, LW} from './longform/frame';
@@ -79,6 +82,12 @@ const DESK: {def: DeskDef; cover: DeskCoverProps}[] = [
 ];
 const DESK_COMPONENTS = Object.fromEntries(DESK.map(({def}) => [def.id, () => <DeskEpisode def={def} />]));
 
+// Flow-style (v3) Reels: the current house style.
+export const FLOW: {def: FlowDef; cover: FlowCoverProps}[] = [
+  {def: repo6, cover: {kicker: 'Do mahine mein', title: 'REPO', hl: '6%', photo: 'rbi.jpg', pos: '45% 50%'}},
+];
+const FLOW_COMPONENTS = Object.fromEntries(FLOW.map(({def}) => [def.id, () => <FlowEpisode def={def} />]));
+
 const IpoJourney = () => <LongEpisode def={ipoJourney} />;
 
 const Root: React.FC = () => (
@@ -87,6 +96,12 @@ const Root: React.FC = () => (
       <React.Fragment key={def.id}>
         <Composition id={def.id} component={COMPONENTS[def.id]} durationInFrames={def.timeline.duration} fps={FPS} width={W} height={H} />
         <Still id={def.id + '-cover'} component={Cover} defaultProps={cover} width={W} height={H} />
+      </React.Fragment>
+    ))}
+    {FLOW.map(({def, cover}) => (
+      <React.Fragment key={def.id}>
+        <Composition id={def.id} component={FLOW_COMPONENTS[def.id]} durationInFrames={def.timeline.duration} fps={FPS} width={W} height={H} />
+        <Still id={def.id + '-cover'} component={FlowCover} defaultProps={cover} width={W} height={H} />
       </React.Fragment>
     ))}
     {DESK.map(({def, cover}) => (
