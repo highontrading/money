@@ -20,6 +20,7 @@ studio/out/posted/<video>.json, so a video is never posted twice.
 import json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
 API = "v21.0"
+TARGET = os.environ.get("IG_USERNAME", "moneytheory.co")  # never post to any other account
 HOSTS = {"instagram": f"https://graph.instagram.com/{API}", "facebook": f"https://graph.facebook.com/{API}"}
 GRAPH = HOSTS["instagram"]
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -46,18 +47,23 @@ def account():
     global GRAPH
     if os.path.exists(CONF):
         c = json.load(open(CONF))
+        if c.get("username") != TARGET:
+            raise SystemExit(f"config is for @{c.get('username')}, not @{TARGET}: refusing")
         GRAPH = HOSTS[c.get("api", "instagram")]
         return c["ig_user_id"], c.get("username", "")
     # Instagram-login token: the user is the Instagram account itself.
     me = call("GET", f"{HOSTS['instagram']}/me", {"fields": "user_id,username"}, soft=True)
     if me and me.get("user_id"):
+        if me.get("username") != TARGET:
+            raise SystemExit(f"token belongs to @{me.get('username')}, not @{TARGET}: refusing")
         conf = {"api": "instagram", "ig_user_id": me["user_id"], "username": me.get("username", "")}
     else:
         pages = call("GET", f"{HOSTS['facebook']}/me/accounts", {"fields": "name,instagram_business_account{id,username}"})
-        ig = next((p["instagram_business_account"] for p in pages.get("data", []) if p.get("instagram_business_account")), None)
-        if not ig:
-            raise SystemExit("No Instagram business account found for the saved token.")
-        conf = {"api": "facebook", "ig_user_id": ig["id"], "username": ig.get("username", "")}
+        page = next((p for p in pages.get("data", []) if (p.get("instagram_business_account") or {}).get("username") == TARGET), None)
+        if not page:
+            raise SystemExit(f"@{TARGET} is not reachable with the saved token: refusing")
+        ig = page["instagram_business_account"]
+        conf = {"api": "facebook", "ig_user_id": ig["id"], "username": ig["username"], "page_id": page["id"], "page": page.get("name", "")}
     os.makedirs(os.path.dirname(CONF), exist_ok=True)
     json.dump(conf, open(CONF, "w"), indent=1)
     GRAPH = HOSTS[conf["api"]]
