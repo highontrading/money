@@ -1,0 +1,108 @@
+{
+ "title": "UPI fraud: 1 January se muavza",
+ "data_note": "UPI fraud, MoS Finance Pankaj Chaudhary, written reply in Lok Sabha, 21 Dec 2026: Apr-Nov 2026 (FY27, 8 months) 19.45 lakh cases, Rs 1,701.29 crore; full FY26 17.25 lakh cases, Rs 1,300.43 crore (Inc42, 21 Dec 2026; Free Press Journal, 21 Dec 2026). RBI amendment directions of 24 Jun 2026 on fraudulent electronic banking transactions, effective 1 Jan 2027: one-time compensation for individuals/sole proprietors losing up to Rs 50,000 in fraud involving customer negligence: 85% of net loss or Rs 25,000, whichever is lower; must report to the bank and to the National Cyber Crime Reporting Portal/1930 within 5 calendar days; once in a lifetime; covers fraud within one year of the effective date (MediaNama, June 2026 and 22 Dec 2026; CorpLawUpdates; Moneylife). Customer negligence includes not taking reasonable care of PIN/OTP/password; negligent customer bears loss up to the point of reporting, later loss is the bank's (CorpLawUpdates). Examples assume nothing is recovered: 85% of 20,000 = 17,000; 85% of 40,000 = 34,000, capped at 25,000.",
+ "lines": [
+  {
+   "id": "L01",
+   "scene": "a",
+   "cap": "UPI fraud. Sirf aath mahine mein *₹1,701 crore.*",
+   "tts": "यू पी आई फ़्रॉड. सिर्फ़ आठ महीने में, सत्रह सौ एक करोड़."
+  },
+  {
+   "id": "L02",
+   "scene": "a",
+   "cap": "April se November tak, *19.45 lakh* cases.",
+   "tts": "अप्रैल से नवंबर तक, उन्नीस पॉइंट चार पाँच लाख केस."
+  },
+  {
+   "id": "L03",
+   "scene": "a",
+   "cap": "Pichhle *poore saal* mein 17.25 lakh the.",
+   "tts": "पिछले पूरे साल में, सत्रह पॉइंट दो पाँच लाख थे."
+  },
+  {
+   "id": "L04",
+   "scene": "a",
+   "cap": "Yeh number sarkar ne *21 December* ko Lok Sabha mein diya.",
+   "tts": "यह नंबर, सरकार ने इक्कीस दिसंबर को, लोक सभा में दिया."
+  },
+  {
+   "id": "L05",
+   "scene": "b",
+   "cap": "OTP bata diya? PIN de diya? Rule mein yeh *aapki laparwahi* hai.",
+   "tts": "ओ टी पी बता दिया? पिन दे दिया? रूल में, यह आपकी लापरवाही है."
+  },
+  {
+   "id": "L06",
+   "scene": "b",
+   "cap": "Tab, report karne tak ka nuksaan *aapka.*",
+   "tts": "तब, रिपोर्ट करने तक का नुक़सान, आपका."
+  },
+  {
+   "id": "L07",
+   "scene": "c",
+   "cap": "Par *1 January* se RBI ka naya rule aa raha hai.",
+   "tts": "पर एक जनवरी से, आर बी आई का नया रूल आ रहा है."
+  },
+  {
+   "id": "L08",
+   "scene": "c",
+   "cap": "₹50,000 tak ke fraud pe, *85%* muavza. Max *₹25,000.*",
+   "tts": "पचास हज़ार तक के फ़्रॉड पे, पचासी परसेंट मुआवज़ा. मैक्सिमम, पच्चीस हज़ार."
+  },
+  {
+   "id": "L09",
+   "scene": "c",
+   "cap": "Aur haan, galti aapki ho, *tab bhi.*",
+   "tts": "और हाँ, ग़लती आपकी हो, तब भी."
+  },
+  {
+   "id": "L10",
+   "scene": "d",
+   "cap": "Example: ₹20,000 gaye, toh *₹17,000* mil sakte hain.",
+   "tts": "एग्ज़ाम्पल. बीस हज़ार गए, तो सत्रह हज़ार मिल सकते हैं."
+  },
+  {
+   "id": "L11",
+   "scene": "d",
+   "cap": "₹40,000 gaye, toh sirf *₹25,000.*",
+   "tts": "चालीस हज़ार गए, तो सिर्फ़ पच्चीस हज़ार."
+  },
+  {
+   "id": "L12",
+   "scene": "d",
+   "cap": "₹50,000 se upar? Toh yeh muavza *nahi.*",
+   "tts": "पचास हज़ार से ऊपर? तो यह मुआवज़ा नहीं."
+  },
+  {
+   "id": "L13",
+   "scene": "e",
+   "cap": "Shart: *5 din* ke andar report. Bank ko bhi, aur *1930* pe bhi.",
+   "tts": "शर्त. पाँच दिन के अंदर रिपोर्ट. बैंक को भी, और उन्नीस तीस पे भी."
+  },
+  {
+   "id": "L14",
+   "scene": "e",
+   "cap": "Aur yeh zindagi mein sirf *ek baar* milega.",
+   "tts": "और यह ज़िंदगी में, सिर्फ़ एक बार मिलेगा."
+  },
+  {
+   "id": "L15",
+   "scene": "e",
+   "cap": "Toh 1930 abhi phone mein *save* karo.",
+   "tts": "तो उन्नीस तीस, अभी फ़ोन में सेव करो."
+  },
+  {
+   "id": "L16",
+   "scene": "f",
+   "cap": "Aur ghar mein sabko *bhejo.*",
+   "tts": "और घर में, सबको भेजो."
+  },
+  {
+   "id": "L17",
+   "scene": "f",
+   "cap": "Paisa samjho. Yeh hai *Money Theory.*",
+   "tts": "पैसा समझो. यह है मनी थ्योरी."
+  }
+ ]
+}

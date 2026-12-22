@@ -15,7 +15,7 @@ import numpy as np, soundfile as sf
 SR = 48000
 FPS = 30
 TEMPO = 1.08
-GAP = 0.16
+GAP = float(os.environ.get("VO_GAP", 0.16))  # Flow Reels: 0.6 keeps the last word on screen before the transition covers it
 SCENE_GAP = 0.60
 CHAPTER_GAP = 2.4  # long-form: room for the chapter card and its music sting
 LEAD_IN = 0.45
