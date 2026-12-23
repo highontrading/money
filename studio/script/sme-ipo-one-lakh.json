@@ -1,0 +1,108 @@
+{
+ "title": "SME IPO: entry aadhi, risk poora",
+ "data_note": "SEBI press release PR No. 85/2026, 'Key decisions taken in the SEBI Board Meeting dated 22nd December, 2026' (216th meeting): minimum SME IPO application cut from Rs 2 lakh to Rs 1 lakh, four lots of Rs 25,000 each (1.2.3.1); eligibility now average operating profit of at least Rs 3 crore over three preceding financial years, was Rs 1 crore in two of three; alternative route exists with 75% to QIBs (1.2.2); trading lot cut to one share, for existing and new securities, from a date to be set by separate circular (1.2.4); compulsory market making discontinued, date by separate circular (1.2.6). SEBI consultation paper of 14 Oct 2026, para 5.5.1.6: ICDR amendment notified 4 March 2025 raised the minimum from Rs 1 lakh to Rs 2 lakh to limit participation by smaller retail investors in view of higher risk. Also reported by Inc42, CNBC TV18, Moneycontrol, ANI (22 Dec 2026). Not yet in force: needs gazette notification/circulars (IPO Ji, 23 Dec 2026). Example is illustrative arithmetic: 20% of 1,00,000 = 20,000.",
+ "lines": [
+  {
+   "id": "L01",
+   "scene": "a",
+   "cap": "SME IPO. Entry ab *aadhi.* ₹2 lakh se seedha *₹1 lakh.*",
+   "tts": "एस एम ई, आई पी ओ. एंट्री अब आधी. दो लाख से, सीधा एक लाख."
+  },
+  {
+   "id": "L02",
+   "scene": "a",
+   "cap": "*22 December* ko, SEBI board ne yeh faisla liya.",
+   "tts": "बाईस दिसंबर को, सेबी बोर्ड ने यह फ़ैसला लिया."
+  },
+  {
+   "id": "L03",
+   "scene": "a",
+   "cap": "SME IPO matlab, *chhoti* companies ka IPO.",
+   "tts": "एस एम ई आई पी ओ मतलब, छोटी कंपनियों का आई पी ओ."
+  },
+  {
+   "id": "L04",
+   "scene": "a",
+   "cap": "Naya hisaab: *4 lot*, har lot ₹25,000. Total *₹1 lakh.*",
+   "tts": "नया हिसाब. चार लॉट, हर लॉट पच्चीस हज़ार. टोटल, एक लाख."
+  },
+  {
+   "id": "L05",
+   "scene": "b",
+   "cap": "Par yeh limit kisne badhai thi? *Khud SEBI ne.* March 2025 mein.",
+   "tts": "पर यह लिमिट, किसने बढ़ाई थी? ख़ुद सेबी ने. मार्च दो हज़ार पच्चीस में."
+  },
+  {
+   "id": "L06",
+   "scene": "b",
+   "cap": "Wajah? Chhote investor ko *risk* se door rakhna.",
+   "tts": "वजह? छोटे इन्वेस्टर को, रिस्क से दूर रखना."
+  },
+  {
+   "id": "L07",
+   "scene": "b",
+   "cap": "Toh ab kya badla? Company pe shart *sakht.*",
+   "tts": "तो अब क्या बदला? कंपनी पे शर्त सख़्त."
+  },
+  {
+   "id": "L08",
+   "scene": "b",
+   "cap": "Teen saal ka average operating profit, kam se kam *₹3 crore.* Pehle ₹1 crore chalta tha.",
+   "tts": "तीन साल का एवरेज ऑपरेटिंग प्रॉफ़िट, कम से कम तीन करोड़. पहले, एक करोड़ चलता था."
+  },
+  {
+   "id": "L09",
+   "scene": "b",
+   "cap": "Aur poora lot nahi, *ek share* bhi bech sakoge.",
+   "tts": "और पूरा लॉट नहीं, एक शेयर भी बेच सकोगे."
+  },
+  {
+   "id": "L10",
+   "scene": "c",
+   "cap": "Ab twist. *Market maker* rakhna, ab zaroori nahi.",
+   "tts": "अब ट्विस्ट. मार्केट मेकर रखना, अब ज़रूरी नहीं."
+  },
+  {
+   "id": "L11",
+   "scene": "c",
+   "cap": "Yaani woh, jo khareedne-bechne ko *taiyaar* rehta tha.",
+   "tts": "यानी वो, जो ख़रीदने बेचने को तैयार रहता था."
+  },
+  {
+   "id": "L12",
+   "scene": "c",
+   "cap": "Khareedaar na mila, toh aap *phanse.*",
+   "tts": "ख़रीदार ना मिला, तो आप फँसे."
+  },
+  {
+   "id": "L13",
+   "scene": "d",
+   "cap": "Socho, ₹1 lakh lagaya. Share 20% gira. *₹20,000* gaye.",
+   "tts": "सोचो, एक लाख लगाया. शेयर बीस परसेंट गिरा. बीस हज़ार गए."
+  },
+  {
+   "id": "L14",
+   "scene": "d",
+   "cap": "Entry sasti hui hai. *Risk* nahi.",
+   "tts": "एंट्री सस्ती हुई है. रिस्क नहीं."
+  },
+  {
+   "id": "L15",
+   "scene": "e",
+   "cap": "Aur ruko. Rule lagu hone ki *date* abhi aani baaki hai.",
+   "tts": "और रुको. रूल लागू होने की डेट, अभी आनी बाक़ी है."
+  },
+  {
+   "id": "L16",
+   "scene": "e",
+   "cap": "Tab tak, company ka *profit* aur *karz* padhna seekho.",
+   "tts": "तब तक, कंपनी का प्रॉफ़िट और क़र्ज़, पढ़ना सीखो."
+  },
+  {
+   "id": "L17",
+   "scene": "f",
+   "cap": "Paisa samjho. Yeh hai *Money Theory.*",
+   "tts": "पैसा समझो. यह है मनी थ्योरी."
+  }
+ ]
+}

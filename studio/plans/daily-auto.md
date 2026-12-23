@@ -27,7 +27,7 @@ Environment: "money" (ElevenLabs, Meta Graph, Commons, Pexels hosts and keys are
 ## 4. Voice, timeline, music
 - `python3 tools/tts_elevenlabs.py script/<slug>.json build/<slug>/vo` (picks the latest model itself).
 - `python3 tools/qa_vo.py script/<slug>.json build/<slug>/vo small`; re-voice only a line that is clearly wrong.
-- `python3 tools/build_timeline.py script/<slug>.json build/<slug>/vo public src/data/<slug>.json <slug>`
+- `VO_GAP=0.6 python3 tools/build_timeline.py script/<slug>.json build/<slug>/vo public src/data/<slug>.json <slug>`
 - `python3 tools/synth_audio.py src/data/<slug>.json public/audio/<slug> -3 92`, then `ls public/audio/sfx_whoosh.wav || cp public/audio/<slug>/sfx_*.wav public/audio/`.
 
 ## 5. Photos
