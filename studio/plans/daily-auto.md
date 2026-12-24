@@ -30,6 +30,9 @@ Environment: "money" (ElevenLabs, Meta Graph, Commons, Pexels hosts and keys are
 - `VO_GAP=0.6 python3 tools/build_timeline.py script/<slug>.json build/<slug>/vo public src/data/<slug>.json <slug>`
 - `python3 tools/synth_audio.py src/data/<slug>.json public/audio/<slug> -3 92`, then `ls public/audio/sfx_whoosh.wav || cp public/audio/<slug>/sfx_*.wav public/audio/`.
 
+## 5–7. Which style
+- If the Vibe Explainer engine is available in this session (its `make` skill is listed), do steps 5–7 the way `plans/collage-style.md` says. Otherwise use the Flow steps below. Never commit engine files.
+
 ## 5. Photos
 - 3–6 real, openly licensed photos: `python3 tools/commons_search.py "<query>"`, then `python3 tools/fetch_commons.py key=File:Title.jpg ...` (writes `public/img/credits.json`). Run `process_images.py` again.
 

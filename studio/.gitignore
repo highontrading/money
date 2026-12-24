@@ -6,3 +6,8 @@ public/img/proc/
 __pycache__/
 public/raw/
 public/video/
+collage/*/voice.*
+collage/*/music.*
+collage/*/pictures/
+collage/*/work/
+collage/*/out/
