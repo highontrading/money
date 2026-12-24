@@ -31,7 +31,8 @@ Environment: "money" (ElevenLabs, Meta Graph, Commons, Pexels hosts and keys are
 - `python3 tools/synth_audio.py src/data/<slug>.json public/audio/<slug> -3 92`, then `ls public/audio/sfx_whoosh.wav || cp public/audio/<slug>/sfx_*.wav public/audio/`.
 
 ## 5–7. Which style
-- If the Vibe Explainer engine is available in this session (its `make` skill is listed), do steps 5–7 the way `plans/collage-style.md` says. Otherwise use the Flow steps below. Never commit engine files.
+- **Collage is the style for every Reel.** Load the `vibe-explainer` skill (or the plugin's `vibe-explainer:make`), run its engine's `install` once, then do steps 5–7 the way `plans/collage-style.md` says. Never commit engine files.
+- Only if no such skill is listed or the install fails, use the Flow steps below and say so in the report.
 
 ## 5. Photos
 - 3–6 real, openly licensed photos: `python3 tools/commons_search.py "<query>"`, then `python3 tools/fetch_commons.py key=File:Title.jpg ...` (writes `public/img/credits.json`). Run `process_images.py` again.
